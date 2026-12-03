@@ -7,7 +7,7 @@ import torch
 from utils.finetuner import FineTuner
 
 
-def training_set_from_cross_validation_sets(folds: dict, fold: int, output_dir: str, args: argparse.Namespace) -> None:
+def train_fold(fold_data: dict, fold: int, output_dir: str, args: argparse.Namespace) -> None:
     ft = FineTuner(
         device=args.device,
         model_name=args.model_name,
@@ -39,18 +39,16 @@ def training_set_from_cross_validation_sets(folds: dict, fold: int, output_dir: 
     )
 
     ft.train(
-        training_set=folds[fold]["training"],
-        validation_set=folds[fold]["validation"],
+        training_set=fold_data["training"],
+        validation_set=fold_data["validation"],
         fold=fold,
         output_dir=output_dir,
     )
 
 
 def parse_args() -> argparse.Namespace:
-    print("CUDA available:", torch.cuda.is_available())
-    print("CUDA device:", torch.cuda.get_device_name(0) if torch.cuda.is_available() else None)
-
     args = argparse.ArgumentParser()
+
     args.add_argument("--fold", type=int, default=None)
     args.add_argument(
         "--device",
@@ -78,9 +76,16 @@ def parse_args() -> argparse.Namespace:
     args.add_argument("--target_modules", nargs="+", default=["q_proj", "k_proj", "v_proj", "o_proj"])
     args.add_argument("--bias", type=str, default="none")
     args.add_argument("--task_type", type=str, default="CAUSAL_LM")
+
+    args.add_argument("--debug", action="store_true")
+
     return args.parse_args()
 
+
 def main() -> None:
+    print("CUDA available:", torch.cuda.is_available())
+    print("CUDA device:", torch.cuda.get_device_name(0) if torch.cuda.is_available() else None)
+
     args = parse_args()
 
     random.seed(args.seed)
@@ -93,12 +98,33 @@ def main() -> None:
 
     folds = cross_validation_sets[0] if isinstance(cross_validation_sets, list) else cross_validation_sets
 
-    if args.fold is not None:
-        training_set_from_cross_validation_sets(folds, args.fold, args.output_dir, args)
-    else:
-        for fold in folds:
-            training_set_from_cross_validation_sets(folds, fold, args.output_dir, args)
+    output_dir = args.output_dir
 
+    if args.debug:
+        output_dir = os.path.join(output_dir, "debug")
+    os.makedirs(output_dir, exist_ok=True)
+
+    if args.fold is not None:
+        selected_folds = [args.fold]
+    elif args.debug:
+        selected_folds = [next(iter(folds))]
+    else:
+        selected_folds = folds
+
+    for fold in selected_folds:
+        fold_data = folds[fold]
+
+        if args.debug:          # overfit on a single batch for debugging purposes
+            training = fold_data["training"]
+            batch = []
+            for label in (0, 1):
+                examples = [row for row in training if row[2] == label]
+                batch.extend(examples[:2])
+
+            fold_data = {"training": batch, "validation": batch}
+            print(f"Overfit batch labels: {[row[2] for row in batch]}")
+
+        train_fold(fold_data, fold, output_dir, args)
 
 if __name__ == "__main__":
     main()
