@@ -1,7 +1,7 @@
-import os
 import json
-from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score
-from datasets import load_dataset
+import os
+
+from sklearn.metrics import accuracy_score, f1_score, precision_score, recall_score
 
 
 def evaluate_predictions(output_path, model_name, instruction_type,

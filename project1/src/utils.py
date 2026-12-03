@@ -22,9 +22,10 @@ def load_datasets() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
         'validation': 'labeled_final/validation-00000-of-00001.parquet',
     }
     
-    train_df = pd.read_parquet("hf://datasets/google-research-datasets/paws/" + splits["train"])
-    dev_df = pd.read_parquet("hf://datasets/google-research-datasets/paws/" + splits["validation"])
-    test_df = pd.read_parquet("hf://datasets/google-research-datasets/paws/" + splits["test"])
+    base = "hf://datasets/google-research-datasets/paws/"
+    train_df = pd.read_parquet(base + splits["train"])
+    dev_df = pd.read_parquet(base + splits["validation"])
+    test_df = pd.read_parquet(base + splits["test"])
 
     return train_df, dev_df, test_df
 

@@ -1,19 +1,19 @@
-
-import argparse
-import random
-import pickle
-import os
 import json
+import os
 
-from datasets import Dataset
 import torch
-from transformers import AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig
+from datasets import Dataset
 from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
+from transformers import (
+    AutoModelForCausalLM,
+    AutoTokenizer,
+    BitsAndBytesConfig,
+)
 from trl import SFTConfig, SFTTrainer
 
 
-class FineTuning:
-    def __init__(self, device: str, model_name: str, use_bf16: bool, qlora: bool = False):
+class FineTuner:
+    def __init__(self, device: str, model_name: str, use_bf16: bool, qlora: bool = False) -> None:
         self.device = device
         self.model_name = model_name
         self.use_bf16 = use_bf16
@@ -21,7 +21,7 @@ class FineTuning:
 
         self._load_tokenizer_and_model()
 
-    def _load_tokenizer_and_model(self):
+    def _load_tokenizer_and_model(self) -> None:
         kwargs = {}
 
         if self.use_bf16 and torch.cuda.is_available():
@@ -31,6 +31,8 @@ class FineTuning:
             mid = "meta-llama/Llama-3.2-3B-Instruct"
         elif self.model_name == "qwen-1.5b-instruct":
             mid = "Qwen/Qwen2.5-1.5B-Instruct"
+        elif self.model_name == "smollm2-135m-instruct":
+            mid = "HuggingFaceTB/SmolLM2-135M-Instruct"
         else:
             raise ValueError(f"Model {self.model_name} not found")
 
@@ -60,7 +62,7 @@ class FineTuning:
             self.model.to(self.device)
 
     def load_lora_config(self, r: int, lora_alpha: int, lora_dropout: float,
-                         target_modules: list[str], bias: str, task_type: str):
+                         target_modules: list[str], bias: str, task_type: str) -> None:
         self.lora_config = LoraConfig(
             r=r,
             lora_alpha=lora_alpha,
@@ -76,7 +78,9 @@ class FineTuning:
                                 learning_rate: float, logging_steps: int,
                                 save_strategy: str, report_to: str,
                                 eval_strategy: str, gradient_accumulation_steps: int,
-                                seed: int):
+                                seed: int) -> None:
+        is_cuda = torch.device(self.device).type == "cuda"
+
         self.training_args = SFTConfig(
             output_dir=output_dir,
             num_train_epochs=num_train_epochs,
@@ -88,8 +92,9 @@ class FineTuning:
             save_strategy=save_strategy,
             logging_steps=logging_steps,
             report_to=report_to,
-            bf16=self.use_bf16,
-            fp16=not self.use_bf16,
+            use_cpu=not is_cuda,                                # added
+            bf16=is_cuda and torch.cuda.is_bf16_supported(),    # added
+            fp16=False,                                         # added
             max_length=256,
             completion_only_loss=True,
             packing=False,
@@ -97,7 +102,7 @@ class FineTuning:
             disable_tqdm=False,
         )
 
-    def _prepare_peft_model(self):
+    def _prepare_peft_model(self) -> None:
         self.model = get_peft_model(self.model, self.lora_config)
 
         if not self.qlora:
@@ -105,7 +110,7 @@ class FineTuning:
 
         self.model.print_trainable_parameters()
 
-    def _create_text_from_example(self, example):
+    def _create_text_from_example(self, example) -> dict:
         instruction = """You are a bot that determines whether two sentences are paraphrases.
     The options are: (A) Not paraphrases, (B) Paraphrases.
     Respond only with the letter of the category (A/B)."""
@@ -138,7 +143,7 @@ class FineTuning:
         }
 
     def train(self, training_set: list, validation_set: list,
-              fold: int, output_dir: str):
+              fold: int, output_dir: str) -> None:
         self._prepare_peft_model()
 
         training_set = [self._create_text_from_example(x) for x in training_set]
@@ -178,92 +183,3 @@ class FineTuning:
 
         with open(f"{fold_dir}/meta_data.json", "w") as f:
             json.dump(meta_data, f, indent=2, default=str)
-
-
-if __name__ == "__main__":
-    print("CUDA available:", torch.cuda.is_available())
-    print("CUDA device:", torch.cuda.get_device_name(0) if torch.cuda.is_available() else None)
-
-    args = argparse.ArgumentParser()
-    args.add_argument("--fold", type=int, default=None)
-    args.add_argument("--device", type=str, default="cuda")
-    args.add_argument("--model_name", type=str, default="llama-3b-instruct")
-    args.add_argument("--input_path", type=str, default="data/cross_validation_sets.pkl")
-    args.add_argument("--use_bf16", action=argparse.BooleanOptionalAction, default=True)
-    args.add_argument("--qlora", action="store_true")
-    args.add_argument("--output_dir", type=str, default="lora-models")
-    args.add_argument("--seed", type=int, default=64)
-    args.add_argument("--num_train_epochs", type=int, default=1)
-    args.add_argument("--per_device_train_batch_size", type=int, default=4)
-    args.add_argument("--per_device_eval_batch_size", type=int, default=4)
-    args.add_argument("--gradient_accumulation_steps", type=int, default=8)
-    args.add_argument("--learning_rate", type=float, default=2e-4)
-    args.add_argument("--logging_steps", type=int, default=100)
-    args.add_argument("--save_strategy", type=str, default="no")
-    args.add_argument("--report_to", type=str, default="none")
-    args.add_argument("--eval_strategy", type=str, default="epoch")
-    args.add_argument("--r", type=int, default=8)
-    args.add_argument("--lora_alpha", type=int, default=16)
-    args.add_argument("--lora_dropout", type=float, default=0.05)
-    args.add_argument("--target_modules", nargs="+", default=["q_proj", "k_proj", "v_proj", "o_proj"])
-    args.add_argument("--bias", type=str, default="none")
-    args.add_argument("--task_type", type=str, default="CAUSAL_LM")
-    args = args.parse_args()
-
-    random.seed(args.seed)
-    torch.manual_seed(args.seed)
-
-    os.makedirs(args.output_dir, exist_ok=True)
-
-    with open(args.input_path, "rb") as f:
-        cross_validation_sets = pickle.load(f)
-
-    folds = cross_validation_sets[0] if isinstance(cross_validation_sets, list) else cross_validation_sets
-
-    def training_set_from_cross_validation_sets(folds: dict, fold: int, output_dir: str):
-        ft = FineTuning(
-            device=args.device,
-            model_name=args.model_name,
-            use_bf16=args.use_bf16,
-            qlora=args.qlora,
-        )
-
-        ft.load_lora_config(
-            r=args.r,
-            lora_alpha=args.lora_alpha,
-            lora_dropout=args.lora_dropout,
-            target_modules=args.target_modules,
-            bias=args.bias,
-            task_type=args.task_type,
-        )
-
-        ft.load_training_arguments(
-            output_dir=output_dir,
-            num_train_epochs=args.num_train_epochs,
-            per_device_train_batch_size=args.per_device_train_batch_size,
-            per_device_eval_batch_size=args.per_device_eval_batch_size,
-            gradient_accumulation_steps=args.gradient_accumulation_steps,
-            learning_rate=args.learning_rate,
-            logging_steps=args.logging_steps,
-            save_strategy=args.save_strategy,
-            report_to=args.report_to,
-            eval_strategy=args.eval_strategy,
-            seed=args.seed,
-        )
-
-        ft.train(
-            training_set=folds[fold]["training"],
-            validation_set=folds[fold]["validation"],
-            fold=fold,
-            output_dir=output_dir,
-        )
-
-        del ft
-        if torch.cuda.is_available():
-            torch.cuda.empty_cache()
-
-    if args.fold is not None:
-        training_set_from_cross_validation_sets(folds, args.fold, args.output_dir)
-    else:
-        for fold in folds.keys():
-            training_set_from_cross_validation_sets(folds, fold, args.output_dir)
