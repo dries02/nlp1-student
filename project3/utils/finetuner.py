@@ -16,7 +16,11 @@ class FineTuner:
     def __init__(self, device: str, model_name: str, use_bf16: bool, qlora: bool = False) -> None:
         self.device = device
         self.model_name = model_name
-        self.use_bf16 = use_bf16
+        self.use_cuda_bf16 = (
+            use_bf16
+            and torch.device(device).type == "cuda"
+            and torch.cuda.is_bf16_supported()
+        )
         self.qlora = qlora
 
         self._load_tokenizer_and_model()
@@ -24,11 +28,13 @@ class FineTuner:
     def _load_tokenizer_and_model(self) -> None:
         kwargs = {}
 
-        if self.use_bf16 and torch.cuda.is_available():
-            kwargs["torch_dtype"] = torch.bfloat16
+        if self.use_cuda_bf16:
+            kwargs["dtype"] = torch.bfloat16            # updated from torch_dtype
 
         if self.model_name == "llama-3b-instruct":
             mid = "meta-llama/Llama-3.2-3B-Instruct"
+        elif self.model_name == "qwen-3b-instruct":
+            mid = "Qwen/Qwen2.5-3B-Instruct"
         elif self.model_name == "qwen-1.5b-instruct":
             mid = "Qwen/Qwen2.5-1.5B-Instruct"
         elif self.model_name == "smollm2-135m-instruct":
@@ -44,7 +50,7 @@ class FineTuner:
             if not torch.cuda.is_available():
                 raise RuntimeError("QLoRA requires a supported CUDA GPU.")
 
-            compute_dtype = torch.bfloat16 if self.use_bf16 else torch.float16
+            compute_dtype = torch.bfloat16 if self.use_cuda_bf16 else torch.float16
 
             kwargs["quantization_config"] = BitsAndBytesConfig(
                 load_in_4bit=True,
@@ -93,13 +99,14 @@ class FineTuner:
             logging_steps=logging_steps,
             report_to=report_to,
             use_cpu=not is_cuda,                                # added
-            bf16=is_cuda and torch.cuda.is_bf16_supported(),    # added
+            bf16=self.use_cuda_bf16,                            # added
             fp16=False,                                         # added
             max_length=256,
             completion_only_loss=True,
             packing=False,
             seed=seed,
             disable_tqdm=False,
+            gradient_checkpointing=False,                   # added, increases VRAM usage but faster
         )
 
     def _prepare_peft_model(self) -> None:
@@ -111,35 +118,24 @@ class FineTuner:
         self.model.print_trainable_parameters()
 
     def _create_text_from_example(self, example) -> dict:
-        instruction = """You are a bot that determines whether two sentences are paraphrases.
-    The options are: (A) Not paraphrases, (B) Paraphrases.
-    Respond only with the letter of the category (A/B)."""
+        sentence1, sentence2, raw_label = example
+        label = {0: "A", 1: "B"}[int(raw_label)]
 
-        map_label_to_letter = {0: "A", 1: "B"}
-        label = map_label_to_letter[int(example[2])]
-
-        instance = f"Sentence 1: {example[0]}\nSentence 2: {example[1]}\nAnswer:"
-
-        messages = [
-            {"role": "system", "content": instruction},
-            {"role": "user", "content": instance},
-        ]
-
-        prompt = self.tokenizer.apply_chat_template(
-            messages,
-            tokenize=False,
-            add_generation_prompt=True,
-        )
-
-        full_text = self.tokenizer.apply_chat_template(
-            messages + [{"role": "assistant", "content": label}],
-            tokenize=False,
-            add_generation_prompt=False,
+        instruction = (
+            "You are a bot that determines whether two sentences are paraphrases.\n"
+            "The options are: (A) Not paraphrases, (B) Paraphrases.\n"
+            "Respond only with the letter of the category (A/B)."
         )
 
         return {
-            "prompt": prompt,
-            "completion": full_text[len(prompt):],
+            "prompt": [
+                {"role": "system", "content": instruction},
+                {
+                    "role": "user",
+                    "content": f"Sentence 1: {sentence1}\nSentence 2: {sentence2}\nAnswer:",
+                },
+            ],
+            "completion": [{"role": "assistant", "content": label}],
         }
 
     def train(self, training_set: list, validation_set: list,

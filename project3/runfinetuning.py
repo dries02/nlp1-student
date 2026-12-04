@@ -55,7 +55,8 @@ def parse_args() -> argparse.Namespace:
         type=str,
         default="cuda" if torch.cuda.is_available() else "cpu",
     )
-    args.add_argument("--model_name", type=str, required=True, choices={"llama-3b-instruct", "qwen-1.5b-instruct", "smollm2-135m-instruct"})
+    args.add_argument("--model_name", type=str, required=True,
+        choices={"llama-3b-instruct", "qwen-1.5b-instruct", "qwen-3b-instruct", "smollm2-135m-instruct"})
     args.add_argument("--input_path", type=str, default="data/cross_validation_sets.pkl")
     args.add_argument("--use_bf16", action=argparse.BooleanOptionalAction, default=True)
     args.add_argument("--qlora", action="store_true")
