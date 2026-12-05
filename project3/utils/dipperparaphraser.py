@@ -21,7 +21,7 @@ class DipperParaphraser:
         self.model = T5ForConditionalGeneration.from_pretrained(model, device_map="auto", torch_dtype=torch.float16)
         if verbose:
             print(f"{model} model loaded in {time.time() - time1}")
-        self.model.cuda()
+        # self.model.cuda()
         self.model.eval()
 
     def paraphrase(self, input_text, lex_diversity, order_diversity, prefix="", sent_interval=3, **kwargs):
@@ -52,7 +52,7 @@ class DipperParaphraser:
             final_input_text += f" <sent> {curr_sent_window} </sent>"
 
             final_input = self.tokenizer([final_input_text], return_tensors="pt")
-            final_input = {k: v.cuda() for k, v in final_input.items()}
+            final_input = {k: v.to(self.model.get_input_embeddings().weight.device) for k, v in final_input.items()}
 
             with torch.inference_mode():
                 outputs = self.model.generate(**final_input, **kwargs)

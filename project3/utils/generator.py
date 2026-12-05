@@ -159,6 +159,44 @@ class Generator:
         return generated_tokens, grouped
 
 
+    def predict_symmetric_batch(self, questions: list, instruction: str):
+        # Orig and swapped sentence pairs
+        swapped_questions = [(s2, s1) for s1, s2 in questions]
+
+        # !! Could be problematic if the token matching doesn't match:
+        a_ids = self.tokenizer.encode("A", add_special_tokens=False)
+        b_ids = self.tokenizer.encode("B", add_special_tokens=False)
+
+        a_id = a_ids[0]
+        b_id = b_ids[0]
+
+        def get_probabilities(pairs):
+            input_ids, attention_mask = self._batch_inputs(pairs, instruction)
+
+            with torch.inference_mode():
+                outputs = self.model(input_ids=input_ids, attention_mask=attention_mask)
+
+                # Next token logits at the end of the prompt
+                logits = outputs.logits[:, -1, :]
+
+                label_logits = logits[:, [a_id, b_id]].float()
+                probabilities = torch.softmax(label_logits, dim=-1)
+
+                return probabilities[:, 1]
+
+        # Predictions for both sentence orders
+        p_original = get_probabilities(questions)
+        p_swapped = get_probabilities(swapped_questions)
+
+        # Symmetric
+        p_symmetric = (p_original + p_swapped) / 2
+
+        predictions = (p_symmetric >= 0.5).long()
+
+        return (predictions.cpu().tolist(), p_symmetric.cpu().tolist())
+
+
+
 def parse_generated_string(generated_string: str) -> int:
     answer = generated_string.strip().upper()
 
