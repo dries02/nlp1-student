@@ -10,6 +10,8 @@ from transformers import (
     BitsAndBytesConfig,
 )
 from trl import SFTConfig, SFTTrainer
+from utils.constants import MODEL_CHECKPOINTS
+from utils.prompting import LABEL_TEXT, build_prompt
 
 
 class FineTuner:
@@ -31,16 +33,11 @@ class FineTuner:
         if self.use_cuda_bf16:
             kwargs["dtype"] = torch.bfloat16            # updated from torch_dtype
 
-        if self.model_name == "llama-3b-instruct":
-            mid = "meta-llama/Llama-3.2-3B-Instruct"
-        elif self.model_name == "qwen-3b-instruct":
-            mid = "Qwen/Qwen2.5-3B-Instruct"
-        elif self.model_name == "qwen-1.5b-instruct":
-            mid = "Qwen/Qwen2.5-1.5B-Instruct"
-        elif self.model_name == "smollm2-135m-instruct":
-            mid = "HuggingFaceTB/SmolLM2-135M-Instruct"
-        else:
-            raise ValueError(f"Model {self.model_name} not found")
+        if self.model_name not in MODEL_CHECKPOINTS:
+            msg = f"Model {self.model_name} not found"
+            raise ValueError(msg)
+
+        mid = MODEL_CHECKPOINTS[self.model_name]
 
         self.tokenizer = AutoTokenizer.from_pretrained(mid)
         if self.tokenizer.pad_token is None:
@@ -106,7 +103,7 @@ class FineTuner:
             packing=False,
             seed=seed,
             disable_tqdm=False,
-            gradient_checkpointing=False,                   # added, increases VRAM usage but faster
+            gradient_checkpointing=False,                       # added, increases VRAM usage but faster
         )
 
     def _prepare_peft_model(self) -> None:
@@ -117,33 +114,12 @@ class FineTuner:
 
         self.model.print_trainable_parameters()
 
-    def _create_text_from_example(self, example) -> dict:
-        sentence1, sentence2, raw_label = example
-        label = {0: "A", 1: "B"}[int(raw_label)]
-
-        instruction = (
-            "You are a bot that determines whether two sentences are paraphrases.\n"
-            "The options are: (A) Not paraphrases, (B) Paraphrases.\n"
-            "Respond only with the letter of the category (A/B)."
-        )
-
-        return {
-            "prompt": [
-                {"role": "system", "content": instruction},
-                {
-                    "role": "user",
-                    "content": f"Sentence 1: {sentence1}\nSentence 2: {sentence2}\nAnswer:",
-                },
-            ],
-            "completion": [{"role": "assistant", "content": label}],
-        }
-
     def train(self, training_set: list, validation_set: list,
               fold: int, output_dir: str) -> None:
         self._prepare_peft_model()
 
-        training_set = [self._create_text_from_example(x) for x in training_set]
-        validation_set = [self._create_text_from_example(x) for x in validation_set]
+        training_set = [_format_training_example(x) for x in training_set]
+        validation_set = [_format_training_example(x) for x in validation_set]
 
         training_dataset = Dataset.from_list(training_set)
         validation_dataset = Dataset.from_list(validation_set)
@@ -179,3 +155,13 @@ class FineTuner:
 
         with open(f"{fold_dir}/meta_data.json", "w") as f:
             json.dump(meta_data, f, indent=2, default=str)
+
+
+def _format_training_example(
+    example: tuple[str, str, int],
+) -> dict[str, list[dict[str, str]]]:
+    sentence1, sentence2, label = example
+    return {
+        "prompt": build_prompt(sentence1, sentence2),
+        "completion": [{"role": "assistant", "content": LABEL_TEXT[label]}],
+    }

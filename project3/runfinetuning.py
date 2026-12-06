@@ -4,7 +4,40 @@ import pickle
 import random
 
 import torch
+from utils.constants import MODEL_CHECKPOINTS
 from utils.finetuner import FineTuner
+
+
+def parse_args() -> argparse.Namespace:
+    args = argparse.ArgumentParser()
+
+    args.add_argument("--fold", type=int, default=None)
+    args.add_argument("--device", type=str, default="cuda" if torch.cuda.is_available() else "cpu")
+    args.add_argument("--model_name", type=str, required=True, choices=MODEL_CHECKPOINTS.keys())
+    args.add_argument("--input_path", type=str, default="data/cross_validation_sets.pkl")
+    args.add_argument("--use_bf16", action=argparse.BooleanOptionalAction, default=True)
+    args.add_argument("--qlora", action="store_true")
+    args.add_argument("--output_dir", type=str, default="lora-models")
+    args.add_argument("--seed", type=int, default=64)
+    args.add_argument("--num_train_epochs", type=int, default=1)
+    args.add_argument("--per_device_train_batch_size", type=int, default=4)
+    args.add_argument("--per_device_eval_batch_size", type=int, default=4)
+    args.add_argument("--gradient_accumulation_steps", type=int, default=8)
+    args.add_argument("--learning_rate", type=float, default=2e-4)
+    args.add_argument("--logging_steps", type=int, default=100)
+    args.add_argument("--save_strategy", type=str, default="no")
+    args.add_argument("--report_to", type=str, default="none")
+    args.add_argument("--eval_strategy", type=str, default="epoch")
+    args.add_argument("--r", type=int, default=8)
+    args.add_argument("--lora_alpha", type=int, default=16)
+    args.add_argument("--lora_dropout", type=float, default=0.05)
+    args.add_argument("--target_modules", nargs="+", default=["q_proj", "k_proj", "v_proj", "o_proj"])
+    args.add_argument("--bias", type=str, default="none")
+    args.add_argument("--task_type", type=str, default="CAUSAL_LM")
+
+    args.add_argument("--debug", action="store_true")
+
+    return args.parse_args()
 
 
 def train_fold(fold_data: dict, fold: int, output_dir: str, args: argparse.Namespace) -> None:
@@ -44,43 +77,6 @@ def train_fold(fold_data: dict, fold: int, output_dir: str, args: argparse.Names
         fold=fold,
         output_dir=output_dir,
     )
-
-
-def parse_args() -> argparse.Namespace:
-    args = argparse.ArgumentParser()
-
-    args.add_argument("--fold", type=int, default=None)
-    args.add_argument(
-        "--device",
-        type=str,
-        default="cuda" if torch.cuda.is_available() else "cpu",
-    )
-    args.add_argument("--model_name", type=str, required=True,
-        choices={"llama-3b-instruct", "qwen-1.5b-instruct", "qwen-3b-instruct", "smollm2-135m-instruct"})
-    args.add_argument("--input_path", type=str, default="data/cross_validation_sets.pkl")
-    args.add_argument("--use_bf16", action=argparse.BooleanOptionalAction, default=True)
-    args.add_argument("--qlora", action="store_true")
-    args.add_argument("--output_dir", type=str, default="lora-models")
-    args.add_argument("--seed", type=int, default=64)
-    args.add_argument("--num_train_epochs", type=int, default=1)
-    args.add_argument("--per_device_train_batch_size", type=int, default=4)
-    args.add_argument("--per_device_eval_batch_size", type=int, default=4)
-    args.add_argument("--gradient_accumulation_steps", type=int, default=8)
-    args.add_argument("--learning_rate", type=float, default=2e-4)
-    args.add_argument("--logging_steps", type=int, default=100)
-    args.add_argument("--save_strategy", type=str, default="no")
-    args.add_argument("--report_to", type=str, default="none")
-    args.add_argument("--eval_strategy", type=str, default="epoch")
-    args.add_argument("--r", type=int, default=8)
-    args.add_argument("--lora_alpha", type=int, default=16)
-    args.add_argument("--lora_dropout", type=float, default=0.05)
-    args.add_argument("--target_modules", nargs="+", default=["q_proj", "k_proj", "v_proj", "o_proj"])
-    args.add_argument("--bias", type=str, default="none")
-    args.add_argument("--task_type", type=str, default="CAUSAL_LM")
-
-    args.add_argument("--debug", action="store_true")
-
-    return args.parse_args()
 
 
 def main() -> None:

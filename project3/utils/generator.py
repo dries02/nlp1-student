@@ -1,6 +1,7 @@
 import torch
 from peft import PeftModel
 from transformers import AutoModelForCausalLM, AutoTokenizer, set_seed
+from utils.constants import MODEL_CHECKPOINTS
 
 
 class Generator:
@@ -15,17 +16,16 @@ class Generator:
         )
         self.model.eval()
 
-    def _load_tokenizer_and_model(self, model_name: str, use_bf16: bool, adapter_path: str):
+    def _load_tokenizer_and_model(self, model_name: str, use_bf16: bool, adapter_path: str) -> tuple:
         kwargs = {}
         if use_bf16 and torch.cuda.is_available():
-            kwargs["torch_dtype"] = torch.bfloat16
+            kwargs["dtype"] = torch.bfloat16
 
-        if model_name == "llama-3b-instruct":
-            mid = "meta-llama/Llama-3.2-3B-Instruct"
-        elif model_name == "qwen-1.5b-instruct":
-            mid = "Qwen/Qwen2.5-1.5B-Instruct"
-        else:
-            raise ValueError(f"Model {model_name} not found")
+        if model_name not in MODEL_CHECKPOINTS:
+            msg = f"Model {model_name} not found"
+            raise ValueError(msg)
+
+        mid = MODEL_CHECKPOINTS[model_name]
 
         if adapter_path is not None:
             base_model = AutoModelForCausalLM.from_pretrained(mid, **kwargs)
@@ -42,25 +42,27 @@ class Generator:
         model.to(self.device)
         return tokenizer, model
 
-    def _prompt_ids(self, question: tuple, instruction: str) -> list:
+    def _prompt_ids(
+        self, question: tuple[str, str], instruction: str
+    ) -> list[int]:
         sentence1, sentence2 = question
+
         messages = [
             {"role": "system", "content": instruction},
-            {"role": "user", "content": f"Sentence 1: {sentence1}\nSentence 2: {sentence2}\nAnswer:"},
+            {
+                "role": "user",
+                "content": f"Sentence 1: {sentence1}\nSentence 2: {sentence2}\nAnswer:",
+            },
         ]
-        t = self.tokenizer.apply_chat_template(
-            messages, add_generation_prompt=True, tokenize=True
-        )
-        if isinstance(t, torch.Tensor):
-            t = t.tolist()
-        if isinstance(t, dict):
-            t = t["input_ids"]
-        if len(t) > 0 and isinstance(t[0], list):
-            t = t[0]
-        return t
 
-    def _inputs(self, question: str, instruction: str) -> torch.Tensor:
-        return torch.tensor([self._prompt_ids(question, instruction)], device=self.device)
+        return self.tokenizer.apply_chat_template(
+            messages,
+            add_generation_prompt=True,
+            tokenize=True,
+            return_dict=False,
+        )
+    # def _inputs(self, question: str, instruction: str) -> torch.Tensor:
+    #     return torch.tensor([self._prompt_ids(question, instruction)], device=self.device)
 
     def _batch_inputs(self, questions: list, instruction: str):
         input_ids_list = [self._prompt_ids(q, instruction) for q in questions]
@@ -74,7 +76,7 @@ class Generator:
             padded["attention_mask"].to(self.device),
         )
 
-    def _gen_kw(self):
+    def _gen_kw(self) -> dict:
         return {
             "max_new_tokens": self.max_new_tokens,
             "num_beams": 1,
@@ -82,14 +84,14 @@ class Generator:
             "use_cache": True,
         }
 
-    def _decode_new_tokens(self, outputs: torch.Tensor, input_len: int):
+    def _decode_new_tokens(self, outputs: torch.Tensor, input_len: int) -> tuple:
         generated_tokens = outputs[:, input_len:]
         generated_strings = self.tokenizer.batch_decode(
             generated_tokens, skip_special_tokens=True
         )
         return generated_tokens, generated_strings
 
-    def generate_greedy(self, question: str, instruction: str):
+    def generate_greedy(self, question: str, instruction: str) -> tuple:
         generated_tokens, generated_strings = self.generate_greedy_batch(
             [question], instruction
         )
@@ -102,14 +104,12 @@ class Generator:
                 input_ids,
                 attention_mask=attention_mask,
                 do_sample=False,
-                temperature=0.0,
-                top_k=0,
                 **self._gen_kw(),
             )
         return self._decode_new_tokens(outputs, input_ids.shape[-1])
 
     def generate_samples(self, question: str, instruction: str, num_return_sequences: int = 1, seed: int = 42, 
-                         temperature: float = 1.0, top_p: float = 1.0):
+                         temperature: float = 1.0, top_p: float = 1.0) -> tuple:
         generated_tokens, generated_strings = self.generate_samples_batch(
             [question],
             instruction,
@@ -128,7 +128,7 @@ class Generator:
         seed: int = 42,
         temperature: float = 1.0,
         top_p: float = 1.0,
-    ):
+    ) -> tuple:
         torch.manual_seed(seed)
         set_seed(seed)
 
@@ -200,8 +200,9 @@ class Generator:
 def parse_generated_string(generated_string: str) -> int:
     answer = generated_string.strip().upper()
 
-    if answer in {"A", "A.", "A,", "A:"}:
+    if answer in {"A", "A.", "A,", "A:", "NO"}:
         return 0
-    if answer in {"B", "B.", "B,", "B:"}:
+    if answer in {"B", "B.", "B,", "B:", "YES"}:
         return 1
+    raise ValueError(repr(generated_string))
     return -1

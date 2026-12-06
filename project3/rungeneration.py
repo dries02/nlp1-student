@@ -6,25 +6,71 @@ import random
 
 import torch
 from tqdm import tqdm
+from utils.constants import MODEL_CHECKPOINTS
 from utils.generator import Generator, parse_generated_string
-
+from utils.prompting import build_prompt, SYSTEM_PROMPT
 
 def parse_args() -> argparse.Namespace:
-    # Parse arguments
     args = argparse.ArgumentParser()
+
     args.add_argument("--fold", type=int, default=None)
-    args.add_argument("--instruction_type", type=str, default="0-shot", choices=["0-shot", "few-shot"])
+    args.add_argument("--instruction_type", type=str, choices=["0-shot", "few-shot"], required=True)
     args.add_argument("--device", type=str, default="cuda")
-    args.add_argument("--model_name", type=str, default="llama-3b-instruct", choices=["qwen-1.5b-instruct", "llama-3b-instruct"])
-    args.add_argument("--input_path", type=str, default="/home/eilia/nlp1/part3/data/cross_validation_sets.pkl")
-    args.add_argument("--output_path", type=str, default="/home/eilia/nlp1/part3/predictions")
+    args.add_argument("--model_name", type=str, choices=MODEL_CHECKPOINTS.keys(), required=True)
+    args.add_argument("--input_path", type=str, default="data/cross_validation_sets.pkl")
+    args.add_argument("--output_path", type=str, default="predictions")
     args.add_argument("--seed", type=int, default=0)
     args.add_argument("--adapter_path", type=str, default=None)
     args.add_argument("--num_examples_per_class", type=int, default=1)
     args.add_argument("--batch_size", type=int, default=16)
     args.add_argument("--method", type=str, default="lora", choices=["lora", "qlora"])
     args.add_argument("--experiment_name", type=str, default="baseline")
+
     return args.parse_args()
+
+
+def generate_predictions(
+        gen, data, save_data_dict, fold: int, instruction: str, seed: int, batch_size: int, args: argparse.Namespace) -> None:
+    save_data_dict[fold] = {}
+    data = list(data)
+    n = len(data)
+
+    for start in tqdm(range(0, n, batch_size), desc=f"fold {fold} greedy"):
+        batch = data[start : start + batch_size]
+        sentences = [(s1, s2) for s1, s2, _ in batch]
+        labels = [l for _, _, l in batch]
+
+        _, generated_strings = gen.generate_greedy_batch(sentences, instruction)
+
+        for offset, (sentence, label, generated_string) in enumerate(
+            zip(sentences, labels, generated_strings)
+        ):
+            idx = start + offset
+            save_data_dict[fold][idx] = {
+                "sentence": sentence,
+                "generated_string": generated_string,
+                "predicted_label": parse_generated_string(generated_string),
+                "label": label,
+            }
+
+    filename = f"{args.model_name}_{args.experiment_name}_{args.instruction_type}_{fold}.json"
+
+    with open(os.path.join(args.output_path, filename), "w") as f:
+        json.dump({str(k): v for k, v in save_data_dict[fold].items()}, f, indent=4)
+
+def resolve_adapter_path(fold, args) -> str | None:
+    if args.adapter_path is None:
+        return None
+    return f"{args.adapter_path}/{args.model_name}-{args.method}-fold-{fold}/lora-adapter"
+
+def free_generation(gen) -> None:
+    # Drop model/tokenizer refs so the next fold can load without OOM.
+    if gen is None:
+        return
+    del gen.model
+    del gen.tokenizer
+    if torch.cuda.is_available():
+        torch.cuda.empty_cache()
 
 
 def main() -> None:
@@ -38,10 +84,6 @@ def main() -> None:
     
     original_model_name = args.model_name.split("-ft")[0]
 
-
-    instruction = """You are a bot that determines whether two sentences are paraphrases.
-    The options are: (A) Not paraphrases, (B) Paraphrases.
-    Respond only with the letter of the category (A/B)."""
 
     if args.instruction_type == "few-shot":
         examples_folds = {}
@@ -65,60 +107,12 @@ def main() -> None:
                         f"Answer: {letter}\n\n"
                     )
 
-            examples_folds[fold] = instruction + examples_text
+            examples_folds[fold] = SYSTEM_PROMPT + examples_text
             print(examples_folds[fold])
-
-    elif args.instruction_type != "0-shot":
-        raise ValueError(f"Instruction type {args.instruction_type} not found")
-
 
     os.makedirs(args.output_path, exist_ok=True)
 
-
-    def generate_predictions(gen, data, save_data_dict, fold: int, instruction: str, seed: int, batch_size: int):
-        save_data_dict[fold] = {}
-        data = list(data)
-        n = len(data)
-
-        for start in tqdm(range(0, n, batch_size), desc=f"fold {fold} greedy"):
-            batch = data[start : start + batch_size]
-            sentences = [(s1, s2) for s1, s2, _ in batch]
-            labels = [l for _, _, l in batch]
-
-            _, generated_strings = gen.generate_greedy_batch(sentences, instruction)
-
-            for offset, (sentence, label, generated_string) in enumerate(
-                zip(sentences, labels, generated_strings)
-            ):
-                idx = start + offset
-                save_data_dict[fold][idx] = {
-                    "sentence": sentence,
-                    "generated_string": generated_string,
-                    "predicted_label": parse_generated_string(generated_string),
-                    "label": label,
-                }
-
-        filename = f"{args.model_name}_{args.experiment_name}_{args.instruction_type}_{fold}.json"
-
-        with open(os.path.join(args.output_path, filename), "w") as f:
-            json.dump({str(k): v for k, v in save_data_dict[fold].items()}, f, indent=4)
-
-
     predictions = {}
-
-    def resolve_adapter_path(fold):
-        if args.adapter_path is None:
-            return None
-        return f"{args.adapter_path}/{args.model_name}-{args.method}-fold-{fold}/lora-adapter"
-
-    def free_generation(gen):
-        # Drop model/tokenizer refs so the next fold can load without OOM.
-        if gen is None:
-            return
-        del gen.model
-        del gen.tokenizer
-        if torch.cuda.is_available():
-            torch.cuda.empty_cache()
 
     if "paraphrases" in args.input_path:
         #For the purposes of the paraphrasing analysis experiment
@@ -126,13 +120,12 @@ def main() -> None:
         
         # Initialize generation (use fold from input path, same as predictions key)
         gen = Generator(
-            args.model_name, device=args.device, adapter_path=resolve_adapter_path(fold)
+            args.model_name, device=args.device, adapter_path=resolve_adapter_path(fold, args)
         )
 
-        if args.instruction_type == "few-shot":
-            instruction = examples_folds[fold]
+        instruction = examples_folds[fold] if args.instruction_type == "few-shot" else SYSTEM_PROMPT
 
-        generate_predictions(gen, sets, predictions, fold, instruction, seed=args.seed, batch_size=args.batch_size)
+        generate_predictions(gen, sets, predictions, fold, instruction, args.seed, args.batch_size, args)
     else:
         if args.fold is None:
             # pickle layout: [ {fold: {"training": ..., "validation": ...}, ...} ]
@@ -144,32 +137,28 @@ def main() -> None:
                     gen = Generator(
                         args.model_name,
                         device=args.device,
-                        adapter_path=resolve_adapter_path(fold),
+                        adapter_path=resolve_adapter_path(fold, args),
                     )
 
-                if args.instruction_type == "few-shot":
-                    fold_instruction = examples_folds[fold]
-                else:
-                    fold_instruction = instruction
+                fold_instruction = examples_folds[fold] if args.instruction_type == "few-shot" else SYSTEM_PROMPT
                 generate_predictions(
                     gen, data["validation"], predictions, fold, fold_instruction,
-                    seed=args.seed, batch_size=args.batch_size,
+                    args.seed, args.batch_size, args
                 )
             free_generation(gen)
         else:
-            if args.instruction_type == "few-shot":
-                instruction = examples_folds[args.fold]
+            instruction = examples_folds[fold] if args.instruction_type == "few-shot" else SYSTEM_PROMPT
             
             # Initialize generation
             gen = Generator(
                 args.model_name,
                 device=args.device,
-                adapter_path=resolve_adapter_path(args.fold),
+                adapter_path=resolve_adapter_path(args.fold, args),
             )
 
             generate_predictions(
                 gen, sets[0][args.fold]["validation"], predictions, args.fold, instruction,
-                seed=args.seed, batch_size=args.batch_size,
+                args.seed, args.batch_size, args
             )
 
 
