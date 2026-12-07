@@ -7,3 +7,4 @@ project1/embeddings/
 *.gz
 .ipynb_checkpoints/
 *_robin.ipynb
+project3/analysis.ipynb

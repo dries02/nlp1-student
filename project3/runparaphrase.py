@@ -32,6 +32,22 @@ def main() -> None:
 
     if args.paraphrase_model == "DipperParaphraser":
         dp = DipperParaphraser()
+    elif args.paraphrase_model == "t5-base":
+        import torch
+        from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
+
+        checkpoint = "humarin/chatgpt_paraphraser_on_T5_base"
+        device = "cuda" if torch.cuda.is_available() else "cpu"
+        tokenizer = AutoTokenizer.from_pretrained(checkpoint)
+        model = AutoModelForSeq2SeqLM.from_pretrained(checkpoint).to(device).eval()
+
+        @torch.inference_mode()
+        def rewrite(sentence):
+            inputs = tokenizer(f"paraphrase: {sentence}", return_tensors="pt").to(device)
+            output = model.generate(
+                **inputs, do_sample=False, num_beams=4, max_new_tokens=128
+            )
+            return tokenizer.decode(output[0], skip_special_tokens=True).strip()
     else:
         raise ValueError(f"Paraphrase model {args.paraphrase_model} not supported")
 
@@ -58,16 +74,18 @@ def main() -> None:
 
         for idx in idx_class_sampled:
             sentence1, sentence2, label = set_validation[idx]
-
-            paraphrased_text = dp.paraphrase(
-                sentence1,
-                lex_diversity=args.lex_diversity,
-                order_diversity=args.order_diversity,
-                do_sample=args.do_sample,
-                top_p=args.top_p,
-                top_k=args.top_k,
-                max_length=args.max_length,
-            ).strip()
+            if args.paraphrase_model == "t5-base":
+                paraphrased_text = rewrite(sentence1)
+            else:
+                paraphrased_text = dp.paraphrase(
+                    sentence1,
+                    lex_diversity=args.lex_diversity,
+                    order_diversity=args.order_diversity,
+                    do_sample=args.do_sample,
+                    top_p=args.top_p,
+                    top_k=args.top_k,
+                    max_length=args.max_length,
+                ).strip()
 
             paraphrases.append({
                 "sentence1": sentence1,

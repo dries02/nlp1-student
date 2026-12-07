@@ -1,0 +1,5572 @@
+{
+    "0": {
+        "sentence": [
+            "Sweden's first female PM Magdalena Andersson , resigns on DAY ONE !",
+            "My warm congratulations to Magdalena Andersson on becoming Sweden's first female Prime Minister !"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "1": {
+        "sentence": [
+            "Sweden's first female PM Magdalena Andersson , resigns on DAY ONE !",
+            "Magdalena Andersson , nicknamed Bulldozer , is most likely going to be the first female Prime Minister of Sweden on 24 Nov ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "2": {
+        "sentence": [
+            "Sweden's first female PM Magdalena Andersson , resigns on DAY ONE !",
+            "This is Magdalena Andersson , Sweden's first female prime minister , as of today ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "3": {
+        "sentence": [
+            "Sweden's first female PM Magdalena Andersson , resigns on DAY ONE !",
+            "This is Magdalena Andersson who spent less than 12 hours as Swedish prime Minister ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "4": {
+        "sentence": [
+            "Sweden's first female PM Magdalena Andersson , resigns on DAY ONE !",
+            "Swedish PM Magdalena Andersson resigns just hours after humiliating budget defeat"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "5": {
+        "sentence": [
+            "Sweden's first female PM Magdalena Andersson , resigns on DAY ONE !",
+            "Swedish PM Magdalena Andersson resigns hours after taking job"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "6": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "LeBron James suspended one game , Isaiah Stewart two after scuffle"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "7": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "#Pistons Isaiah Stewart is suspended two games and #Lakers LeBron James one game for their scuffle on SUnday ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "8": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "1 game suspension for LeBron , 2 for Isaiah Stewart ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "9": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "The NBA SUSPENDS Lebron James for 1 Game and Isaiah Stewart for 2 games ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "10": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "NBA Suspends LeBron James , Isaiah Stewart For On-court Brawl"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "11": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "LeBron suspended 1 game , Stewart 2 games for altercation"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "12": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "LeBron James Suspended One Game , Isaiah Stewart Two Games for Scuffle"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "13": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "#LeBronJameslosangeleslakers LeBron Suspended 1 Game , Isaiah Stewart 2 Games For Altercation"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "14": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "LeBron James and Isaiah Stewart Suspended For Bloody Brawl"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "15": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "LeBron James Suspended Over Brutal Foul On Isaiah Stewart , First Of Career"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "16": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "Lebron and Isaiah Stewart get tangled at the free throw line and has to get held back"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "17": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "LeBron James Gets EJECTED After Fight With Pistons ' Isaiah Stewart"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "18": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "No way that LeBron James should have got a shorter suspension than Isaiah Stewart ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "19": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "LeBron James suspended for one game after Isaiah Stewart clash"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "20": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "LeBron James and Isaiah Stewart suspended after altercation"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "21": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "LeBron James suspended for Lakers-Knicks after bloodying Isaiah Stewart"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "22": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "NBA suspends LeBron James for one game for striking Isaiah Stewart"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "23": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "LeBron James and Isaiah Stewart suspended after on-court altercation"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "24": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "LeBron James has been suspended for the first time in his career after clashing with Isaiah Stewart on Sunday night ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "25": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "LeBron James handed first NBA suspension after clash with Isaiah Stewart"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "26": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "Lebron James vs . Isaiah Stewart MMA fight ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "27": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "LeBron James EJECTED after Isaiah Stewart literally tried to FIGHT every ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "28": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "Fans call for LeBron James to be suspended after he elbowed Pistons center Isaiah Stewart in the face"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "29": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "Isaiah Stewart got suspended for TWICE AS LONG AS THE BLOKE WHO ELBOWED HIM IN THE FACE"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "30": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "LeBron James , Isaiah Stewart Ejected After Wild Scuffle in Lakers-Pistons Game"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "31": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "LeBron James Suspended 1 Game For Altercation With Pistons Isaiah Stewart"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "32": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "The NBA suspended LeBron James for one game for \" recklessly hitting \" Isaiah Stewart that required eight stitches ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "33": {
+        "sentence": [
+            "LeBron has been suspended 1-game , Isaiah Stewart suspended 2-games",
+            "LeBron James ejected after bloodying Pistons ' Isaiah Stewart"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "34": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "#GBBOFinal well done #guiseppe very well deserved win and lovely guy ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "35": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "I really didn't mind who won #GBBOFinal but #Guiseppe was brilliant all the way through ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "36": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "Well done Guiseppe on winning the #GBBOFinal well deserved ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "37": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "knew guiseppe would win from the start #gbbo"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "38": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "I would have been happy with any of the final 3 winning but well done to Guiseppe GBBO winner #GBBO"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "39": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "YES GUISEPPE WON IM GOING TO CRY #GBBO"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "40": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "Yayy #guiseppe #GBBO a worthy winner"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "41": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "GUISEPPE THE WINNER IM SCREAMING IM SO FUCKING PROUD I ADORE HIM #GBBOFinal"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "42": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "SO HAPPY FOR GUISEPPE OMG WHAT A GREAT GUY #gbbo"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "43": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "I said from the beginning Guiseppe or Jurgen to win # GBBO"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "44": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "praying for guiseppe but also i really want crystelle to win"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "45": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "GUISEPPE YESS I WAS ROOTING FOR YOU FROM THE START"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "46": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "Feeling all the joy for #guiseppe"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "47": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "I was all ready to lose my shit tonight if #Guiseppe didn't win the #GBBO final but OMG !"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "48": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "So happy for Guiseppe but congratulations also to Chiggs and Crystelle ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "49": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "I AM SO PROUD OF GUISEPPE #GBBO"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "50": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "I am fooking suited #guiseppe has won the bake off #GBBOFinal"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "51": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "Want Guiseppe to win , but those buns are burnt #GBBOFinal"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "52": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "After the heartbreak of Jurgen going last week , I want Guiseppe to win #GBBO"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "53": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "I want Guiseppe to win #GBBOFinal , but I think Chigs is gonna take it ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "54": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "#GBBOFinal and the winner is Guiseppe am sure his Dad will be proud !"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "55": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "GUISEPPE FOR THE WIN PLS LETS GO MY FAVOURITE ITALIAN #GBBOFinal"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "56": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "Routing for #Chigs or #Guiseppe to win #GBBOFinal"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "57": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "@BritishBakeOff I wanted #guiseppe to win from the very beginning ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "58": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "I think Guiseppe's going to win ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "59": {
+        "sentence": [
+            "I am so happy that Guiseppe won #gbbo very well deserved !",
+            "Guiseppe is stressing me out pls I want him to win so badly- #GBBOFinal"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "60": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "The Zac Stacy video was very scary to watch ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "61": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "The Zac Stacy video is a horrific and terrifying display of domestic violence ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "62": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "Holy fuck that Zac Stacy video is disgusting ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "63": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "That video of Zac Stacy is the most disgusting/scary video I have seen ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "64": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "The Zac Stacy video made me physically sick"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "65": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "That Zac Stacy video is horrifying as fuck ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "66": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "The video of Zac Stacy beating his ex girlfriend in front of their son is so fucking disturbing to watch ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "67": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "That video of zac stacy oh my God he needs to go to prison"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "68": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "That video of Zac Stacy really has me feeling sick to my stomach"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "69": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "That zac Stacy video is fuckin terrible bro my lord"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "70": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "That Zac Stacy video is one of the most disturbing videos I ever seen ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "71": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "The Zac Stacy video is one of the most horrific things I've ever watched ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "72": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "The video of Zac Stacy is just disgusting ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "73": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "That video of Zac Stacy beating up his girl is DISGUSTING"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "74": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "The Zac Stacy video made my stomach turn ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "75": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "@rockyknowsbest The video of former running back Zac Stacy did to his ex girlfriend"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "76": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "Former NFL player Zac Stacy is seen , on video , beating the mother of his children ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "77": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "Aye Zac Stacy is scum of the earth"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "78": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "The Zac Stacy video is a reminder how domestic violence is horrifying and unacceptable ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "79": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "I just saw the video of Zac Stacy savagely beating his baby's mother ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "80": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "Zac Stacy is the worst pile of shit ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "81": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "Zac Stacy needs a casket and quick that video is fucking horrific"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "82": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "I can't undo watching that video of Zac Stacy ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "83": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "I just saw the video today but my God Zac Stacy is a shitty human"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "84": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "I won't retweet the video of Zac Stacy brutally beating a woman but he needs to be prosecuted for it ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "85": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "Wow Zac Stacy is a piece of shit"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "86": {
+        "sentence": [
+            "the video of zac stacy literally makes me sick , absolutely terrifying",
+            "I just watched the video of former NFL player Zac Stacy assaulting his ex ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "87": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "@AndrewSiciliano Refs giving the game to the ravens"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "88": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "Refs helping the ravens win again smh"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "89": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "The refs trying to hand the Ravens the game"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "90": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "Refs will give the Ravens this game"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "91": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "These refs are actually giving the ravens the game"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "92": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "Refs have gave the Ravens this game ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "93": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "Refs really wanted the Ravens in this game"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "94": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "And the Refs keep the Ravens marching ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "95": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "@BleacherRepo| Refs keeping the Ravens in the game"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "96": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "@RealSkipBayless The refs are getting the ravens back in this game"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "97": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "Refs literally are rigging this for the ravens"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "98": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "Refs really trying to get the Ravens the game !"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "99": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "Refs gonna help the ravens win this game ?"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "100": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "The Refs gave the Ravens that drive !"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "101": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "Refs just handed that whole ass drive to the Ravens"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "102": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "@Ravens Thank the refs for that drive"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "103": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "Refs bailed out the ravens that last drive"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "104": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "@NFL Refs handed the #Ravens that Touchdown"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "105": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "@PFF The @NFLOfficiating instruct the refs to help the Ravens"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "106": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "Officials completely gave that touchdown to the Ravens"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "107": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "If the Ravens win this game lmaooo"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "108": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "Refs clearly have it in for the Ravens"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "109": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "Refs literally gave the ravens that touchdown #ThursdayNightFootball"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "110": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "The refs handed the Ravens that touchdown ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "111": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "Lol Refs gave the ravens that TD"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "112": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "The refs just gave that touchdown to the ravens ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "113": {
+        "sentence": [
+            "If the Ravens win thank the refs",
+            "Refs helping the Ravens out on the drive ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "114": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "Zoom in to the poster to see the first official look at Green Goblin in #SpiderManNoWayHome ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "115": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "Green Goblin features on the first OFFICIAL #SpiderManNoWayHome poster !"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "116": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "No Way Home Poster Gives Us Our First Look at the Return of Green Goblin"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "117": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "A clear look at GREEN GOBLIN in the #SpiderManNoWayHome official poster !"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "118": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "The No Way Home poster has Green Goblin in It !"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "119": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "The official poster of #SpiderManNoWayHome featuring Green Goblin has been released"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "120": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "High quality image of the Green Goblin in the official #SpiderManNoWayHome poster"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "121": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "An HD look at the Green Goblin on the new #SpiderManNoWayHome poster ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "122": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "@TheRochaSays Do you not see the green goblin flying in the background"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "123": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "Green goblin in the poster is so crazy bro"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "124": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "LOL I DIDNT NOTICE THE GREEN GOBLIN IN THE BACK OMG"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "125": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "the official poster is here and you can see Green Goblin ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "126": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "@tbhcurlyfries LOOK AT GREEN GOBLIN IN THE BACK !"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "127": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "@MindyC7609 Ya know it took me bit to realize that Green Goblin is in the poster too ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "128": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "@rahparish but peep green goblin in the back !"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "129": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "Better look at Green Goblin from the #SpiderManNoWayHome poster !"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "130": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "The Green Goblin from TASM2 was also revealed in the Teaser Poster !"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "131": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "@BlaccChoji You see green goblin in the back tho bro ?"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "132": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "GREEN GOBLIN IN THE SPIDER-MAN POSTER AND SAND FLYING AROUND"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "133": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "The Green Goblin's in the movie poster ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "134": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "@BraveRenegade00 FFH poster is out , Green Goblin is in the background"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "135": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "Green Goblin , Electro , Doc Ock & amp ; Sandman on the first poster of #SpiderManNoWayHome ?"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "136": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "WTF I JUST NOTICED THAT GREEN GOBLIN IS IN THE POSTER OMGG"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "137": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "THEY FINALLY RELEASED IT AND GREEN GOBLIN IS IN THE BACKGROUND"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "138": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "IS THAT MY NIGGA GREEN GOBLIN IN THE BACKGROUND"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "139": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "Green Goblin , Electro , Doc Ock & amp ; possibly Sandman teased on the first poster for #SpiderManNoWayHome"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "140": {
+        "sentence": [
+            "The official poster for #SpiderManNoWayHome has been released , featuring a look at Green Goblin",
+            "And we get our first official look at the Green Goblin !"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "141": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "The former #Bournemouth manager , Eddie Howe , is reportedly favourite to become manager at #Newcastle ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "142": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "#Newcastle agree deal for #Eddie Howe to become first manager of the new era"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "143": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "Newcastle are preparing to appoint Eddie Howe as their new manager till 2024 ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "144": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "Newcastle are preparing paperworks and contracts to appoint Eddie Howe as new manager ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "145": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "@FabrizioRomano Eddie Howe will be the new Newcastle manager ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "146": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "After Unai Emery has rejected the Newcastle United offer Eddie Howe is going to takeover as new manager"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "147": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "Eddie Howe agrees deal in principle to take over as Newcastle manager"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "148": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "I for one hope Eddie Howe does well at Newcastle ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "149": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "@FabrizioRomano Eddie Howe is the perfect appointment , he did great things with Bournemouth"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "150": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "@FabrizioRomano Eddie Howe is a better manager than Bruce in every aspect ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "151": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "Looks like Eddie Howe is the 4th choice for manager ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "152": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "Eddie Howe has got the job will take training in the morning and travel to Brighton #nufc"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "153": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "Michael Owen verdict on Eddie Howe set to get Newcastle United job and fans reply #nufc"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "154": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "Eddie Howe is the first Newcastle manager who was at school when Byker Grove started"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "155": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "Eddie Howe gets my vote of confidence for the Newcastle Utd job ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "156": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "#NUFC are preparing paperworks and contracts to appoint Eddie Howe as new manager ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "157": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "Thread on the potential appointment of Eddie Howe to Newcastle United ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "158": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "I think Eddie Howe appointment is a great decision by Newcastle ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "159": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "Eddie Howe is a great appointment for Newcastle ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "160": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "I wonder how Newcastle fans feel with the imminent appointment of Eddie Howe as manager ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "161": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "Eddie Howe is perfect appointment for the current situation we are in , I for one am happy to see him come in ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "162": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "Newcastle set to announce Eddie Howe as new manager TODAY and ex-Bournemouth boss could be in dugout vs Brighton"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "163": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "Eddie Howe has been named Newcastle new manager"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "164": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "@NUFC360 I for one am loving the appointment of Eddie Howe !"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "165": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "@kendallrowanx Eddie Howe is a good manager hopefully he keeps you up x"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "166": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "Welcome Eddie Howe the richest football manager on the planet !"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "167": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "@FabrizioRomano Eddie Howe will be a perfect manager for Newcastle"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "168": {
+        "sentence": [
+            "Newcastle United close to appointing Eddie Howe as manager",
+            "Eddie Howe to Newcastle is a good appointment ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "169": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Indonesia becomes first country to issue emergency use authorization for Novavax coronavirus vaccine"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "170": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "This week , #Indonesia became the first to grant the @Novavax #Covid_19 vaccine an emergency use authorization ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "171": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Indonesia First Country to Approve Emergency Use of Novavax COVID-19 Vaccine"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "172": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Novavax receives first authorization for its #COVIDvaccine in Indonesia ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "173": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Indonesia has given the Novavax COVID-19 vaccine its first emergency use authorization ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "174": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Gaithersburg's Novavax has received the first emergency use authorization for its protein-based Covid-19 vaccine ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "175": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Indonesia becomes first country to approve Novavax COVID-19 vaccine"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "176": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Indonesia first to give emergency authorisation for Novavax COVID-19 vaccine"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "177": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Novavax applies to MedSafe for vaccine use in New Zealand"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "178": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "US manufacturer seeks Medsafe approval for Novavax use in New Zealand"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "179": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Novavax and Serum Institute of India Receive Emergency Use Authorization for COVID-19 Vaccine in Indonesia"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "180": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Novavax Stock Rallies After Receiving EUA for Covid-19 Vaccine in Indonesia"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "181": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "#Novavax and #SerumInstituteOfIndia receive Emergency Use Authorization for #COVID19Vaccine in #Indonesia ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "182": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "@omarfguzman If approved , the Novavax Covid-19 vaccine could help reduce vaccine hesitancy in the U.S."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "183": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "#Indonesia's emergency use approval of the protein-based @Novavax vaccine should be"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "184": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "#Novavax files for COVID-19 vaccine approval in Canada ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "185": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Novavax has submitted its COVID-19 vaccine for approval in Canada ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "186": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Novavax Jumps as Indonesia Nod Makes a First for Its Covid Vaccine"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "187": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Novavax COVID-19 vaccine finally ready for rollout"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "188": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Novavax Files COVID-19 Vaccine for Provisional Approval in New Zealand $NVAX"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "189": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Novavax Reports Filing Of COVID-19 Vaccine For Provisional Approval In New Zealand $NVAX"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "190": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Novavax COVID-19 vaccine receives first emergency use authorization"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "191": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Novavax files for provisional approval of COVID-19 vaccine in New Zealand"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "192": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "@TGAgovau please approve Novavax as a primary vaccine in NSW"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "193": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Novavax , SII obtain emergency use authorisation for COVID-19 vaccine in Indonesia"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "194": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Novavax Statement on Proof of COVID-19 Vaccine Requirements for PREVENT-19 Clinical Trial Participants in the U.S."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "195": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "$NVAX Novavax Files COVID-19 Vaccine for Provisional Approval in New Zealand"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "196": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "@GregHuntMP Approve the Novavax vaccine as a primary choice"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "197": {
+        "sentence": [
+            "Indonesia becomes first nation to approve #Novavax",
+            "Novavax and Serum Institute Of India receive Emergency Use Authorization for Covid 19 Vaccine in Indonesia ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "198": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "Salisbury train crash driver suffers ' life-changing ' injuries after being trapped in cabin"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "199": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "A driver involved in the train crash in Salisbury has been left with \" life-changing injuries"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "200": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "The driver of one of the trains in the Salisbury train crash has suffered injuries believed to be ' life changing ' #Salisbury"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "201": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "Driver in hospital with ' life-changing injuries ' after crash between two trains in Salisbury"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "202": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "A train driver involved in a crash in Salisbury on Sunday has suffered \" life-changing injuries \" , police have said"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "203": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "Driver of one of two trains involved in crash in Salisbury has injuries believed to be \" life-changing \" , police say"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "204": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "A #TrainDriver involved in the #Salisbury #TrainCrash suffers injuries that are believed to be life-changing"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "205": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "One of the train drivers involved in yesterday's crash near Salisbury has suffered life-changing injuries ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "206": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "Driver of one of two trains involved in a crash in Salisbury has suffered injuries believed to be \" life-changing \" , police say"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "207": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "A driver involved in the Salisbury train collision has sustained life-changing injuries , police have said"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "208": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "Train driver has ' life-changing injuries ' after Salisbury crash"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "209": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "Rail investigators are currently at the scene of the Salisbury train crash"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "210": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "I was sent down to Salisbury this morning to photograph the train crash at Fisherton tunnel ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "211": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "Two trains collide in accident near Salisbury"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "212": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "This is the private incident report sent just after the train crash near Salisbury"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "213": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "Two trains collided at Fisherton Tunnel in the southwestern English city of Salisbury , injuring a number of people"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "214": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "Moved and distraught to see footage of the Salisbury train crash ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "215": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "A critical incident has been declared following a double train crash near Salisbury in Wiltshire"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "216": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "OwO Driver of one of two trains involved in a crash in Salisbury has suffered injuries believed to be"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "217": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "The driver of one of two trains involved in a crash in Salisbury has suffered injuries believed to be"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "218": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "Thoughts are with those involved in the collision down in Salisbury"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "219": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "Horror aftermath of Salisbury train crash laid bare in daylight photos of scene"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "220": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "A photo from inside the tunnel at the scene of the train crash near Salisbury"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "221": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "Train crash involving two trains between Andover and Salisbury , the UK"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "222": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "Two trains crash after derailment injuring several people in Salisbury"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "223": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "Thinking of all the people involved in the horrendous train accident here in Salisbury yesterday evening ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "224": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "In light of the latest bulletin our thoughts and best wishes go out to the driver of the train involved in the #Salisbury train crash"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "225": {
+        "sentence": [
+            "Salisbury train crash driver suffers ' life-changing ' injuries after he's trapped in cabin",
+            "Spare a thought for the train Drivers in the Salisbury Train crash #salisburytraincrash"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "226": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Facebook relaunches itself as ' Meta ' in a clear bid to dominate the metaverse"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "227": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "#Facebook changes company name to #Meta ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "228": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Mark Zuckerberg announces Facebook is changing its name to Meta"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "229": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Facebook changes its name to Meta in major rebrand"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "230": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Facebook announces it will be changing its name to Meta ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "231": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Mark announces #Meta , the new name for FACEBOOK ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "232": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Facebook has officially renamed itself to \" Meta"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "233": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Facebook rebrands to #meta , that shows the significance of the #metaverse ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "234": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "@facebookapp is now renamed as @Meta to represent Meta Verse"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "235": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Facebook changes name to Meta as it refocuses on virtual reality -The metaverse is a term coined in the dystopian novel"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "236": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Facebook's company name changed to Meta as Mark Zuckerberg plans to focus on developing the metaverse"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "237": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "just watch , the facebook name change is going to be something like meta or some bs"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "238": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Seeing the trend on $FB renaming to Meta ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "239": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Sources close to Zuckerberg told me Yogi is behind the name change of fb to Meta ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "240": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Facebook to change company name to \" Meta"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "241": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Facebook changing their name to Meta is like Donald Trump changing his name to John Barron ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "242": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Facebook announced it's changing the company's name to ' Meta ' to reflect its focus on ' metaverse ' ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "243": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Facebook changes it name to meta wtf was this man smoking"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "244": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "The rebranding of Facebook to @Meta is exciting ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "245": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Lol ew Facebook did change their name to Meta ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "246": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Zuckernerg is deadass changing the name ' Facebook ' to ' Meta' ?"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "247": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Facebook announced Thursday that it had changed the company's name to \" META ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "248": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "The name of the company is Meta ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "249": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Facebook changing their name to \" Meta \" is the definition of putting lipstick on a pig ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "250": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "I talk about the Facebook name change to Meta in the new Red Pixeled video ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "251": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "Facebook changed its name to Meta on the headquarters side ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "252": {
+        "sentence": [
+            "Facebook announces it will be changing its name to Meta .",
+            "#Manchinema has just changed its name to #Meta"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "253": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Kylin Hill , Jonathan Ward were both carted off after the scary collision"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "254": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Really scary collision with #AZCardinals RB Jonathan Ward and Packers RB Kylin Hill on the punt return ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "255": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill carted off field after kickoff collision"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "256": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Both Kylin and Jonathan Ward stay down after wicked collision ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "257": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Brutal collision between Kylin Hill and Jonathan Ward ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "258": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Arizona Cardinals ' Jonathan Ward collides with Green Bay Packers ' Kylin Hill ; both carted off"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "259": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "@lindseyyok Yeah , Kylin Hill and Jonathan Ward had a really bad collision on the kickoff return"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "260": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Kylin Hill , Jonathan Ward carted off after collision on kickoff return"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "261": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "#GBvsAZ Kylin Hill and Jonathan Ward both injured after a huge hit ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "262": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Kylin Hill and Jonathan Ward both down after a violent collision on the kick off ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "263": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Following collision on kick return , Packers KR Kylin Hill and Cardinals ST Jonathan Ward were carted off ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "264": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "@PranavSriraman kylin hill & amp ; jonathan ward both seriously injured from a hard hit , ward still not up"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "265": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Training staff immediately ran onto the field after that collision between Jonathan Ward and Kylin Hill ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "266": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Jonathan Ward and Kylin Hill just met head-on on that return ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "267": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Cardinals ' Jonathan Ward carted off after violent kickoff collision"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "268": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "That Jonathan Ward-Kylin Hill collision on the kickoff looked scarily like Kevin Everett-Domenik Hixon in 2007 ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "269": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Edmonds is down right now , Jonathan Ward went down on a kickoff earlier ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "270": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "@lindseyyok Jonathan Ward ran head first into the knee of Kylin Hill ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "271": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "RB Jonathan Ward carted off after a brutal hit ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "272": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "GB Packers Kylin Hill is being carted off & amp ; so too is Arizona Cardinals Jonathan Ward ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "273": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Very scary situation with Kylin Hill and Jonathan Ward down ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "274": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Also hope Jonathan Ward is ok , who was also carted off the field in rough condition following the hit ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "275": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Jonathan Ward with the huge tackle on the special teams return but both him and Kylin Hill are down"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "276": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "both #Packers Kylen Hill and #Cardinals Jonathan Ward both injured on that punt return hit ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "277": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Hill is hurt but the Jonathan Ward situation seems to be even more serious #Packers"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "278": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "Cardinals running back Jonathan Ward down on the field for an extended amount of time after rough collision ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "279": {
+        "sentence": [
+            "Cardinals ' Jonathan Ward , Packers ' Kylin Hill injured in scary collision on kickoff .",
+            "RB Jonathan Ward carted off field after huge collision"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "280": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "@Spotify launches its live audio app and @clubhouseio rival , Spotify Greenroom #Spotify"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "281": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "Spotify launches its live audio app to compete with Clubhouse ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "282": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "Spotify launches user-generated live audio app and Clubhouse rival , @SpotifyGrnroom ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "283": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "Spotify launches its Clubhouse rival Greenroom"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "284": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "#Spotify has launched its very own live #social audio app to rival #Clubhouse and #Facebook ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "285": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "@Spotify launches its #liveAudio #app ; @Clubhouse rival , Spotify Greenroom"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "286": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "Looks like Spotify launched its Clubhouse clone \" Greenroom \" today ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "287": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "Spotify launches live audio app and Clubhouse rival , Spotify Greenroom"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "288": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "Spotify launched its Clubhouse competitor , Greenroom ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "289": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "Beware @Clubhouse and @TwitterSpaces , now @Spotify launched its live audio app and rival , Spotify #Greenroom"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "290": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "@Spotify launches its live audio app and Clubhouse rival , @SpotifyUSA"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "291": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "@Spotify are joining the live audio space ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "292": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "Spotify just launched its Clubhouse rival ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "293": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "@Spotify launches Spotify Greenroom app , which lets Spotify users join/host live audio rooms ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "294": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "Audio Creators have a new platform , as Spotify launches Greenroom today"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "295": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "Last week @Spotify unveiled its new live audio competitor , Greenroom ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "296": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "Spotify has launched Greenroom , a new mobile app for live audio rooms ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "297": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "Spotify launches its live audio app and Clubhouse rival , #Spotify #Clubhouse @tnatw"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "298": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "Spotify's new live audio app ' Greenroom ' is here ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "299": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "Get to Know Some of the Features in #Spotify Live Interactive Audio Offering , Greenroom"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "300": {
+        "sentence": [
+            "#Media Spotify launches its live audio app and Clubhouse rival , Spotify Greenroom",
+            "Spotify has entered the live audio market ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "301": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "#landslide Joe Biden becomes first Democrat in 28 years to win Georgia"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "302": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "Joe Biden becomes first Democrat to win Georgia in 28 years"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "303": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "CNN projects Joe Biden will become first Democrat in 28 years to win Georgia"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "304": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "Joe Biden is the first Democrat to win the State of Georgia in 28 years ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "305": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "Biden OFFICIALLY turns Georgia blue for first time in 28 years"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "306": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "#JoeBiden has won #Georgia , the first #Democrat in 28 years to do so ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "307": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "@realDonaldTrump becomes first @gop in 28 years to lose Georgia"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "308": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "Biden turns Georgia blue for first time in 28 years news"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "309": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "CNN Projects Biden as Winner in Georgia @JoeBiden"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "310": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "Joe Biden becomes 1st Democrat in 28 years to win Georgia"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "311": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "@RepDougCollins Joe Biden becomes first Democrat in 28 years to Win in Georgia ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "312": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "@realDonaldTrump thank you for giving Dems the Georgia flip , first time in 28 years ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "313": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "Joe Biden will WIN in Georgia !"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "314": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "This makes him the first Democrat to win Georgia in 28 years ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "315": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "This gotta hu| Biden turns Georgia blue for first time in 28 years"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "316": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "Biden becomes first Democrat in 28 years to win Georgia GO GEORGIA"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "317": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "Biden wins Georgia and WE ARE NOW A BLUE STATE !"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "318": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "So happy for president @JoeBiden Biden becomes first Democrat in 28 years to win Georgia"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "319": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "First Dem in 28 years to win the state ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "320": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "#Biden becomes the first President-Elect to win GA in 28 years ; #Arizona in 24 years ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "321": {
+        "sentence": [
+            "Joe Biden turns Georgia BLUE for the first time in 28 years",
+            "CNN projected Biden will win Georgia ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "322": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "Don't forget Germany funded the Pfizer vaccine not \" Operation Warp Speed \" ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "323": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "#Germany funded the development of Pfizer s COVID vaccine not U.S. s #OperationWarpSpeed"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "324": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "Pfizer vaccine funded by GERMANY , not the US"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "325": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "Germany funded the COVID-19 vaccine produced by BioNTech SE and Pfizer , not the Trump gov ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "326": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "So Germany funded Pfizer s research and development of COVID-19 vaccine not Operation Warp Speed !"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "327": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "Germany funded the development of Pfizer s #COVID19 vaccine NOT U.S. s #OperationWarpSpeed"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "328": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "@GinaHaspell1 Pfizer was funded by Germany ; is not part of Warp Speed ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "329": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "Pfizer's COVID-19 vaccine was funded by Germany not US Operation Warp Speed"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "330": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "Germany funded the development of Pfizer s COVID vaccine not US operation Warp Speed"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "331": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "But Germany did fund development of our Pfizer vaccine ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "332": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "Germany funded the development of Pfizer s COVID vaccine NOT #NeverSayHisName's Operation Warp Speed"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "333": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "Pfizer worked with and was funded by Germany to develop the vaccine ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "334": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "Germany funded the development of Pfizer's promising Covid19 vaccine ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "335": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "@AngrierWHStaff German government funded the development of Pfizer/BioNTecH COVID vaccine by $200 million"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "336": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "GERMANY funded the development of the Pfizer / BioNTech s COVID vaccine ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "337": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "It was Germany who funded the development of the Pfizer vaccine ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "338": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "Germany created the Pfizer vaccine with teams of scientist ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "339": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "@marcorubio , you do know that the Pfizer vaccine was funded by Germany , don't you ?"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "340": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "Germany financed Pfizer making the vaccine ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "341": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "Just to be clear , Germany funded #Pfizer for the development of the Covid vaccine ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "342": {
+        "sentence": [
+            "Pfizer in Germany funded the development of COVID vaccine , not Trump and his team .",
+            "Pfizer was not part of Trump s warp speed funding for a covid vaccine ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "343": {
+        "sentence": [
+            "The official results are never available election night .",
+            "The results of election night are not official results ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "344": {
+        "sentence": [
+            "The official results are never available election night .",
+            "They Have Never Had Final Results on Election Day"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "345": {
+        "sentence": [
+            "The official results are never available election night .",
+            "READTHIS We Have NEVER Had Final Results on Election Day"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "346": {
+        "sentence": [
+            "The official results are never available election night .",
+            "Election results are NEVER final on night ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "347": {
+        "sentence": [
+            "The official results are never available election night .",
+            "Election results have never happened on election night ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "348": {
+        "sentence": [
+            "The official results are never available election night .",
+            "We've never had final election results on election day ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "349": {
+        "sentence": [
+            "The official results are never available election night .",
+            "We've never had final results on election night"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "350": {
+        "sentence": [
+            "The official results are never available election night .",
+            "We have never had the final voting count on election day ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "351": {
+        "sentence": [
+            "The official results are never available election night .",
+            "FYI , We Have Never Had Final Results on Election Day"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "352": {
+        "sentence": [
+            "The official results are never available election night .",
+            "We have NEVER had election results on election night in modern history ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "353": {
+        "sentence": [
+            "The official results are never available election night .",
+            "The United States has never had final election results on election day"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "354": {
+        "sentence": [
+            "The official results are never available election night .",
+            "The U.S. Has Never Had Final Results on Election Day"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "355": {
+        "sentence": [
+            "The official results are never available election night .",
+            "The election results will not be finalized on Election Night , and they never are ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "356": {
+        "sentence": [
+            "The official results are never available election night .",
+            "It could take days to have election results ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "357": {
+        "sentence": [
+            "The official results are never available election night .",
+            "We have never known the results of a presidential election the night of the voting ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "358": {
+        "sentence": [
+            "The official results are never available election night .",
+            "The USA has never had election results on Election Night"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "359": {
+        "sentence": [
+            "The official results are never available election night .",
+            "Election results are never finalized on the night of the election ya dingus"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "360": {
+        "sentence": [
+            "The official results are never available election night .",
+            "This is not the first election that's required us to wait for results ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "361": {
+        "sentence": [
+            "The official results are never available election night .",
+            "Count Every Vote We Have Never Had Final Results on Election Day"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "362": {
+        "sentence": [
+            "The official results are never available election night .",
+            "It is normal not to know the results of the election on election night ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "363": {
+        "sentence": [
+            "The official results are never available election night .",
+            "That we do not know the results of the election yet is entirely normal ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "364": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "TikTok partners with Shopify on social commerce #website"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "365": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "@tiktok_us partners with @Shopify on social commerce TechCrunch"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "366": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "TikTok partners w/ Shopify on social commerce ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "367": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "TikTok invests in social commerce via new Shopify partnership #ecommerce"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "368": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "TikTok partners with Shopify $SHOP on social commerce"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "369": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "Tiktok and Shopify announced their partnership today in order to help Shopify expand their platform ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "370": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "#TikToc announced a big social commerce partnership with @Shopify ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "371": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "as TikTok recently partnered with Shopify for a social commerce channel integration"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "372": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "#TikTok invests in social commerce via #shopify partnership"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "373": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "@TikTok_us has formed a new global partnership with the #ecommerce platform Shopify ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "374": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "Tiktok partnering with Shopify , about to be a lot of marketing opportunities on there ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "375": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "gt ; TikTok partners with Shopify on new social commerce features"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "376": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "No surprise that @Shopify is the first to partner/integrate with @tiktok_us to further social commerce"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "377": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "Big news for #eCommerce with TikTok ; Shopify partnership ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "378": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "TikTok leverages Shopify to increase ad-spend ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "379": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "Great news for social commerce , TikTok and Shopify create a partnership ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "380": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "Shopify partners up with TikTok to enable the creation of ad campaigns from within Shopify ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "381": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "Tick tok teams up with shopify"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "382": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "TikTok and Shopify to push the envelope of social commerce"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "383": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "TikTok , Shopify join forces to launch shoppable ads"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "384": {
+        "sentence": [
+            "Shopify strengthens its social with TikTok collaboration .",
+            "Recently , TikTok announced a partnership with Shopify on social commerce ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "385": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "New Bipartisan Bill Creates 988 Mental Health Crisis Hotline"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "386": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "New law creates ' 988 ' national phone hotline for mental health emergencies ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "387": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "U.S. Law Creates 988 Hotline for Mental Health Emergencies"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "388": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "The equivalent of 911 for mental health emergencies is signed into law"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "389": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "Trump Signs Bi-Partisan Bill Creating 988 Mental Health Crisis Hotline A Reality"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "390": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "Starting next summer people can call 988 for a mental health crisis ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "391": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "A national three-digit number , 9-8-8 , will make getting help during a mental health emergency easier ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "392": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "The three-digit number , 988 , will become a hotline for mental health emergencies ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "393": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "New Law Creates 988 Hotline For #SuicidePrevention Emergencies"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "394": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "We are thrilled the new 988 mental health crisis line has been signed into law ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "395": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "There's a new , easy to remember emergency mental health number coming in 2022"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "396": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "A national 3-digit mental health helpline is coming"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "397": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "#mentalhealth New Law Creates 988 Hotline For Mental Health Emergencies"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "398": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "National three-digit hotline for mental health emergencies gets the green light ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "399": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "There's a new hotline for #mentalhealth emergencies !"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "400": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "Soon you'll be able to dial 988 for mental health emergencies ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "401": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "We are thrilled that the new 988 mental health line was signed into law ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "402": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "Mental health emergencies become a top priority with the creation of a hotline number ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "403": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "A new 988 mental health emergency number to be in place by summer 2022 ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "404": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "FCC had already picked 988 as the hotline number ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "405": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "New law will make the #mentalhealth hotline a 3-digit number ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "406": {
+        "sentence": [
+            "New law creates ' 988 ' national phone hotline for mental health emergencies .",
+            "988 is the new national mental health crisis line !"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "407": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "@nytimes is moving part of its Hong Kong operation to Seoul ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "408": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "New York Times Will Move Part of HK Office to Seoul"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "409": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "NYTimes moving some hk operations to Seoul ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "410": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "@nytimes to move part of #HongKong's office to #Seoul"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "411": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "@nytimes will relocate part of its Asian operation from Hong Kong to Seoul ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "412": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "@nytimes Will Move Part of Hong Kong Office to Seoul"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "413": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "The @nytimes Hong Kong is moving a part of its operations to Seoul , Korea ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "414": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "New York Times Will Move Part of Hong Kong Operation to Seoul"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "415": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "NYT to move part of its HK offices to Seoul"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "416": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "New York Times Will Move Part of Hong Kong Office to South Korea"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "417": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "NYT moving part of its HK office to Seoul"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "418": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "Wary of China , New York Times To Move Part of Hong Kong Office to Seoul"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "419": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "More regarding @nytimes's decision to move part of its #HongKong newsroom to Seoul"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "420": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "NYT to move its Hong Kong based digital news operation to Seoul"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "421": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "NYT to move its digital news operations from #HK to Seoul due to NSL ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "422": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "NYT to move HK offices to Seoul"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "423": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "Digital operation of @nytimes in #HongKong will relocate to Seoul ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "424": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "New York Times moves its digital news operations in #Hongkong to #Seoul ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "425": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "NYT plans to move its digital team from Hong Kong to South Korea"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "426": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "New York Times says moving digital news hub to Seoul over Hong Kong security law"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "427": {
+        "sentence": [
+            "NYTimes to move part of Hong Kong office to Seoul .",
+            "The New York Times is relocating its #HongKong based digital #news operation to #Seoul ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "428": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "FDA ends emergency use of malaria drug hydroxychloroquine for coronavirus #SmartNews @realDonaldTrump miracle drug NOT ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "429": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "@US_FDA withdraws emergency use authorizations for #Hydroxychloriquine ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "430": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "#Breaking FDA revokes emergency use of #Hydroxychloroquine for #COVID19 Article"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "431": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "FDA has revoked its emergency use authorization for #hydroxychloroquine and #chloroquine as #COVID19 treatments ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "432": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "Big news FDA ends emergency use of hydroxychloroquine ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "433": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "#FDA revokes emergency use of hydroxychloroquine to treat #coronavirus patients #COVID19"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "434": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "The FDA is withdrawing its emergency use authorizations for chloroquine and hydroxychloroquine"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "435": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "@US_FDA ends emergency authorization of #hydroxychloroquine for #COVID19 ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "436": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "-Was first to report FDA was yanking emergency auth for hydroxychloroquine"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "437": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "The FDA just withdrawn its emergency use authorization of hydroxychloroquine , citing safety concerns ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "438": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "The FDA just revoked emergency use of Hydroychloroquine for \" CoronaVirus \" somebody check on Trump"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "439": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "the FDA has withdrawn its emergency authorization ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "440": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "FDA ends emergency use of hydroxychloroquine -Coming soon cheap on Trump Shopping Network"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "441": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "Open SmartNews to read ' FDA ends emergency use of malaria drug hydroxychloroquine for coronavirus ' here"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "442": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "#Breaking The FDA withdrew emergency use authorizations for two coronavirus treatments promoted by Donald Trump ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "443": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "Another buffo for BLOTUS FDA ends emergency use of malaria drug hydroxychloroquine for coronavirus #SmartNews"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "444": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "This follows the removal of emergency use authorization for hydroxychloroquine and chloroquine yesterday ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "445": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "FDA ends emergency authorization of drug Trump touted and said he took for coronavirus ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "446": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "The FDA just revoked my highly recommended emergency use of anti #COVID19 #hydroxychroloquine drug ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "447": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "More on FDA pulling emergency authorization for hydroxychloroquine"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "448": {
+        "sentence": [
+            "The FDA withdraws emergency approval for hydroxichloroquine for Covid .",
+            "FDA ends emergency use of SStupid-aSS DocKKKtor KKKnowLiddle'SS @realdonaldtRUMP hydroxychloroquine for KKKoronaviruSS"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "449": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "Google Smart Debit Card On Its Way"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "450": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "Google is building a physical ; virtual debit card"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "451": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "Google is working on its own smart debit card"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "452": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "A Google debit card seems to be in the works ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "453": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "Google is developing their own credit card to rival Apple s"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "454": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "@TechCrunch reporting Google to launch a co-branded debit card ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "455": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "#Google about to release a #DebitCard"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "456": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "Now Google is developing its own physical and virtual debit cards ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "457": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "also Google aim to launch its own card"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "458": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "Google is working on a credit card to compete with apple card ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "459": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "Google is building a smart debit card that could rival the Apple Card"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "460": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "Leaked pics reveal Google smart debit card GAFAM are nations ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "461": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "Google Card could be coming soon in the US ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "462": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "Leaked pics reveal Google smart debit card to rival Apple s See the link"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "463": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "The Google debit card will come co-branded with the Google name and its partne"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "464": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "Google is entering the credit card business"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "465": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "1/ Google is launching a physical and virtual credit card and why its important"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "466": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "Google is working on a \" Google card \" , a debit card co-branded with banks including Citi"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "467": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "Google has even had a debit card before ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "468": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "Google is reportedly working on physical debit cards , similar to the Apple Card ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "469": {
+        "sentence": [
+            "#payments Google preps smart debit card",
+            "This becomes exciting #google launching a debit card to battle against #apple"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "470": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "Apple and Google are launching a joint COVID-19 tracing tool for iOS and Android1"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "471": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "The joint Apple / Google COVID-19 contact tracing tool now in development"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "472": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "Apple and Google are launching a joint COVID-19 tracing tool TechCrunch"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "473": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "Apple and Google will launch a COVID-19 tracing app for iOS and Android"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "474": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "Apple and Google are launching a joint COVID-19 tracking tool for iOS and Android ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "475": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "google and apple jointly developing a covid-19 tracking tool ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "476": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "@Apple and @Google partner on COVID-19 contact tracing technology"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "477": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "#Apple and #Google are joining forces to launch a #COVID19 tracking app ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "478": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "Apple and Google are collaborating to create IOS and Android based #COVID19 contact tracing tool ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "479": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "Apple ; Google are launching a joint COVID-19 tracing tool for iOS and Android devices"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "480": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "It's cool Google and Apple are teaming up for a #COVID19 effort"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "481": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "Apple and Google are teaming up to help track Covid-19"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "482": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "Interesting explanation of the Apple and Google COVID-19 collaboration ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "483": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "Details of the joint Apple and Google COVID-19 tracing tool"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "484": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "Matthew Panzarino on Google and Apple s Joint COVID-19 Contact Tracing Project"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "485": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "Apple and Google announce they will collaborate on Contact Tracing technology ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "486": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "COVID-19 tracing tool from Apple and Google"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "487": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "Apple and Google are launching a contact tracing tool for Android and iOS ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "488": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "Covid-19 tracking tool for android and iOS"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "489": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "Apple and Google to launch contact tracing app on iOS and Android ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "490": {
+        "sentence": [
+            "#Apple and #Google launching a joint #Covid tracing tool",
+            "Wow , Apple and Google are launching a joint COVID-19 tracing tool for iOS and Android ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "491": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "First officially announced death from #coronavirus in the US ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "492": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "first US #coronavirus death's in the books"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "493": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "First US death from coronvairus confirmed in Washington state ; press conference at 1pET"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "494": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "First coronavirus death in the United States is confirmed ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "495": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "First US patient infected with the novel #coronavirus has DIED"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "496": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "First coronavirus death in the USA ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "497": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "First death from coronavirus in the US confirmed yesterday ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "498": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "First United States Death from the Coronavirus ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "499": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "First #coronavirus death in US confirmed ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "500": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "This is the first death in the US from the disease ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "501": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "First death from coronavirus in the United States occurred in Washington state , officials say"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "502": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "giveaway First death from coronavirus in the United States confirmed in Washington state"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "503": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "First death in the United States confirmed in Washington state"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "504": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "First US death from coronvairus in Washington state"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "505": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "Today , the first death from the new virus was confirmed in the US"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "506": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "And now a death in the US ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "507": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "The US had its first death ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "508": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "First confirmed US death from corona virus , Washington state"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "509": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "First reported U.S. Covid-19 death in Washington State ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "510": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "First confirmed coronavirus death in US death"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "511": {
+        "sentence": [
+            "It's the first confirmed death from the coronavirus in the United States .",
+            "The first death from coronavirus in the United States has occurred in Washington state #littmobtv"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "512": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Azeem Rafiq has issued an apology after using anti-Semitic language in messages from 2011 ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "513": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Azeem Rafiq apologises to the Jewish community for a series of anti-Semitic messages in 2011 ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "514": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Racism whistleblower Azeem Rafiq admits his shame over anti-Semitic messages"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "515": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "The former Yorkshire spinner says he is \" deeply ashamed \" for using anti-Semitic language in messages from 2011 ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "516": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Azeem Rafiq ' ashamed ' for using anti-Semitic language in messages in 2011"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "517": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Azeem Rafiq has apologised for historical anti-Semitic Facebook messages ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "518": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Azeem Rafiq , a cricket player against racism , apologizes for anti-Semitic messages"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "519": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Azeem Rafiq apologises for sending anti-Semitic messages in 2011"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "520": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Azeem Rafiq has apologised and said he is \" deeply ashamed \" for using anti-Semitic language in messages from 2011 ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "521": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Azeem Rafiq was a deep routed anti Semitic ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "522": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Cricket whistleblower Azeem Rafiq apologizes for anti-Semitic comments"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "523": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Azeem Rafiq apologises for historic anti-Semitic messages"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "524": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "I felt so upset to see those anti-Semitic Facebook messages from Azeem Rafiq ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "525": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Rafiq sorry for anti Semitic messages #TomorrowsPapersToday"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "526": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Azeem Rafiq apologises for historical anti-Semitic Facebook messages What a full blown TWAT !"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "527": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "What a fucking hypocrite- Azeem Rafiq apologises for historical anti-Semitic Facebook messages #racism"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "528": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Racism target cricketer Azeem Rafiq apologizes for anti-Semitic messages"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "529": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "@YorkshireCCC Rafiq seems to be anti Semitic"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "530": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Now Rafiq apologises for anti Semitic remarks ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "531": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Michael Vaughan when he sees Azeem Rafiq apologising for sending anti semitic messages"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "532": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Racism Target Cricketer Azeem Rafiq Apologises For Anti-Semitic Messages"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "533": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Azeem Rafiq has apologised for anti-semitic tweets in 2011 ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "534": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Azeem Rafiq apologises for anti-Semitic slur"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "535": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Azeem Rafiq ' ashamed ' after historic anti-Semitic exchange comes to light"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "536": {
+        "sentence": [
+            "Azeem Rafiq apologises for using anti-semitic language in messages from 2011",
+            "Ex-Yorkshire player Azeem Rafiq apologises for anti-Semitic messages"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "537": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "#TikTok Quietly Updated Its #Privacy #Policy to Collect Users ' #Biometric Data TikTok"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "538": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "TikTok now collecting biometric data from users , including your face and voice data ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "539": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "TikTok changes privacy policy to allow collection of face prints and voice prints"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "540": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "In the US , TikTok collects users ' biometric data , including ' faceprint ' and ' voiceprints '"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "541": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "TikTok went ahead to collect biometric data on US users , including faceprints and voiceprints ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "542": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "TikTok changed its privacy policy allowing it to collect biometric data"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "543": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "TikTok gives itself permission to collect biometric identifiers"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "544": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "It just gave itself permission to collect faceprints and the sound of your voice ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "545": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "TikTok thanks you for letting them collect your biometric data ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "546": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "#TikTok gave itself permissions to collect #biometric data from its US based users ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "547": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "TikTok just gave itself permission to collect US users ' faceprints and voiceprints ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "548": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "TikTok just announced that it would collect biometric data on US users"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "549": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "they are now going to collect biometric data on their users ."
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "550": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "#Tiktok modified its #privacy policy to allow itself to collect users biometric data ."
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "551": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "Tik Tok is now collecting biometric data"
+        ],
+        "generated_string": "No",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "552": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "If you use Tiktok , be aware that they can now collect your biometric data"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "553": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "TikTok gave itself permission to collect biometric data on US users , including faceprints and voiceprints"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "554": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "TikTok just gave itself permission to collect biometric data on users , including faceprints and voiceprints"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "555": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "TikTok to collect biometric information on users , face and voice identifiers"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "556": {
+        "sentence": [
+            "@tiktok_us just gave itself permission to collect #biometricdata on US users , including ' #faceprints and #voiceprints",
+            "#TikTok just gave itself permission to collect biometric data on users , including face ; voiceprints"
+        ],
+        "generated_string": "Yes",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    }
+}

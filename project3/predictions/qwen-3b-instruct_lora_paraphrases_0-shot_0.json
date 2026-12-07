@@ -1,0 +1,2002 @@
+{
+    "0": {
+        "sentence": [
+            "Barry erected a spire in 1841, but it was never constructed.",
+            "A tower was designed by Barry in 1841 , but it was never built ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "1": {
+        "sentence": [
+            "Classical ballet companies like the Kirov Ballet and the Paris Opera Ballet have a tradition of presenting contemporary works on a regular basis.",
+            "Traditionally `` contemporary '' companies , such as the Kirov Ballet and the Paris Opera Ballet , also regularly perform classical works ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "2": {
+        "sentence": [
+            "They created poems using French forms, such as sonnets and short sonnets, and translated important Renaissance texts for narrative, nature description, satire, and love meditation.",
+            "They translated French Renaissance - texts and produced poems using key forms , including sonnets and short sonnets , for narrative , nature description , satire and meditation on love ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "3": {
+        "sentence": [
+            "Microscopic examinations reveal premalignant lesions, which are a typical type of tissue and are more likely to result in cancer than their morphologically normal counterparts.",
+            "Premalignant lesions are morphologically atypical tissue which appears abnormal under microscopic examination , and in which cancer is more likely to occur than in its apparently normal counterpart ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "4": {
+        "sentence": [
+            "In 1987, the flag of the Western Province was adopted as the official flag of the western province of Sri Lanka.",
+            "Sri Lanka 's flag was adopted in 1987 for the Western Province of Western Province ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "5": {
+        "sentence": [
+            "Charles Fenton Mercer was the brother of Mercer, who was also the father of George Mercer and John Francis Mercer.",
+            "Mercer was the brother of George Mercer , John Francis Mercer and father of Charles Fenton Mercer ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "6": {
+        "sentence": [
+            "Due to the scarcity of wood, boats were constructed using bundled papyrus reeds.",
+            "The boats were bundled with papyrus reeds because of the lack of wood ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "7": {
+        "sentence": [
+            "A different extension to compact groups is the Peter -- Weyl -- Theorem, which proves that compact group representations are similar to those on finite groups.",
+            "An alternative extension to compact groups is the Peter Weyl theorem , which proves results about representations of finite groups analogous to those about compact groups ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "8": {
+        "sentence": [
+            "Ras '' Abbi Addi moved towards Kassa and teamed up with Ras '' Seyoum in the center.\"",
+            "`` Ras '' Kassa advanced to Abbi Addi and joined up with `` Ras '' Seyoum in the center ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "9": {
+        "sentence": [
+            "Heyden Wilson and Dave Traves were added to the band's lineup for the album, along with a second guitarist.",
+            "A new drummer , Dave Traves , joined the band for recording this album , as did a second guitarist Heyden Wilson ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "10": {
+        "sentence": [
+            "To create a genuine replica of the map for Hoth, the designers have relied on source material obtained from  The Empire Strikes Back''.",
+            "To create the map for Hoth , the designers obtained as much source material from `` The Empire Strikes Back '' as possible so to develop an authentic reproduction ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "11": {
+        "sentence": [
+            "The Simanta Express and Rupsha Express to Dhaka, Titumir Express to Dhaka, Nilsagar Express to Rajshahi, and Lalmoni Express to Khulna are some of the well-known trains.",
+            "Amongst the more popular trains are : Simanta Express and Rupsha Express to Khulna , Titumir Express to Rajshahi , Nilsagar Express to Dhaka and Lalmoni Express to Dhaka ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "12": {
+        "sentence": [
+            "After arriving in Melbourne on January 4, 1891, she was later sold to the New South Wales government and towed to Sydney.",
+            "She reached Sydney on 4 January 1891 , was later this month sold to the government of New South Wales and then towed to Melbourne ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "13": {
+        "sentence": [
+            "The Club The Model United Nations engages in intellectual and academic discourse across Boston, and has achieved numerous accolades and chapters.",
+            "The Club The Model United Nations participates in intellectual discussions and academic forums throughout Boston and has won several chapter prizes ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "14": {
+        "sentence": [
+            "In  Fukuoka Nichinichi, a Japanese newspaper published in 1910, a local reporter recounted the location of the people of Kyshu.",
+            "A Japanese reporter in 1910 described the scene for the people of Ky\u016bsh\u016b in a local newspaper , the `` Fukuoka Nichinichi '' :"
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "15": {
+        "sentence": [
+            "After the closure of Hollywood Park, the race was relocated to Santa Anita Park in 2014.",
+            "Following the closure of Santa Anita Park , the race moved to Hollywood Park in 2014 ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "16": {
+        "sentence": [
+            "The Canary Islands' western part of Lanzarote is home to La Vegueta, a village situated in Tinajo, Las Palmas province.",
+            "La Vegueta is a village in Tinajo , Lanzarote province of western Las Palmas in the Canary Islands ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "17": {
+        "sentence": [
+            "On 19 March 2013, the movie was renamed to  One Direction : This Is Us, having previously been known as  1D3D.",
+            "On March 19 , 2013 , the film previously received the name `` One Direction : This Is Us '' , which was later referred to as '' 1D3D '' ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "18": {
+        "sentence": [
+            "The Sky City Casino in Albuquerque, New Mexico, United States hosted KOTC 36 on May 15th, 2004.",
+            "KOTC 36 : Albuquerque , New Mexico , United States , an event was held on May 15 , 2004 at Sky City Casino in Albuquerque ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "19": {
+        "sentence": [
+            "The Lord Chancellor, who holds a position in the Channel Islands Government, is in charge of managing the relationship between the government and the UK.",
+            "Lord Chancellor , a post in the British Government , is responsible for the relations between the government and the Channel Islands ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "20": {
+        "sentence": [
+            "The city fathers commissioned William Stark to design and build the building, which originally served as St. George's Parish Church when it opened in 1808.",
+            "The building , which was opened by the city fathers , was designed by William Stark and was commissioned in 1808 , originally as St. George 's Parish Church ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "21": {
+        "sentence": [
+            "In 1912, she accompanied John, Marian, and Jack to Europe and later boarded the Titanic with them.",
+            "She travelled with John , Marian and Jack in 1912 when they returned to Europe and travelled home with them on the `` Titanic '' ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "22": {
+        "sentence": [
+            "The cynical manipulation of Stavely's easily corrupt islanders was perceived as an accusation of American imperialism and the cultural oppression of Western missionaries.",
+            "The cynical manipulation of Stavely 's easily corruptible islanders was interpreted as an indictment of Western imperialism and the cultural tyranny of American missionaries ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "23": {
+        "sentence": [
+            "After spending four years in Australia, he returned to Paris in 1982 and resumed his position as a professor at the ANU.",
+            "In 1982 , after four years , Slatyer returned to Australia and resumed his professorship at the ANU ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "24": {
+        "sentence": [
+            "It was necessary if it was right and moral, as I now perceive it.",
+            "If , as I believe , it was necessary , it was right and moral ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "25": {
+        "sentence": [
+            "He and actress Diane Holland, sister of actress Gilda Neeltje, got married in 1953.",
+            "In 1953 , he married the actress Gilda Neeltje , the sister of actress Diane Holland ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "26": {
+        "sentence": [
+            "Tong was asked by Pope Francis to serve as Bishop of Hong Kong for an additional three years.",
+            "At the same time , Tong asked Pope Francis to remain a Bishop of Hong Kong for three more years ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "27": {
+        "sentence": [
+            "The change in name resulted in the NSRL assigning the Nazi party to a new name.",
+            "This name change meant that the NSRL would be `` placed under '' the Nazi Party ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "28": {
+        "sentence": [
+            "Born in Bayonne, New Jersey, Longo attended Marist High School in Jersey City, New Jersey, and majored in English at the University of Rhode Island.",
+            "Born in Jersey City , New Jersey , Longo attended Marist High School in Bayonne , New Jersey and the University of Rhode Island ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "29": {
+        "sentence": [
+            "Sharon Epperson from NYMEX, Rick Santelli from Chicago, Steve Liesman from NYMEX, Guy Adami, and Ron Insana from CNBC Senior Analyst are all regular contributors to this show.",
+            "Regular contributors to the show include Rick Santelli ( NYMEX ) , Ron Insana ( Chicago ) , Sharon Epperson , Guy Adami and CNBC senior analyst Steve Liesman ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "30": {
+        "sentence": [
+            "Tyler flirts with Courtney at the party, but he is not interested, causing Courtney to leave with Elly Conway (also known as Jodi Anasta).",
+            "At the party , Tyler flirts with Courtney , but he is not interested and she comes with Elly Conway ( Jodi Anasta ) ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "31": {
+        "sentence": [
+            "The Canadian Fencibles enlisted him in Scotland in 1803 and he accompanied them to Quebec in 1805.",
+            "In 1803 , he joined the Canadian Fencibles in Quebec and joined them in 1805 to Scotland ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "32": {
+        "sentence": [
+            "After writing a few paragraphs on the idea, Hill and Giler collaborated to produce a comprehensive script.",
+            "Giler wrote some paragraphs about the idea and then he and Hill went out and wrote a full script ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "33": {
+        "sentence": [
+            "Jean Ken's parents, Jean and Steve DeBauche, are from Suamico, WI and have two younger brothers, Brad and Brent DeBauche.",
+            "Steve DeBauche 's parents are Jean and Brent DeBauche of Suamico , WI and has two younger brothers , Brad and Ken ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "34": {
+        "sentence": [
+            "The cast featured Ron Rifkin as Dr. Harry Hyman, Amy Irving as Sylvia Gellburg, and David Dukes as Phillip Gellburg.",
+            "The cast featured David Dukes as Dr. Harry Hyman , Amy Irving as Sylvia Gellburg , and Ron Rifkin as Phillip Gellburg ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "35": {
+        "sentence": [
+            "A right-angled triangle with edge lengths in geometric progression is known as a Kepler triangle, where the ratio of its edges is bound by the golden ratio.",
+            "A Kepler triangle is a golden triangle with edge lengths in geometric progression , whereby the ratio of the edges of a Kepler triangle is connected to the right ratio ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "36": {
+        "sentence": [
+            "Invariant conditions exist for both vectors and real scalar numbers.",
+            "where vectors and invariant numbers are real scalar under"
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "37": {
+        "sentence": [
+            "The Theatre Royal in Newcastle was the venue for the show on March 27th, 2012, which was staged by Nick Winston and choreographed by Ed Curtis.",
+            "The show was premiered on 27 March 2012 at Theatre Royal in Newcastle , directed by Ed Curtis and choreographed by Nick Winston ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "38": {
+        "sentence": [
+            "She left Key West on September 12, 1943, and arrived in Galveston, Texas on September 16th.",
+            "She sailed on 12 September 1943 from Galveston , Texas , and met on 16 September in Key West ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "39": {
+        "sentence": [
+            "McClain was a pioneer in introducing ragtime minstrelsy, which enabled a more diverse range of styles on the eve of the vaudevillianized era.",
+            "McClain was one of the pioneers in introducing `` vaudevillized minstrelsy '' , which opened up a wider range of styles on the eve of the Ragtime era ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "40": {
+        "sentence": [
+            "Bordentown is positioned to the southeast of Trenton and to the northeast of Philadelphia.",
+            "Trenton is located southeast of Bordentown and northeast of Philadelphia ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "41": {
+        "sentence": [
+            "The Spanish name for the northwestern bank, Placer de los Roques, was derived from the entire cays.",
+            "These northwestern cays gave their name to the whole bank , which is known as Placer de los Roques , in the Spanish language ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "42": {
+        "sentence": [
+            "The social impact of conviction is not the same as that of a criminal conviction.",
+            "The collateral consequences of criminal convictions are not the same as the social consequences of a conviction ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "43": {
+        "sentence": [
+            "The city of Mabanda is situated in the southernmost area of Burundi, adjacent to the Tanzanian border.",
+            "Mabanda is a city near the southernmost tip of Tanzania , close to the border with Burundi ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "44": {
+        "sentence": [
+            "The melody is a repetitive and somewhat fragmented arrangement of melodies.",
+            "The song is a concatenated and somewhat repetitive series of notes ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "45": {
+        "sentence": [
+            "The British suffered no casualties despite five men being injured in the action.",
+            "In the action , they had five men wounded ; the British suffered no casualties ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "46": {
+        "sentence": [
+            "The Australian Signals Directorate had a concurrent Deputy Director who was previously the Coordinator of the Australian Cyber Security Centre.",
+            "The simultaneous coordinator of the Australian Cyber Security Centre was the former deputy director of Australian Signals Directorate ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "47": {
+        "sentence": [
+            "In Glenville, Gilmer County, West Virginia, WSAZ is available for purchase in the Clarksburg market.",
+            "In Clarksburg , WSAZ is transported in Glenville , Gilmer County , in the west - Virginia market ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "48": {
+        "sentence": [
+            "A. R. Rahman incorporated a song written by Kapil Sibal into Chithra's private album Raunaq, which was recorded in a Singapore studio in 2014.",
+            "In 2014 , Chithra recorded a song at a Singapore studio for A. R. Rahman 's private album `` Raunaq '' written by Kapil Sibal ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "49": {
+        "sentence": [
+            "The defeat of Eucratides and his Parthian campaigns was achieved by Indian King Mithridates I, who may have been allied with partisans of Euthydemides.",
+            "During or after his Indian campaigns , Eucratides was attacked and defeated by the Parther King Mithridates I , possibly in alliance with partisans of the Euthydemids :"
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "50": {
+        "sentence": [
+            "Located on the eastern shore of Jarvis Bay Provincial Park, Jarvis Bay is a summer village situated south of Sylvan Lake in Alberta, Canada.",
+            "Jarvis Bay is a summer village in Alberta , Canada , located on the eastern shore of Sylvan Lake south of Jarvis Bay Provincial Park ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "51": {
+        "sentence": [
+            "After graduating from the Galatasaray Gymnasium in Shumen in 1858, he went on to become a teacher in Istanbul, where he remained until 1864.",
+            "In 1858 he completed the Galatasaray High School in Istanbul and became a teacher in Shumen , where he remained until 1864 ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "52": {
+        "sentence": [
+            "The festival's inception in 2007 took place in Phoenix, Arizona, and it has been held in San Diego, Houston, and Zurich.",
+            "The festival debuted in 2007 and was created in Phoenix , Arizona and has been held in San Diego , Houston and Zurich since then ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "53": {
+        "sentence": [
+            "Deaton was born in Clayton, Oklahoma, but his family resided in a tent on the New Mexico plains for two years.",
+            "Deaton was born in Clayton , New Mexico , and his family lived for two years in a tent at the Oklahoma plains ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "54": {
+        "sentence": [
+            "The academy is made up of a medium hall, east wing, west wing, and garden.",
+            "The academy consists of eastern hall , central wing , west wing and a garden ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "55": {
+        "sentence": [
+            "The Buccinidae family includes the true whelks, which are marine gastropods and mollusks, such as the sea snail Mohnia blakei.",
+            "Mohnia blakei is a sea snail species , a true gastropod mollusc in the Buccinidae family , the whelks marine ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "56": {
+        "sentence": [
+            "In 2006, the tournament was once again held in San Francisco and was continued for two years.",
+            "The tournament was resumed again in 2006 in San Francisco , where it was hosted for two years ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "57": {
+        "sentence": [
+            "In 2006, Animax Asia aired synchronized episodes in Korea, ranking it as the 6th most popular animated show of the year.",
+            "In Korea , broadcast episodes were broadcast in 2006 by Animax Asia , where it was the 6th most popular animated show dubbed that year ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "58": {
+        "sentence": [
+            "The Toronto Maple Leafs played their 54th season in the 1980-81 season, which was the team's 64th season.",
+            "The 1980 -- 81 Toronto Maple Leafs season was the Toronto Maple Leafs 64th season of the franchise , 54th season as the Maple Leafs ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "59": {
+        "sentence": [
+            "W & amp; R Jacob merged with Boland 's Biscuits to establish Irish Biscuits Ltd. in the 1970s, settling in Tallaght, Ireland, and relocating to Dublin.",
+            "In the 1970s , W R Jacob merged with Bolands Biscuits to Irish Biscuits Ltd. in Dublin and moved to Tallaght , Ireland ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "60": {
+        "sentence": [
+            "Born on November 1st, 1986, Ashley is a contemporary dancer hailing from Los Angeles and raised in Arizona.",
+            "Ashley was born on November 1 , 1986 and is a contemporary dancer from Arizona , who originally grew up in Los Angeles ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "61": {
+        "sentence": [
+            "AllMusic's Eduardo Rivadavia praised  Restless and Wild '' as Accept's creative breakthrough, awarding it 4.5 out of 5 stars.",
+            "Eduardo Rivadavia of `` AllMusic '' called `` Restless and Wild '' with 4.5 out of 5 stars and praised the `` creative breakthrough '' from Accept ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "62": {
+        "sentence": [
+            "The researchers tested the object sorting task on 156 healthy children, 102 schizophrenic children, and 139 depressed children.",
+            "The researchers administered an object sorting task to 156 children of schizophrenic individuals , 102 children of depressed individuals , and 139 children of healthy parents ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "63": {
+        "sentence": [
+            "The acquisition of portions of Maine by New York established a strong bond with other New England colonies, such as Vermont, and a persistent New England influence on the colony.",
+            "New York 's initial possession of parts of Vermont provided a close relationship with other New England colonies like Maine and a continuing New England influence in the colony ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "64": {
+        "sentence": [
+            "In the 7th round of the 1998 NFL Draft, he was chosen by the St. Louis Rams as their 236th overall pick and received a compensation pick.",
+            "He was selected at the NFL Draft in 1998 by the St. Louis Rams in the 236th round ( 7th general ) with a compensatory pick ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "65": {
+        "sentence": [
+            "North Bloomfield northeast is a nearby feature with a similar name.",
+            "There is another northeast feature with this name , located nearby North Bloomfield ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "66": {
+        "sentence": [
+            "Blair soon uncovers that Serena had slept with her boyfriend, Nate Achirawat, on the night she went missing.",
+            "Serena soon found out that Blair had slept with her boyfriend , Nate Achirawat , the night of her disappearance ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "67": {
+        "sentence": [
+            "The band was composed of Tom Cosgrove on lead guitar, Ralph Schuckett on rhythm guitar,  Buffalo and Bill Gelber on bass, and  Chocolate on drums.",
+            "The band consisted of Ralph Schuckett on lead guitar , Tom Cosgrove on the rhythm guitar , `` Buffalo '' Bill yellow on the bass and `` chocolate '' on drums ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "68": {
+        "sentence": [
+            "In October 1777, the regiment departed from Philadelphia to join the main army of General George Washington outside Boston.",
+            "The regiment left Boston in October 1777 to join the main army of General George Washington outside Philadelphia ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "69": {
+        "sentence": [
+            "Scott and Short proceeded to cross the Kentucky River and stake their claim on the land they would scrutinize in the future.",
+            "Scott and Short then traveled overland to the Kentucky River to investigate the land they would later claim ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "70": {
+        "sentence": [
+            "His initial attempt to establish a merchanting enterprise in Virginia was unsuccessful, leading him to return to Scotland.",
+            "His early attempt to set up a trade business in Scotland was a failure and he returned to Virginia ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "71": {
+        "sentence": [
+            "The incumbents, Church, Tremain, Vanderpoel, and Johnson, were re-elected, but Richmond was defeated.",
+            "The incumbents Church , Tremain , Vanderpoel and Johnson were defeated . The incumbent Richmond was re-elected ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "72": {
+        "sentence": [
+            "The GE Honda HF120, a light turbofan designed for small business jets, is the first engine to be developed by GE Honda Aero Engines.",
+            "The GE Honda HF120 is a small turbofan for the light business aircraft market , the first engine produced by GE Honda Aero Engines ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "73": {
+        "sentence": [
+            "The  Western Republican' was one of the first botanical collections to be published in Ohio by a professional botanist.",
+            "Finally , in `` Western Republican '' , he published one of the first botanical collections made by a professional botanist in Ohio ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "74": {
+        "sentence": [
+            "Despite the challenging conditions in Dnipropetrovsk, they relocated to Kiev in 2003, with Volosozhar and her mother sharing their living space.",
+            "They trained in Kiev in very poor conditions until they were able to move to Dnipropetrovsk in 2003 ; Volosozhar was accompanied by her mother ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "75": {
+        "sentence": [
+            "The ethnographic record should be compared to the so-called  human universals.",
+            "It is important to test so-called `` ethnographic universals '' against the human file ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "76": {
+        "sentence": [
+            "Born in London, Layla was the child of a Brazilian mother and an English ancentry father and Irish and Scottish father.",
+            "Layla was born in London as the daughter of a Brazilian mother and an English father of Irish and Scottish Ancentry ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "77": {
+        "sentence": [
+            "In 2009, Smith was recognized by the International Society for Computational Biology with the ISCB Senior Scientist Award and later recognized as an ISCB Fellow.",
+            "Smith was awarded the ISCB Senior Scientist Award and elected ISCB Fellow in 2009 by the International Society for Computational Biology ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "78": {
+        "sentence": [
+            "During the Italian invasion of British - Somalia, Wilson was the only VC receiver, and only six more VCs were granted for operations in East Africa.",
+            "Wilson was the only VC recipient during the Italian invasion of British East Africa ; only six other VCs were awarded for operations in Somalia ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "79": {
+        "sentence": [
+            "One of the two individuals was physically disabled and had a severe impairment in their cognitive abilities.",
+            "One of these two was seriously cognitively impaired and physically disabled ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "80": {
+        "sentence": [
+            "In 17 BC, Augustus was under the rule of Gaius Furnius Consul.",
+            "Gaius Furnius was consul in 17 BC , during the reign of Augustus ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "81": {
+        "sentence": [
+            "The birthplace of Owobale was the Netherlands, where he was born to a Nigerian father and a Dutch mother.",
+            "Owobale was born in the Netherlands into a Dutch father and a Nigerian mother ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "82": {
+        "sentence": [
+            "The retirement of these plots often resulted in a one-story bungalow being a practical choice, particularly for those with a large family.",
+            "Often these plots were large , so that a one-storey bungalow was particularly practical for retired people ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "83": {
+        "sentence": [
+            "Loudoun and Prince William became the new home of the counties from John Kerry in 2001 and Mark Warner in 2004.",
+            "Both Mark Warner in 2001 and John Kerry in 2004 lost Loudoun and Prince William counties ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "84": {
+        "sentence": [
+            "Schwartz's involvement in the adult film industry during the 1990s included smaller, non-sexual roles, as well as behind-the-scenes administrative responsibilities.",
+            "In the 1990s , Schwartz worked in numerous administrative roles and behind the scenes in small , non-sexual roles in the adult film industry ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "85": {
+        "sentence": [
+            "Bobby Osborne was a member of the Osborne Brothers until Mosley's retirement in 2003, and then he rejoined Sonny and his band, the Rocky Top Express, in 2011.",
+            "Until Sonny 's retirement in 2003 , Mosley worked with the Osborne Brothers , and by 2011 with Bobby Osborne and his band Rocky Top Express ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "86": {
+        "sentence": [
+            "The fruit turns sweet and appears orange-brown when it's fully ripe.",
+            "When ripe the fruit tastes sweet-brown and appears orange ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "87": {
+        "sentence": [
+            "Maana is a song in which Anita Bryant sings, \"I hope Jimmy Buffett doesn't make a song about me.\"",
+            "In his song `` Ma\u00f1ana '' sings Jimmy Buffett `` I hope Anita Bryant does never make one of my songs '' ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "88": {
+        "sentence": [
+            "Taylor and Kate (Taylor ) Ward) gave birth to Simeon P. on June 11, 1890, in Winton, North Carolina.",
+            "Taylor was born on June 11 , 1890 in Winton , North Carolina , around Simeon P. and Kate ( Ward ) Taylor ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "89": {
+        "sentence": [
+            "Malcolm Fraser, who had defeated Whitlam in a landslide at the December 1975 federal election, presented Egerton with a knighthood for his service to the trade union movement.",
+            "Whitlam , who had defeated Malcolm Fraser in a landslide at the federal election in December 1975 , offered Egerton the knighthood for serving the trade union movement ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "90": {
+        "sentence": [
+            "The crane was employed to unload the trucks and launch the ship, resulting in over 2000 lifts completed over a three-year period.",
+            "The crane was used to launch the lorries and to unload the craft after completion , a total of over 2000 lifts in three years ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "91": {
+        "sentence": [
+            "One of his most frequently performed works was the first part of his piano cycle,  On an Overgrown Path, which was published in 1901.",
+            "In 1901 the first part of his piano cycle `` On an Overgrown Path '' was listed and gradually became one of his most published works ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "92": {
+        "sentence": [
+            "Petra Keppeler, born Petra Feucht on March 22, 1965, is a former professional tennis player hailing from Germany.",
+            "Petra Keppeler ( born March 22 , 1965 ) , born Petra Feucht , is a former professional tennis player from Germany ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "93": {
+        "sentence": [
+            "The son of a son, he was born in Bac\u0103\u0103, Bac\u0103r, district of Moine\u015fti, on 23 July 1912.",
+            "He was born on July 23 , 1912 in the town of Bac\u0103u , in the district of Moine\u015fti , as the son of a"
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "94": {
+        "sentence": [
+            "Elizabeth Harrison was introduced to Frances Williard, the founder of the Christian Temperance Movement of Women, and they commenced their first work.",
+            "Elizabeth Harrison first began work for Frances Williard , founder of the Women 's Christian Temperance Movement , where she met McDowell ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "95": {
+        "sentence": [
+            "The characters that would later be recognized as  The Brothers Grunt  were initially featured in one of MTV's second 30 paid promos.",
+            "The characters that would become , `` The Brothers Grunt '' were first seen in one of MTV 's second 30-numerous promos ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "96": {
+        "sentence": [
+            "After a few months, Tim and his girlfriend, Molly Milevic played by Lulu McClatchy, start dating Toadie and Genevieve Doyle played by Abby Meates.",
+            "A few months later , Tintin and his girlfriend , Molly Milevic ( Abby Meates ) , go with Toadie and Genevieve Doyle ( Lulu McClatchy ) ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "97": {
+        "sentence": [
+            "During Az-Zahir Ghazi's reign, the gate was designed and built by his son Mohammed as Bab al-Qanat, or the Aqueduct Gate.",
+            "The gate was built during the reign of Az-Zahir Ghazi and was planned by his son Mohammed as Bab al-Qanat ( the Aqueduct Gate ) ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "98": {
+        "sentence": [
+            "The laughter, faces, and music are all things we observe.",
+            "We hear the laughter , we see faces , we see the music ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0,
+        "probability": null
+    },
+    "99": {
+        "sentence": [
+            "The grandmother of Mel Gibson, the father of the actor and film director, is Mylott, who is related to Australian pianist Tamara Anna Cislowska.",
+            "Mylott was the paternal grandmother of the actor and film director Tamara Anna Cislowska , and is also related to the Australian pianist Mel Gibson ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0,
+        "probability": null
+    },
+    "100": {
+        "sentence": [
+            "Winterfield Township is situated in the northwestern part of Clare County, with Missaukee County to the west and Osceola County to the north.",
+            "Winterfield Township is located in the northwestern corner of Clare County and is bordered to the west by Missaukee County and to the north by Osceola County ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "101": {
+        "sentence": [
+            "The production of tobacco in Canada accounts for approximately 90% of the country's total output.",
+            "About 90 % of all tobacco grown in Canada is produced here ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "102": {
+        "sentence": [
+            "The music and lyrics were written by MS Baburaj and composed by Naattika Sivaram.",
+            "The music was written by MS Baburaj and the lyrics by Naattika Sivaram composed ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "103": {
+        "sentence": [
+            "In 2004, Olivia Loe began rowing, and in 2006, she joined the rowing team led by her daughter Jessica Loe.",
+            "In 2004 , Olivia Loe took the rowing , and Jessica Loe followed her in 2006 ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "104": {
+        "sentence": [
+            "Opson is the same as Banchan in Japanese cuisine and Okazu in Korean cuisine.",
+            "`` Opson '' is therefore equivalent to Banchan in Japanese and Okazu in Korean cuisine ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "105": {
+        "sentence": [
+            "After being bought by the son of Robert Lorimer, the sculptor Hew Lorimer, this property became a permanent family residence in 1948.",
+            "This later became the permanent family home , after purchase in 1948 by Robert Lorimer 's son , the sculptor Hew Lorimer ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "106": {
+        "sentence": [
+            "Prior to moving to the Manila Metro, she resided in Minglanilla, Cebu.",
+            "She lived in Minglanilla , Cebu before moving to Metro Manila ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "107": {
+        "sentence": [
+            "The Pyralidae family of moths, including Teliphasa similalbifusa, can be found in China and Guangxi.",
+            "Teliphasa similalbifusa is a kind of moth of the Pyralidae family . It is found in Guangxi ( China ) ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "108": {
+        "sentence": [
+            "Alicia and Alberto Cortina are the three sons of Alicia.",
+            "Alicia has three sons with Alberto Cortina :"
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "109": {
+        "sentence": [
+            "Despite this, he changed his name to Meyna of Westerburg and married the initial Nassau-Beilstein after his father's passing.",
+            "Later , however , he became Meyna of Westerburg and married the first Count of Nassau to Beilstein after his father 's death ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "110": {
+        "sentence": [
+            "The city of Saudi Arabia, located in southern Najran, was once governed by the Banu Harith, one of the Jewish tribes of Arabia.",
+            "The Banu Harith ( or ) is one of the Jewish tribes of Arabia that once ruled the city of Saudi Arabia , which is now in southern Najran ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "111": {
+        "sentence": [
+            "At Greenpoint Warehouse in Brooklyn, Lee, along with Eminem and video producer Justin Diener, filmed a scene where she jumps off a cliff and dives.",
+            "The scene in which Lee jumps and dives from a cliff was made at the Greenpoint Warehouse in Brooklyn with Eminem and the video producer Justin Diener ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "112": {
+        "sentence": [
+            "The Geometridae family moths, including Scopula anfractata, can be found in Yunnan, China.",
+            "Scopula anfractata is a moth of the Geometridae family and is found in Yunnan ( China ) ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "113": {
+        "sentence": [
+            "Sadie Coles HQ in London, Barbara Gladstone in Berlin, and Contemporary Fine Arts in New York (CFA) are the representatives.",
+            "Lucas is represented by Sadie Coles HQ , London , Barbara Gladstone , Berlin , and Contemporary Fine Arts , New York ( CFA ) ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "114": {
+        "sentence": [
+            "In 1544, John Sone was granted it and it was immediately passed down to Henry Audeley and John Cordall.",
+            "It was granted in 1544 to John Sone who at once passed it on to Henry Audeley and John Cordall ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "115": {
+        "sentence": [
+            "In Romania, the T\u0103taru River and the Buz\u0103iel River share a tributary flow.",
+            "The river Buz\u0103iel is a tributary of the River T\u0103taru in Romania ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "116": {
+        "sentence": [
+            "Cochran made a punt return that returned the ball 57 yards for a score in the fourth quarter and then made a 45-yard interception for a touchdown in the third quarter.",
+            "Cochran added a 57-yard punt return for a hang in the fourth quarter and went 45 yards with an interception for a touchdown in the third quarter ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "117": {
+        "sentence": [
+            "According to a boy who survived the attack, Oliveira shot selectively to prevent girls from moving and shot boys solely to kill them.",
+            "A boy who survived the attack , said that Oliveira selectively shot to immobilize girls , while shooting boys , only to kill them ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "118": {
+        "sentence": [
+            "After graduating from the East India Company College, Frere was appointed as a writer in the civil service of Mumbai (now Bombay) in 1834.",
+            "After leaving the East India Company College Frere was appointed a writer in the Mumbai ( now Bombay ) civil service in 1834 ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "119": {
+        "sentence": [
+            "Itami-go was a constituent of Castle Arioka that was governed by Oda Nobunaga and supervised by Araki Murashige.",
+            "Itami-go was part of Arioka Castle , which ruled Oda Nobunaga under Araki Murashige ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "120": {
+        "sentence": [
+            "The sale of Tennessee was made to Burdett Pond of Meriden, Connecticut on September 15, 1886.",
+            "`` Tennessee '' was sold to the Burdett Pond of Meriden , Connecticut , September 15 , 1886 ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "121": {
+        "sentence": [
+            "In Romania, the Botizu River is a tributary of the Scridoasa River.",
+            "The Botizu River is the tributary of the Scridoasa River in Romania ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "122": {
+        "sentence": [
+            "Ritter, Hoksary, Steiner, Wetzer, Semler, and Vogl were among the stalwarts he joined.",
+            "As Knights , Hoksary , Steiner , Wetzer , Semler and Vogl , he soon found his place among the Stalwarts ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "123": {
+        "sentence": [
+            "Another game featuring the Cincinnati Reds and Boston Red Sox was played in Havana.",
+            "Another series was played in Havana between Boston Red Sox and Cincinnati Reds ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "124": {
+        "sentence": [
+            "After playing for the Belgrade clubs FK Rad and FK Obili in FR Yugoslavia, Agbo transferred to clubs in France and Turkey.",
+            "Agbo played for the Belgrade clubs FK Rad and FK Obili\u0107 in FR Yugoslavia before moving to clubs in France and Turkey ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "125": {
+        "sentence": [
+            "Pradyumnanand Swamiji is the present pontiff of the Math, and he is the 20th person to hold the position.",
+            "Pradyumnanand Swamiji is the 20th present pontiff of Math ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "126": {
+        "sentence": [
+            "The first and last pressure, which are the total pressures, are related to the magnetic and thermal gradient terms in Formula 9.",
+            "The magnetic and thermal gradient terms are associated with the first and last pressure which is the sum of the total pressures ; formula _ 9 ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "127": {
+        "sentence": [
+            "Madonna, Prince, and Michael Jackson played a role in shaping the album's themes.",
+            "Madonna , Prince and Michael Jackson , however , were influenced on the album ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "128": {
+        "sentence": [
+            "The James River watershed encompasses the area over the Bush River and Appomattox River.",
+            "Via the Bush River and the Appomattox River , it is part of the James River watershed ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "129": {
+        "sentence": [
+            "Guyana's Catholic population is the lowest among South American countries, with approximately 90,000 people, or 12% of the population, being Catholic.",
+            "There are around 90,000 Catholics in Guyana-about 12 % of the total population , the lowest of any South American nation ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "130": {
+        "sentence": [
+            "Formula 23 denotes the constant volume of incompressible liquid as molar, while Formula 24 denotes its integral.",
+            "If the liquid is incompressible the constant volume becomes molar , formula _ 23 , and the integral is formula _ 24 . Thus , we get"
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "131": {
+        "sentence": [
+            "Tashi Wangchuk Tenzing of Australia is commonly acknowledged as his name, with occasional mentions of being Tenzing's grandson.",
+            "He is usually credited as Tashi Wangchuk Tenzing of Australia , sometimes with a note that he is Tenzing 's grandson"
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "132": {
+        "sentence": [
+            "If the K register is affected, Bit 4 is impacted, and if the J register is set, Bit 5 is impacted.",
+            "Bit 4 is affected if the K register is affected , bit 5 will be set if the J register is set ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "133": {
+        "sentence": [
+            "In 1884, Nicolaier discovered Clostridium tetani, the bacterium responsible for tetanus, while working as an assistant to Carl Fl\u00fcgge in G\u00f6ttingen.",
+            "As assistant to Carl Fl\u00fcgge in G\u00f6ttingen , Nicolaier discovered the bacterium Clostridium tetani , which causes Tetanus in 1884 ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "134": {
+        "sentence": [
+            "During the filming of Home Alone, Kate McCallister traveled from Paris to Chicago via Dallas / Fort Worth.",
+            "In `` Home Alone '' , Kate McCallister traveled through Dallas/Fort Worth from Paris on her way to Chicago ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "135": {
+        "sentence": [
+            "The musical Shgun features lyrics and a book written by John Driver, with music provided by Paul Chihara.",
+            "Sh\u014dgun : The Musical is a musical with a book and texts by John Driver and music by Paul Chihara ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "136": {
+        "sentence": [
+            "It was incorporated into the 1st Indian Division's 23rd Indian Brigade in May 1942.",
+            "In May 1942 , he joined the 23rd Indian Brigade in the 1st Indian Division ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "137": {
+        "sentence": [
+            "In 2001, two major sports arenas, namely the Ralph Engelstad Arena and the Alerus Center, were inaugurated.",
+            "In 2001 , two new large sports facilities were opened : the Alerus Center and the Ralph Engelstad Arena ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "138": {
+        "sentence": [
+            "The Holy Trinity, situated at 1443 W. Division St in the Catholic League, was once a team in the league. The Tigers' most recent season of football was in 1965.",
+            "Holy Trinity ( Catholic League ) ( 1443 W. Division St ) was also a Catholic League Team . The last Tigers season for football was 1965 ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "139": {
+        "sentence": [
+            "Crooked Creek flows into the area north of Tioga, and it ultimately enters Steuben County, New York, near Lawrenceville, Pennsylvania.",
+            "North of Tioga , it receives Crooked Creek from the West , then in Steuben County , New York , near Lawrenceville , Pennsylvania ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "140": {
+        "sentence": [
+            "Denmark has been subject to conscription since the Viking Age, where the king was required to serve 1 man per 10th court.",
+            "In Denmark , there has been conscription since the Viking Age , where a physical man of every 10th court had to serve the king ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "141": {
+        "sentence": [
+            "The film is directed by Jassie Gift and filmed by Krishna Kumar.",
+            "Jassie Gift is the music director and Krishna Kumar is the cinematographer of the film ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "142": {
+        "sentence": [
+            "Propilidium pelseneeri, a marine limpet and gastropod mollusk, is classified under the Lepetidae family of marine limpets.",
+            "Propilidium pelseneeri is a species of sea snail , a true limpet , a true gastropod mollusk in the Lepetidae family , one of the families of the marine limpets ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "143": {
+        "sentence": [
+            "Diloma radula, a type of sea snail, is a member of the Trochidae family of gastropods.",
+            "Diloma radula is a species of sea snail , a top gastropod mollusk in the Trochidae family , the naval snails ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "144": {
+        "sentence": [
+            "The unqualified type of codice 27 and qualified type of codice 29 are both present in codice 3, which is a type qualifier.",
+            "Where codice _ 3 is a type qualifier , which the unqualified type of codice _ 27 is codice _ 28 and the qualified type is codice _ 29 ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "145": {
+        "sentence": [
+            "Briggs and Briggs crossed paths in 1967 at the Monterey Pop Festival, where Ravi Shankar made an appearance with Eric Burdon and the animals.",
+            "Briggs later met Briggs at the 1967 Monterey Pop Festival , where Ravi Shankar was also performing , with Eric Burdon and The Animals ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "146": {
+        "sentence": [
+            "The magnetic vector potential of the electromagnetic field and the charge of the particle are denoted by e and A, respectively.",
+            "Where `` e '' is the electric charge of the particle and A the magnetic vector potential of the electromagnetic field ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "147": {
+        "sentence": [
+            "The project was written by Murphy and DeSanto in 2003, with DeSanto contributing to develop a treatment.",
+            "The Murphy and DeSanto wrote the project in 2003 , and DeSanto developed a treatment ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "148": {
+        "sentence": [
+            "In his later years, his poems were more metaphysical and featured events from the past, such as  Dominion Janana and  Samsara Rajyanga.",
+            "In later years , his poems were metaphysical and included contemporary events in `` Dominion Janana '' and `` Samsara Rajyanga '' ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "149": {
+        "sentence": [
+            "In 1985, he was honored with the Special Mention Kerala State Film Awards and the Filmfare Award for his portrayal of Mammootty.",
+            "Ravi Varma won the Special Mention in 1985 Kerala State Film Awards and secured Filmfare Award for his role as Mammootty ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "150": {
+        "sentence": [
+            "De Ruiter, who was born in Leiden, played for FC Utrecht, FC Den Bosch, Excelsior, RKC Waalwijk, and FC Emmen.",
+            "Born in Leiden , de Ruiter has played for RKC Waalwijk , FC Den Bosch , Excelsior , FC Utrecht and FC Emmen ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "151": {
+        "sentence": [
+            "After receiving training at the Remonstrant seminary in Amsterdam, he served in Emden from 1733 to 1736 before relocating to Haarlem.",
+            "He was trained at the Remonstrant Seminary of Amsterdam and served first in Emden 1733-1736 before moving to Haarlem ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "152": {
+        "sentence": [
+            "The United States Census Bureau reports that Waverly Township has a total area of , with 9.21 percent of it being water and the rest being land.",
+            "According to the United States Census Bureau , Waverly Township is a total area from which land has and , or 9.21 % , is water ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "153": {
+        "sentence": [
+            "Forbes' 2016 rankings placed California Maritime Academy as the 95th best university in the country and 516th in the West.",
+            "In 2016 , `` Forbes '' California Maritime Academy ranks as the 95th best university in the nation and 516th in the west ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "154": {
+        "sentence": [
+            "P. seippi should be placed in a terrarium that is well-lit and well-ventilated.",
+            "`` P. seippi '' should be planted in pairs in a well housed terrarium ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "155": {
+        "sentence": [
+            "Peter Mortimer, along with his elder brother Steve and younger brother Chris Mortimer, participated in four Grand Finals together.",
+            "Peter Mortimer , his elder brother Steve Mortimer and his younger brother , Chris Mortimer , played together in four grand finals ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "156": {
+        "sentence": [
+            "The 2014 movie  Get On Up' features a biography of Josh Hopkins, which was presented by James Brown, Bryan Grazer, and Mick Jagger (who played the bass).",
+            "In the 2014 film `` Get On Up '' , a biography of Josh Hopkins portrayed by James Brown , Bass is produced by Bryan Grazer and Mick Jagger ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "157": {
+        "sentence": [
+            "Constantinople was the capital of the Byzantine Empire at that time, and the Patriarch of Constantinople was the most influential leader of the Church in the eastern Christian world.",
+            "At that time Constantinople was the capital of the Byzantine empire and the patriarch of Constantinople was the most influential Church leader in the eastern Christian world ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "158": {
+        "sentence": [
+            "The bay of Mecklenburg, which is the entrance to the Wismar bay, lies on the island's south coast.",
+            "The south coast of the island is also on the northern side of the large gulf known as the Bay of Mecklenburg , which Wismar Bay enters into ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "159": {
+        "sentence": [
+            "Howard's son, Akeel Lynch, was murdered when he was only seven years old, leading to his mental instability.",
+            "However , when Howard was seven years old , Akeel Lynch was murdered , which sent Akeel into mental health problems ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "160": {
+        "sentence": [
+            "The show also featured a performance called White Teeth Teens, but it was solely aired online.",
+            "`` White Teeth Teens '' was also performed on the show , but was only shown online ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "161": {
+        "sentence": [
+            "The bombing of mosques and the destruction of Hui in many provinces were carried out by Japanese troops.",
+            "Mosques were bombed and in many provinces Hui were slaughtered by Japanese troops or destroyed ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "162": {
+        "sentence": [
+            "Pajumaa village is situated in the western region of P\u00e4rnu County, Estonia, in the village of L\u00e4\u00e4neranna.",
+            "Pajumaa is a village in L\u00e4\u00e4neranna Parish , Estonia , in western P\u00e4rnu County ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "163": {
+        "sentence": [
+            "The Council of Guardians ensures that the articles of the Constitution and other laws adhere to unchanging criteria, as stated in Article 4.",
+            "Article 4 is Islamic and the Council of Guardians ensures that all articles of the Constitution as well other laws are based on immutable criteria ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "164": {
+        "sentence": [
+            "George Bowers was the first to lead the Commission, followed by Marshall McDonald, George Brown Goode, and Spencer F. Baird.",
+            "The Commission was first chaired by George Bowers , then Marshall McDonald , George Brown Goode , and finally Spencer F. Baird ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "165": {
+        "sentence": [
+            "Shay's taxi is used by Harry to get away with his pocket, and he finds money and diamonds in the bag.",
+            "Harry uses Shay 's taxi to get away with the briefcase . She opens the briefcase and finds diamonds and money in it ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "166": {
+        "sentence": [
+            "The 7th episode of Sleepy Hollow's first season, titled The Midnight Ride, was acted by Aarniokoski.",
+            "During the first season of the FOX series `` Sleepy Hollow '' , Aarniokoski directed the 7th episode , `` The Midnight Ride '' ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "167": {
+        "sentence": [
+            "The philosophy is viewed as a method of defining and explaining the empirical relationships of logical rates, rather than something else.",
+            "Instead , philosophy is seen as an activity of defining and clarifying the empirical relationships of logical propositions ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "168": {
+        "sentence": [
+            "The first track,  Every Morning'', serves as an acoustic accompaniment for the concluding track,  Morning.",
+            "The first Every Morning `` track is the acoustic guitar version of the last track '' Morning `` ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "169": {
+        "sentence": [
+            "In the singles rankings, King finished with a score of 6-1 against Ann Haydon-Jones, a score of 4-1 against Christine Truman Janes, and a score of 1-1 against Virginia Wade.",
+            "King was against Ann Haydon-Jones , 4 -- 0 against Christine Truman Janes and 1 -- 1 against Virginia Wade at the singles with 6 -- 1 ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "170": {
+        "sentence": [
+            "Antakya, situated north of Serinyol, is where the university's primary campus is situated.",
+            "The main campus of the university is located in Antakya area , north of Serinyol ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "171": {
+        "sentence": [
+            "Song Pha was now connected to the Vietnamese railway network by the Da Lat - Thap Cham Railway, which had been inaccessible for a while.",
+            "Song Pha was now connected to the Vietnamese railway network by the once-defunct Da Lat -- Thap Cham Railway ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "172": {
+        "sentence": [
+            "Mrs. Glad was the first school inspector in Ovamboland in 1901, followed by her appointment in 1926 and 1936, respectively.",
+            "Mrs. Glad had worked in Ovamboland in 1901 -- 1919 and 1926 -- 1936 , and had acted there as the first inspector of schools ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "173": {
+        "sentence": [
+            "During a transit, Earth would appear as a small black disc, moving across the Sun's surface, when viewed from Mars.",
+            "During a transit , the Earth would be visible from Mars as a small black disc moving across the face of the sun ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "174": {
+        "sentence": [
+            "From 1866 to 1911, Taieri was a parliamentary electorate in the Otago region of New Zealand.",
+            "Taieri is a former parliamentary electorate in the New Zealand region of Otago , from 1866 to 1911 ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "175": {
+        "sentence": [
+            "Sebastian Weitz, a Cuban Mexican, is the spouse of Weitz, who has a daughter named Athena Weitz and a son named Mercedes Martinez.",
+            "Married is Sebastian Weitz , who is Cuban - Mexican and with whom he has a son , Mercedes Martinez and one daughter , Athena Weitz ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "176": {
+        "sentence": [
+            "The Public Health Service has published several publications indicating that veterans are more prone to cancer and other types of nerve, digestive, skin, and respiratory disorders.",
+            "Several publications of the Public Health Service have shown that veterans have increased cancer , nerve , respiratory , skin and digestive disorders ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "177": {
+        "sentence": [
+            "Yamaha V9938, the video chip in the MSX2 series, offers a 9-bit RGB palette of 512 colors and allows for some extended graphic modes.",
+            "The MSX2 series features a Yamaha V9938 video chip , which has a 9-bit RGB palette ( 512 colors ) and manages some extended graphic modes ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "178": {
+        "sentence": [
+            "Michele Emmer, the father of Luciano Emmer, was a mathematician, writer, and director.",
+            "Michele Michele Emmer was the father of mathematician , writer and director Luciano Emmer ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "179": {
+        "sentence": [
+            "The Crossmolina Deel Rovers system introduced Moyles, Ciar\u00e1n McDonald, Pead\u00e1r Gardiner, and Stephen Rochford to the team.",
+            "Moyles came through the Crossmolina Deel Rovers system alongside Ciar\u00e1n McDonald , Pead\u00e1r Gardiner and Stephen Rochford ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "180": {
+        "sentence": [
+            "Giuliano Calore, who was born in 1938, is recognized as an extreme cyclist and world champion of Italian cycling, with 98 medals and 13 records to his name.",
+            "Giuliano Calore ( 1938 ) is an extreme racing cyclist , world champion of Italian cycling , holder of 13 records and won 98 medals ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "181": {
+        "sentence": [
+            "The S\u00e2ntinica River flows alongside the D\u00e2mbovi\u0163a River in Romania.",
+            "The river D\u00e2mbovi\u0163a is a tributary of the river S\u00e2ntinica in Romania ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "182": {
+        "sentence": [
+            "The organist needs to adjust the desired stops by pressing and holding the desired piston.",
+            "To set a piston , the organist must press and hold the desired piston while pulling the desired stops ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "183": {
+        "sentence": [
+            "Texas had established itself as a significant market for some time, and in 1947, a large factory was erected in Ennis, Texas.",
+            "For some time , Texas had proven to be a main market outlet , and in 1947 , a major factory was built in Ennis , Texas ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "184": {
+        "sentence": [
+            "The intersection of the outer fire and the inner fire occurs at this location.",
+            "( b ) It is also the point of merger of the outer fire and the inner fire ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "185": {
+        "sentence": [
+            "Saragyugh, formerly known as Saragyukh, Darakoy, Darakey, and Daragyukh, is a village located in the Shirak Province of Armenia.",
+            "Saragyukh ( also known as Saragyukh Romanized ; formerly Darakoy , Darakey and Daragyukh ) is a village in the Shirak province of Armenia ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "186": {
+        "sentence": [
+            "Oliver Campbell was beaten by Fred Hovey with a score of 7-5, 3-6, 6-6, 3-7, and 5-10.",
+            "Fred Hovey defeated Oliver Campbell 7 -- 5 , 3 -- 6 , 6 -- 3 , 7 - 5 ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "187": {
+        "sentence": [
+            "After leaving Japan on October 7th, she went back to Korea, visited Sasebo and Yokosuka, and then returned to the United States on November 1st.",
+            "She left Japan on October 7 and returned to Korea , where she visited Sasebo and Yokosuka before she went back to the United States on November 1 ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "188": {
+        "sentence": [
+            "The birth of William Armstrong, the son of John Franklin Armstrong and Mary W. I. Monroe, took place in Lincoln County, Tennessee, on November 14th, 1819.",
+            "William William Armstrong was born on November 14 , 1819 in Lincoln County , Tennessee , the son of John Franklin Armstrong and Mary W. I. Monroe ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "189": {
+        "sentence": [
+            "The PAC's website features a roster of officials who handle the operational aspects of PAC campaigns and oversee the organization's daily operations.",
+            "The PAC lists several officers on its website who organize operational elements of the PAC 's campaigns and manage day-to-day operations of the organization ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "190": {
+        "sentence": [
+            "She was born in Moscow but later moved to Geneva to study chemistry there.",
+            "Born in Moscow , she later traveled to Geneva to study chemistry ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "191": {
+        "sentence": [
+            "The list below contains schools in Harford County, Maryland that are public, parochial, and independent.",
+            "Here is a list of schools in Harford County , Maryland.There are listed both public schools and parish schools , but independent schools are not included ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "192": {
+        "sentence": [
+            "In 1948, Weegee's aesthetics served as the basis for Hellinger's film,  The Naked City.",
+            "In 1948 , Weegee 's aesthetic formed the foundation for Hellinger 's film `` The Naked City '' ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "193": {
+        "sentence": [
+            "The human record should be subjected to the scrutiny of the so-called  ethnographic universals.",
+            "It is important to test so-called `` ethnographic universals '' against the human file ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "194": {
+        "sentence": [
+            "In the Narayani zone of the Bara district in south-east Nepal, there is a village and village development committee named Kudawa.",
+            "Kudawa is a village and Village Development Committee in Narayani Zone in the Bara District of south-eastern Nepal ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "195": {
+        "sentence": [
+            "The 1884 Union Association of the Washington National had Edward J. McKenna as a professional baseball player, who played in 32 games.",
+            "Edward J. McKenna was a professional baseball player who played in 32 games for the 1884 Union Association of the Washington Nationals ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "196": {
+        "sentence": [
+            "The Manchester to Blackpool North route was announced to be electrified in December 2009.",
+            "The planned electrification of the Manchester route to Blackpool Nord was announced in December 2009 ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "197": {
+        "sentence": [
+            "Didkovsky has sung or written songs for various CDs, such as:",
+            "Didkovsky has composed for or performed on a number of CDs including :"
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    },
+    "198": {
+        "sentence": [
+            "Elastic potential energy is stored in mechanical systems when forces cause deformation in its components.",
+            "Components of mechanical systems store elastic potential energy if they are deformed on the system when forces are applied ."
+        ],
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1,
+        "probability": null
+    },
+    "199": {
+        "sentence": [
+            "The South China Morning Post, standard, and Chinese Hong Kong newspapers, as well as other daily newspapers, published schedules.",
+            "Schedules were published in the South China Morning Post , The Standard and in Chinese Hong Kong newspapers , including other daily newspapers ."
+        ],
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1,
+        "probability": null
+    }
+}

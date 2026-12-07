@@ -202,8 +202,8 @@
             "The Crump family had a home in Bristol , while Phil was walking in the British League , which he began with the Crewe Kings in 1971 .",
             "The Crump family had a home in Bristol while Phil started racing in the British League , which he was doing in 1971 with the Crewe Kings ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "23": {
@@ -436,8 +436,8 @@
             "South Arm Township is located in the southern Charlevoix County and is bordered to the south and west by Antrim County .",
             "South Arm Township is located in southern Charlevoix County and is bordered by Antrim County to the south and west ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "49": {
@@ -589,8 +589,8 @@
             "The village of Mineral Hills and the city of Stambaugh were consolidated with the city of Iron River with effect from 1 July 2000 .",
             "Effective July 1 , 2000 , the village of Mineral Hills and the city of Stambaugh were consolidated with the city of Iron River ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "66": {
@@ -931,8 +931,8 @@
             "In this way , it was possible to combine literally dozens of separate tracks and record them into finished recordings of great complexity .",
             "In this way it was possible to literally record dozens of separate tracks and combine them into finished recordings with great complexity ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "104": {
@@ -1183,8 +1183,8 @@
             "Special Emergency Response Team ( SERT ) is the Police Tactical Group of the Queensland Police , Australia .",
             "The Police - Tactical Group ( SERT ) is the special emergency team of Queensland Police in Australia ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "132": {
@@ -1390,8 +1390,8 @@
             "Peter Evatt was an Olympic rower who became a national skulling champion in 1953 and represented Australia while rowing at the 1956 Olympic Games in Melbourne .",
             "Peter Evatt was an Olympic rower who became a national skulling champion in 1953 and represented Australia while rowing at the Melbourne Olympic Games in 1956 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "155": {
@@ -2065,8 +2065,8 @@
             "Thus divisible groups are injective modules in the category of abelian groups , and conversely , every injective abelian group is divisible ( Baer 's criterion ) .",
             "Thus , injective Abelian groups in the category of Abelian groups are divisible modules , and vice versa , every injective group is divisible ( baer - criterion ) ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "230": {
@@ -2650,8 +2650,8 @@
             "`` Pokarekare Ana '' was used in the popular culture as the title song for the 2005 South Korean film `` Crying Fist '' .",
             "In South Korean culture , `` Pokarekare Ana '' was used as the theme song for the 2005 popular film `` Crying Fist '' ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "295": {
@@ -2722,8 +2722,8 @@
             "There is a daily street market on Saturdays , around where the covered small weekly market is .",
             "On Saturdays there is a daily street market around which the covered small weekly market is located ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "303": {
@@ -3001,8 +3001,8 @@
             "Kuklinski told him , after Hoffman gave him the money , that the deal was a cunning .",
             "After Hoffman gave him the money , Kuklinski told him that the deal was a ruse ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "334": {
@@ -3226,8 +3226,8 @@
             "John John Magufuli won the presidential election in October 2015 and secured a two-thirds majority in the parliament The Main Party or other party in Tanzania called Chadema .",
             "John Magufuli won the October 2015 presidential election and secured a two-thirds majority in parliament . The main party or other party in Tanzania is called Chadema ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "359": {
@@ -4315,8 +4315,8 @@
             "Lauderdale also played in the CBA , China , Venezuela , Cyprus , Lebanon , Saudi Arabia , Iran , Spain , the UK and the United Arab Emirates .",
             "Lauderdale also played in the CBA , China , Venezuela , Cyprus , Lebanon , Saudi Arabia , Iran , Spain , England , and the United Arab Emirates ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "480": {
@@ -4342,8 +4342,8 @@
             "Carlos Robacio , BIM5 commander , was awarded to the Argentine nation by the Valour in Combat Medal , and the Bataillon itself was awarded the Argentine Congress in 2002 .",
             "Carlos Robacio , BIM5 commander , was decorated the Argentine Nation to the Valour in Combat Medal and the battalion itself was awarded by the Argentine Congress in 2002 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "483": {
@@ -4414,8 +4414,8 @@
             "The FIFA Manager 10 was developed by Bright Future and published by EA Spore .",
             "FIFA Manager 10 was developed by Bright Future and published by EA Spore ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "491": {
@@ -4468,8 +4468,8 @@
             "In October 2001 he defended his doctorate in psychology at the Free University of Brussels on the subject of human models of cognitive hypertext navigation .",
             "He defended his Ph.D. in Psychology from the Free University of Brussels in October 2001 on the subject of cognitive models of human hypertext navigation ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "497": {
@@ -4648,8 +4648,8 @@
             "The electric field is scalar , and hence can be described by a conservative potential , `` V '' ( r ) :",
             "The electric field is conservative and can therefore be described by a scalar potential `` V '' ( r ) :"
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "517": {
@@ -4990,8 +4990,8 @@
             "Pohl-Stroher was born on 18 January 1919 in Wurzen in Saxony , Vogtland and grew up in Rothenkirchen in East Germany .",
             "Pohl-Stroher was born on 18 January 1919 in Wurzen in Saxony , East Germany and grew up in Rothenkirchen in the Vogtland region ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "555": {
@@ -5224,8 +5224,8 @@
             "This name change meant that the NSRL would be `` placed under '' the Nazi Party .",
             "This change of name meant that the NSRL would be placed under the Nazi party `` ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "581": {
@@ -5692,8 +5692,8 @@
             "Both Alaskans and Hawaiians have o",
             "Both Alaskans and Hawaiians have"
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "633": {
@@ -5809,8 +5809,8 @@
             "He died on 24 August 1878 in Wyandotte ( now part of Kansas ) , Kansas City .",
             "He died on 24 August 1878 in Wyandotte ( now part of Kansas City ) , Kansas ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "646": {
@@ -5926,8 +5926,8 @@
             "BA transferred the former BCal routes to Tokyo and Saudi Arabia to Heathrow .",
             "BA relocated the former BCal routes to Tokyo and Saudi Arabia to Heathrow ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "659": {
@@ -6160,8 +6160,8 @@
             "Because of the high cost of Stromectol , the lifelong formula Ivomec can be used government programs are needed to help citizens finance veterinary medicines .",
             "Because of the high cost of Stromectol , the lifelong formula Ivomec can be used . Government programs are needed to help citizens finance veterinary medication ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "685": {
@@ -6259,8 +6259,8 @@
             "Choreographies can be discovered using variational methods , and more recently , planar approaches have been used to attempt a classification in the topological case .",
             "Choreographies can be discovered using variation methods , and more recently planar approaches have been used to attempt a classification in the topological case ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "696": {
@@ -6862,8 +6862,8 @@
             "At the Larne general election , 1929 , Pringle stood as a Local Option candidate in Northern Ireland , but was not elected .",
             "In the 1929 general election in Northern Ireland , Pringle stood as a candidate for the local option at Larne , but was not elected ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "763": {
@@ -7294,8 +7294,8 @@
             "Castlebrae Community High School is a secondary school in the Greendykes district of Edinburgh .",
             "Castlebrae Community High School is a secondary school in the Greendykes district of Edinburgh ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "811": {
@@ -7654,8 +7654,8 @@
             "Burroughs was a native of Mathews County , Virginia , and spent most of his career at the Norfolk Naval Shipyard ( known as Gosport Yard after 1862 ) .",
             "Burroughs was a native of Mathews County , Virginia , and spent most of his career on the Yard Gosport ( known as Norfolk Naval Shipyard after 1862 ) ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "851": {
@@ -7906,8 +7906,8 @@
             "The Harana is rooted in the Spanish-Mexican tradition and is based on the rhythmic patterns of the Habanera .",
             "The Harana is rooted in the Mexican-Spanish tradition and is based on the rhythmic pattern of the Habanera ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "879": {
@@ -8122,8 +8122,8 @@
             "From 1913 to 1962 , the University of Loma Linda taught basic science , but sent its students to Los Angeles for clinical experience .",
             "From 1913 to 1962 , the university taught basic sciences in Loma Linda , but sent its students to Los Angeles for clinical experience ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "903": {
@@ -8743,8 +8743,8 @@
             "Born in New York City , Cramer grew up in Geneva .",
             "Cramer was born in New York City and grew up in Geneva ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "972": {
@@ -9580,8 +9580,8 @@
             "Vevey is a city in Switzerland in the canton of Vaud , on the north shore of Lake Geneva , near Lausanne .",
             "Vevey is a town in Switzerland in the canton Vaud , on the north shore of Lake Geneva , near Lausanne ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "1065": {
@@ -10462,8 +10462,8 @@
             "He was elected from Bhubanesvar in Odisha to Lok Sabha , the lower house of the Indian parliament .",
             "He was elected to the Lok Sabha , the lower house of Indian Parliament from Odisha in Bhubaneswar ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "1163": {
@@ -10516,8 +10516,8 @@
             "Antonio \u0160i\u0161i\u0107 ( born March 29 , 1983 in Zagreb ) is a former Croatian football trainer and goalkeeper .",
             "Antonio \u0160i\u0161i\u0107 ( born 29 March 1983 in Zagreb ) is a former football manager and Croatian football goalkeeper ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "1169": {
@@ -10723,8 +10723,8 @@
             "On this penultimate New 52 alternate Earth , the Martian Manhunter is a member of Superman 's global Justice League repressive authoritarian tyrants , the `` Justice Lords '' .",
             "On this penultimate New 52 Earth is Mars - Manhunter a member of Superman 's repressive authoritarian global tyrants of the Justice League , the `` Justice Lords '' ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "1192": {
@@ -10966,8 +10966,8 @@
             "Petina Gappah was born in Zambia in the province of Copperbelt .",
             "Petina Gappah was born in Zambia in the province of Copperbelt ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "1219": {
@@ -12478,8 +12478,8 @@
             "Anadasmus endochra is a moth from the family of Depressariidae , which is found in Amazonas ( Brazil ) .",
             "Anadasmus endochra is a moth of the Depressariidae family . It is found in Amazonas ( Brazil ) ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "1387": {
@@ -12784,8 +12784,8 @@
             "The AIHL season 2008 is the ninth season of the Australian ice hockey league , the seventh in which the Goodall Cup will be awarded to the league master .",
             "The 2008 AIHL season is the ninth season of the Australian Ice Hockey League , the seventh in which the Goodall Cup will be awarded to the league champions ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "1421": {
@@ -13594,8 +13594,8 @@
             "Of the twelve stories included , six were previously published in the author 's first collection , `` The Evening News '' .",
             "Six of the twelve published stories were previously included in the first collection of the author , `` The Evening News '' ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "1511": {
@@ -14269,8 +14269,8 @@
             "The academy consists of a central hall , east wing , west wing and garden .",
             "The academy consists of central hall , east wing , west wing and a garden ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "1586": {
@@ -14773,8 +14773,8 @@
             "The SAS ( Surprise Aggregate Supply ) curve is a vertical line called the EAS curve ( Equilibrium Long Supply ) in the course of the aggregate .",
             "The SAS ( Surprise aggregate supply ) curve is in the long run a vertical line called the EAS ( Equilibrium aggregate Supply ) curve ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "1642": {
@@ -16042,8 +16042,8 @@
             "Miniatures flourished mainly in Mewar , Bundi , Kota , Kishangarh , Jaipur , Jodhpur and Bikaner .",
             "Rajasthani Miniatures flourished mainly in Kishangarh , Jaipur , Jodhpur , Bundi , Kota , Mewar and Bikaner ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "1783": {
@@ -16105,8 +16105,8 @@
             "In addition to the 5,465 built Anjous , the company produced about 40 of the 2-door convertibles Anth\u00e9or models .",
             "In addition to the 5,465 Anjous produced , the company built about 40 of the 2-door cabriolet Anth\u00e9or models ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "1790": {
@@ -16258,8 +16258,8 @@
             "He won the 24th World Memory Championships in December 2013 and 22th World Memory Championships in December 2014 .",
             "He won the 24th World Memory Championships in December 2013 and the 22nd World Memory Championships in December 2014 ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "1807": {
@@ -16564,8 +16564,8 @@
             "He recorded cylinders for the Edison company before coming to the U.S. , and these were marketed in the United States to the German-speaking population .",
             "He took cylinders for the Edison company before coming to the US , and these were marketed to the German-speaking population in the United States ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "1841": {
@@ -16996,8 +16996,8 @@
             "The Fighter Escadrille was at the beginning of the Second World War a unit of the \u0141\u00f3d\u017a army , which was attached to the Polish air force .",
             "162 . Fighter Escadrille was a unit of the \u0141\u00f3d\u017a Army at the start of the Second World War . The unit was attached to the Polish Air Force ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "1889": {
@@ -17419,8 +17419,8 @@
             "New teaching sites were opened in Alessandria , Biella , Ivrea , Mondov\u00ec and Vercelli in the 1990s .",
             "In the 1990s , new teaching campuses were opened in Ivrea , Mondov\u00ec , Biella , Alessandria and Vercelli ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "1936": {
@@ -17644,8 +17644,8 @@
             "The city is located south of Gaza - town and the Mediterranean Sea , northeast of Amman , Jordan , southeast of Tel Aviv , Israel and west of Jerusalem .",
             "The city is located south of Gaza City and the Mediterranean Sea , northeast of Amman , Jordan , southeast of Tel Aviv , Israel and west of Jerusalem ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "1961": {
@@ -18643,8 +18643,8 @@
             "The development of the energy business included the opening of a new office in Middlesbrough and the construction of a special vessel , Cable Enterprise .",
             "The development of the energy business included the opening of a new office in Middlesbrough and the construction of a specialist vessel , Cable Enterprise ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "2072": {
@@ -19399,8 +19399,8 @@
             "Agnieszka Radwa\u0144ska defeated Nadia Petrova , 6 -- 4 , 6 -- 7 , 6 -- 4",
             "Agnieszka Radwa\u0144ska defeated Nadia Petrova , 6 -- 4 , 6 -- 7 , 6 - 4 -"
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "2156": {
@@ -19606,8 +19606,8 @@
             "Hadady , born in B\u00e9k\u00e9sszentandr\u00e1s ( Hungary ) , studied music at the Franz - Liszt Music Academy in Budapest .",
             "Hadady , born in Hungary ( B\u00e9k\u00e9sszentandr\u00e1s ) , studied music at the Franz - Liszt - Academy of Music in Budapest ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "2179": {
@@ -19831,8 +19831,8 @@
             "Ali Adil Shah II was a leading court figure during the reign of Afzal Khan of the Bijapur Sultanate .",
             "During the reign of Afzal Khan of the Bijapur Sultanate , Ali Adil Shah II was a leading hoffigur ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "2204": {
@@ -19894,8 +19894,8 @@
             "Then it carried the NBC Blue Network and stayed with that service when it became ABC .",
             "Then it carried the NBC Blue Network and stayed with this service when it became ABC ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "2211": {
@@ -20146,8 +20146,8 @@
             "The former has white marble and black stone shivlingas , while the latter has only white marble ones .",
             "The former has white marble and black stone shivlingas , whereas the latter has only white marble ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "2239": {
@@ -20182,8 +20182,8 @@
             "Zhu Xicai continued to serve under Zhu Xicai , and it was said that because they shared the same surname , Zhu Ci trusted him greatly .",
             "Zhu Xicai continued to serve under Zhu Xicai , and it was said that because they shared the same family name , Zhu Ci trusted him greatly ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "2243": {
@@ -20947,8 +20947,8 @@
             "There are two high schools , three middle schools , and 11 elementary schools in the Alamogordo Public School District .",
             "There are two high schools , three secondary schools and 11 elementary schools in the Alamogordo public school district ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "2328": {
@@ -21424,8 +21424,8 @@
             "Boyd was selected in the 6th round , 177th overall , by the Capitals in the 2011 NHL Entry Draft .",
             "In the 6th round , 177th Overall , selected by the capitals in the 2011 NHL Entry Draft ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "2381": {
@@ -21433,8 +21433,8 @@
             "Some Some Your Blood is a horror novel in short form by Theodore Sturgeon , published first in 1961 .",
             "Some of Your Blood is a short horror novel in epistolary form by Theodore Sturgeon , first published in 1961 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "2382": {
@@ -22072,8 +22072,8 @@
             "Ricardo Cano defeated Bal\u00e1zs Tar\u00f3czy 6 -- 7 , 2 -- 6 , 6 -- 1 , 6 -- 3 , 6 - 4 .",
             "Ricardo Cano defeated Bal\u00e1zs Tar\u00f3czy 6 -- 7 , 2 -- 6 , 6 -- 1 , 6 -- 3 , 6 -- 4 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "2453": {
@@ -22243,8 +22243,8 @@
             "is the 19th letter of the Icelandic alphabet and represents .",
             "\u00d3 is the 19th letter of the Icelandic alphabet and represents ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "2472": {
@@ -22360,8 +22360,8 @@
             "`` U. malabarica '' grows over wet rocks or lateritic floors in the presence of `` Eriocaulon '' species and grasses .",
             "`` U. malabarica '' grows over lateritic rocks or wet soils in the presence of `` Eriocaulon '' species and grasses ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "2485": {
@@ -22585,8 +22585,8 @@
             "Scenic design was by Allen Moyer , lighting by David Van Tieghem , costumes by Michael Krass and the original music and sound design by David Lander .",
             "Scenic design was done by Allen Moyer , lighting by David Van Tieghem , costumes by Michael Krass and the original music and sound design of David Lander ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "2510": {
@@ -22594,8 +22594,8 @@
             "Exchanges took place at neutral ports , at Louren\u00e7o Marques in Portuguese India or Mormugoa in Mozambique with the Japanese , and Stockholm or Lisbon with the Germans .",
             "The exchanges took place in neutral ports : Louren\u00e7o Marques in Mozambique or Mormugoa in Portuguese - India with the Japanese and Stockholm or Lisbon with the Germans ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "2511": {
@@ -22639,8 +22639,8 @@
             "Faces can be reconstructed with a three-dimensional model or with 2D , which includes sketches or facial reconstructions , similar to digital composites .",
             "Faces can be reconstructed with a three-dimensional model or 2D , which includes sketches or digital reconstructions , similar to face composites ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "2516": {
@@ -22792,8 +22792,8 @@
             "Various authors explored the Soweto uprisings in novels , including Miriam Tlali , Mothobi Mutloatse , and Mbulelo Mzamane .",
             "Various authors explored the Soweto uprisings in novels , including Mbulelo Mzamane , Mothobi Mutloatse , and Miriam Tlali ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "2533": {
@@ -22945,8 +22945,8 @@
             "The Bill 's Cathy Stoller Center is home to all the athletics teams of the University , the Intercollegiate Athletic Offices and the Department of Exercise Science .",
             "The Bill 's Cathy Stoller Center is home to all the intercollegiate athletic teams of the University , the Sports Offices and the Department of Exercise Science ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "2550": {
@@ -23179,8 +23179,8 @@
             "The 2013 Alcorn State University football team represents Alcorn State Braves in the NCAA Division I FCS football season 2013 .",
             "The 2013 Alcorn State Braves football team represented Alcorn State University in the 2013 NCAA Division I FCS football season ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "2576": {
@@ -23503,8 +23503,8 @@
             "In 2005 , BH Air signed a two-year contract for a wet lease with Virgin Group .",
             "In 2005 , BH Air and the Virgin Group signed a two-year contract for a wet lease ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "2612": {
@@ -23809,8 +23809,8 @@
             "This course will be offered again in 2013 for younger Dunghutti adults , and a Certificate 2 course will be designed for a test run in 2014 .",
             "This course will be offered to younger Dunghutti adults in 2013 , and a certificate 2 course will be designed for a test run in 2014 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "2646": {
@@ -23953,8 +23953,8 @@
             "Some quantum mechanical predictions of multi-system however - measurement statistics about narrow quantum states can not be simulated by any local Hidden variable theory .",
             "However , some quantum mechanical predictions of multi-system measurement statistics on entangled quantum states can not be simulated by any local hidden variable theory ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "2662": {
@@ -24556,8 +24556,8 @@
             "Married to Gianluca Guidi , had the couple a son , actor Johnny Dorelli .",
             "Lauretta was married to Gianluca Guidi ; the couple had a son , actor Johnny Dorelli ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "2729": {
@@ -24808,8 +24808,8 @@
             "Paralepetopsis tunnicliffae is a species of sea snail , a true limpet , a true gastropod mollusk in the family Neolepetopsidae , one of the families of the marine limpets .",
             "Paralepetopsis tunnicliffae is a sea snail species , a true limpet , a marine gastropod mollusk in the Neolepetopsidae family , one of the families of true limpets ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "2757": {
@@ -25123,8 +25123,8 @@
             "Calibogue Sound is between Daufuskie and Atlantic Ocean . It connects the Hilton Head Islands and the Harbour Town Marina with the Intracoastal Waterway .",
             "Calibogue Sound is located between Daufuskie and the Atlantic Ocean and connects the Hilton Head Islands and the Harbour Town Yacht Marina with Intracoastal Waterway ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "2792": {
@@ -25294,8 +25294,8 @@
             "Glace Bay , the second largest urban community in the population , was the island 's last coal mine until its main mine was closed in the 1980s .",
             "Glace Bay , the second largest urban community in population , was the island 's main coal mining centre until its last mine closed in the 1980s ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "2811": {
@@ -25600,8 +25600,8 @@
             "`` CQ Politics '' considered this race '' Tossup `` . '' The Cook Political Report `` assessed it as '' Lean Republican '' .",
             "`` CQ Politics '' rated this race as ' Tossup ' . `` The Cook Political Report '' considered it ' Lean Republican ' ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "2845": {
@@ -25699,8 +25699,8 @@
             "Toni always works with local colleagues , so that interested communities can ask for their help for replacement of wire rope or other important repairs .",
             "Toni always works with interested colleagues so that local communities can ask for their help with wire rope replacement or other important repairs ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "2856": {
@@ -26023,8 +26023,8 @@
             "On April 28 , 2011 , the dispute between DSP Entertainment and Kara 's 3 members was officially resolved as announced .",
             "On April 28 , 2011 , the dispute between DSP Entertainment and the 3 members of Kara was officially resolved as announced ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "2892": {
@@ -26176,8 +26176,8 @@
             "The association of the stylized eye with mirrors was so strong that in the Teotihuacan art , human eyes were often used as a substitute for the face of a mirror .",
             "The association of the human eye with mirrors was so strong that stylised eyes were frequently used in Teotihuacan art as a substitute for the face of a mirror ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "2909": {
@@ -26491,8 +26491,8 @@
             "The Rusca River is a tributary of the Sucevi\u0163a River in Romania .",
             "The Rusca River is a tributary of the River Sucevi\u0163a in Romania ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "2944": {
@@ -26824,8 +26824,8 @@
             "The album was produced by Colin Richardson and mixed with Jason Suecof .",
             "The album was produced by Colin Richardson and mixed by Jason Suecof ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "2981": {
@@ -26833,8 +26833,8 @@
             "He was born on January 23 , 1919 in Chiswick , London , England , Humphrey Lestocq Gilbert , and died on 29 January 1984 in London .",
             "He was born Humphrey Lestocq Gilbert on 23 January 1919 in Chiswick , London , England . He died on 29 January 1984 in London ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "2982": {
@@ -26869,8 +26869,8 @@
             "Major League Baseball 2K7 ( or MLB 2K7 ) is a Major League Baseball licensed baseball simulation video game developed by Kush Games and published by 2K Sports .",
             "Major League Baseball 2K7 ( or MLB 2K7 ) is a Major League Baseball Licensed Baseball - Simulation Videogame of 2K Sports developed and published by Kush Games ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "2986": {
@@ -27625,8 +27625,8 @@
             "The `` Friends of the School of Art and Design of Putney '' protects the school and promotes the interests of the current students .",
             "The `` Friends of Putney School of Art and Design '' promotes the School and protects the interests of current students ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "3070": {
@@ -27733,8 +27733,8 @@
             "The Beatles ' biographer , Philip Norman , wrote that Charles Sutcliffe was a heavy drinker and physically cruel to his wife , which the young Sutcliffe had witnessed .",
             "Philip Norman , the Beatles \u2019 biographer , wrote that Charles Sutcliffe was a strong drinker and physically cruel to his wife , which the young Sutcliffe had observed ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "3082": {
@@ -27823,8 +27823,8 @@
             "Needs are also developed according to the existential categories of being , having , doing and interacting , and from these dimensions a 36 - cells - matrix is defined .",
             "Needs are also defined according to the existential categories of being , having , doing and interacting , and from these dimensions , a 36 cell matrix is developed"
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "3092": {
@@ -28147,8 +28147,8 @@
             "D. To foster and develop the intellectual and moral life of Catholic students through religious education , social activity and cultural participation .",
             "D. The intellectual and moral life of Catholic students through religious education , social activities and cultural participation to promote and develop ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "3128": {
@@ -28264,8 +28264,8 @@
             "The Romance language currently spoken in Galicia , Galician ( Galego ) is closely related to the Portuguese language used mainly in Brazil and Portugal .",
             "The Romance language currently spoken in Galicia is closely related to the Portuguese language used mainly in Brazil and Portugal ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "3141": {
@@ -28534,8 +28534,8 @@
             "The film is written and staged by Emmy Winner , Jason Moody and Megan Williams and is co-produced by Matt Drummond .",
             "The film is written and directed by Emmy Winner , Jason Moody and Megan Williams and co-produced by Matt Drummond ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "3171": {
@@ -29191,8 +29191,8 @@
             "She retained her snake shape at home and accompanied a human figure when she resumed hunting for the Shuar man .",
             "She maintained her snake shape at home and accompanied a human figure when she resumed the Shuar man hunting ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "3244": {
@@ -29245,8 +29245,8 @@
             "Staff members Rolo , Stacy , and Kelly sneak into the jungle to have sex .",
             "The Rolo , Stacy and Kelly staff sneak into the jungle to have sex ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "3250": {
@@ -29326,8 +29326,8 @@
             "The boat has a PHRF racing average handicap of 183 with a high of 198 and low of 180 .",
             "The boat has an average handicap of 183 with a high of 198 and a low of 180 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "3259": {
@@ -29911,8 +29911,8 @@
             "He studied at Davis Studio in Melbourne and at Julian Ashton Art School , Sydney .",
             "He studied at Davis Studio , Melbourne and at the Julian Ashton Art School in Sydney ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "3324": {
@@ -29938,8 +29938,8 @@
             "He died at his country residence of Rosemore on the Dunoon near Holy Loch on 15 September 1856 .",
             "He died on 15 September 1856 in his country residence of Rosemore at Dunoon , near Holy Loch ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "3327": {
@@ -30109,8 +30109,8 @@
             "A large and powerful bear feels too hungry to take advantage of his strength .",
             ", a large and powerful bear , feels too hungry to take advantage of his strength ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "3346": {
@@ -30316,8 +30316,8 @@
             "Spring Springs was born in Silver Spring , Maryland and raised in Williamsburg , Virginia .",
             "Springs was born in Silver Spring , Maryland , and largely raised in Williamsburg , Virginia ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "3369": {
@@ -30712,8 +30712,8 @@
             "These groups are conjugated Tori of SO ( 4 ) , which in SO ( 4 ) are all maximal , see also Clifford - Torus .",
             "These groups are conjugate tori of SO ( 4 ) , which are all mutually maximal in SO ( 4 ) . See also Clifford torus ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "3413": {
@@ -31207,8 +31207,8 @@
             "Spice Diana is a Ugandan musician , one of the youngest female Ugandan artists .",
             "Spice Diana is a Ugandan musician , one of the youngest Ugandan artists ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "3468": {
@@ -31432,8 +31432,8 @@
             "This was more common in urban Australia , but has been common in regional Australia and southern Australia for decades .",
             "This was more common in urban Australia but has been in common usage in regional Australia and South Australia for decades ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "3493": {
@@ -31522,8 +31522,8 @@
             "This is a list of the second football transfers for `` 2013 Malaysian transfer window '' .",
             "This is a list of Malaysian football transfers for the `` 2013 second transfer window '' ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "3503": {
@@ -31657,8 +31657,8 @@
             "It is sometimes convenient to also define the purely covariant version by",
             "It is also convenient to sometimes define a purely covariant version by :"
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "3518": {
@@ -31909,8 +31909,8 @@
             "SBS migrated the voice and data traffic of most MCI customers to its terrestrial network .",
             "SBS migrated the voice and data traffic of most MCI customers to its terrestrial network ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "3546": {
@@ -32008,8 +32008,8 @@
             "He also painted in the Certosa di San Martino , where he worked in the `` Coro dei Conversi '' and the Quarto del priori `` .",
             "He also worked in the Certosa di San Martino , where he painted in the `` Coro dei Conversi '' and `` Quarto del priori '' ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "3557": {
@@ -32755,8 +32755,8 @@
             "Polish gradually replaced German , since the Baltic - German language and the establishment of voivodeships reduced the administrative administration .",
             "Polish gradually replaced German as the Baltic German language and the establishment of voivodeships reduced the administrative administration ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "3640": {
@@ -32917,8 +32917,8 @@
             "Cicimli ( also , Cimcimli , Dzhidzhimli , Dzhidzhimli Pervyye , and Dzhidzhimli Vtorye ) is a village in the Azerbaijan of Lachin Rayon .",
             "Cicimli ( also Cimcimli , Dzhidzhimli , Dzhidzhimli Pervyye and Dzhidzhimli Vtorye ) is a village in Azerbaijan of the Rayon Lachin ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "3658": {
@@ -33529,8 +33529,8 @@
             "Beside that , the unusual rusticated triple Doric order facade and groups of square pilasters were one of the earliest design approach applied in a building .",
             "Apart from that , the unusual rustic triple Doric order facade and groups of square pilasters were applied one of the earliest design approach in a building ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "3726": {
@@ -34186,8 +34186,8 @@
             "Christine was hopeful that her son Walter might still be alive after her first interview with Gordon Stewart Northcott .",
             "Christine became hopeful that her son Walter might still be alive after her first interview with Gordon Stewart Northcott ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "3799": {
@@ -34240,8 +34240,8 @@
             "July 2013 to be announced .",
             "July 2013 to be announced ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "3805": {
@@ -34879,8 +34879,8 @@
             "In Yucat\u00e1n breeding takes place from May and in Veracruz between August and April .",
             "In Yucat\u00e1n , breeding takes place from May onwards and in Veracruz , between August and April ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "3876": {
@@ -35356,8 +35356,8 @@
             "In December 2002 Omar joined the team of the morning radio show `` Ya P\u00e1rate '' with Facundo and Tamara Vargas .",
             "In December 2002 , Facundo and Tamara Vargas together with Omar joined the team of the morning radio broadcast `` Ya P\u00e1rate '' ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "3929": {
@@ -35563,8 +35563,8 @@
             "Between five and twelve blossoms are loosely arranged along a high stem or more flowers .",
             "Between five and twelve flowers are loosely arranged along a high stem or more flowering ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "3952": {
@@ -35923,8 +35923,8 @@
             "Barry Wagstaff ( born November 26 , 1945 ) was a football professional with Sheffield United , Reading and Rotherham United .",
             "Barry Wagstaff , ( born November 26 , 1945 ) , was a professional footballer with Rotherham United , Reading and Sheffield United ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "3992": {
@@ -36031,8 +36031,8 @@
             "Francis Davenport returned to England in 1841 , leaving Henry Giles to manage his affairs .",
             "In 1841 , Francis Davenport returned to England , leaving Henry Giles to manage his business ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "4004": {
@@ -36436,8 +36436,8 @@
             "Ovid Township is located in the eastern Clinton County , bordered to the east by Shiawassee County .",
             "Ovid Township is located in eastern Clinton County , bordered by Shiawassee County to the east ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "4049": {
@@ -37831,8 +37831,8 @@
             "The freighter that took Jaime from Ponta Delgada to Canada in the first episode , was CGI : the design was made in 3D and finalized in post-production .",
             "The freighter , who in the first episode brought Jaime to Canada from Ponta Delgada , was CGI : the design was made in 3D and finalized in the post-production ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "4204": {
@@ -38641,8 +38641,8 @@
             "Players use the GameSpy Arcade client to create or join the game 's main lobby and then access virtual rooms where they can participate in online play .",
             "Players use the GameSpy Arcade - Client to access and create the game 's main lobby , or connect to virtual rooms where they can participate in online game play ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "4294": {
@@ -38848,8 +38848,8 @@
             "Herochroma perspicillata is a kind of moth of the family Geometridae It is found in China ( Yunnan ) .",
             "Herochroma perspicillata is a kind of moth of the family Geometridae It is found in Yunnan ( China ) ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "4317": {
@@ -39361,8 +39361,8 @@
             "Adelanto is located in the Mojave desert of the southern Victor Valley , north of the Cajon Pass and San Bernardino Valley .",
             "Adelanto is located in the Mojave Desert of the south-central Victor Valley , north of the Cajon Pass and San Bernardino Valley ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "4374": {
@@ -39559,8 +39559,8 @@
             "In historical times there were Cherokee and Creek villages in the Tennessee Valley west of the Wills Valley and the Sand Mountain to the east .",
             "In historical times , Cherokee and Creek villages were located in the Tennessee Valley to the west of Wills Valley , and in Sand Mountain to the east ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "4396": {
@@ -39631,8 +39631,8 @@
             "Cranoe is a small village and civil community in the district of Harborough Leicestershire , England .",
             "Cranoe is a small village and civil parish in the Harborough district of Leicestershire , England ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "4404": {
@@ -39946,8 +39946,8 @@
             "The two leased aircraft were returned to the BAE Systems lessor on 9 November 2006 .",
             "Centavia 's two leased aircraft were returned to the lessor , BAE Systems , on November 9 , 2006 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "4439": {
@@ -40414,8 +40414,8 @@
             "Mice with a single copy of the non-working TWIST - Gens survived , however .",
             "However , mice survived with a non-working copy of the individual TWIST - Gene ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "4491": {
@@ -40675,8 +40675,8 @@
             "Olivella bitleri is a species of dwarf sea snail , the small gastropod mollusk in the Olivellidae family , the marine olives .",
             "Olivella bitleri is a species of dwarf sea snail , small gastropod mollusk in the family Olivellidae , the marine olives ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "4520": {
@@ -40945,8 +40945,8 @@
             "It was first described by Wolfgang Killian in 1977 and further researched by Maria Teschler-Nicola and Philip Pallister in 1981 .",
             "It was first described by Wolfgang Killian in 1977 and further researched in 1981 by Maria Teschler - Nicola and Philip Pallister ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "4550": {
@@ -41602,8 +41602,8 @@
             "John John Magufuli won the presidential election in October 2015 and secured a two-thirds majority in parliament , the other party or main party in Tanzania is called Chadema .",
             "John Magufuli won the October 2015 presidential election and secured a two-thirds majority in parliament . The main party or other party in Tanzania is called Chadema ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "4623": {
@@ -41656,8 +41656,8 @@
             "Some large excess microwave noise generators use avalanche diodes to create a commercial noise figure that can be turned off and on .",
             "Some commercial microwave noise generators use Avalanche diodes to create a large excess noise that can be switched on and off ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "4629": {
@@ -41674,8 +41674,8 @@
             "Lazkao is a city and municipality in the region of Gipuzkoa in the province of Goierri , in the Basque Autonomous Community of northern Spain .",
             "Lazkao is a town and municipality located in the Goierri region of the province of Gipuzkoa , in the Basque Autonomous Community in Northern Spain ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "4631": {
@@ -42016,8 +42016,8 @@
             "He considers C. S. Lewis a negative influence and has accused Lewis of featuring emotional propaganda , misogyny , racism , and religious sadism in his books .",
             "He considers C. S. Lewis a negative influence and has accused Lewis of showing religious propaganda , misogyny , racism and emotional sadism in his books ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "4669": {
@@ -42070,8 +42070,8 @@
             "Yauli District is one of nineteen districts in the Peruvian province of Huancavelica .",
             "Yauli District is one of nineteen districts in the Peruvian province of Huancavelica ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "4675": {
@@ -42250,8 +42250,8 @@
             "It was established in January 2005 as a short-cost , low-article alternative to the mainstream press .",
             "It was established in January 2005 as a cost-effective short-article - alternative to the mainstream - press ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "4695": {
@@ -42340,8 +42340,8 @@
             "Born in Geneva and grew up in New York Cramer was born .",
             "Cramer was born in Geneva and grew up in New York City ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "4705": {
@@ -43105,8 +43105,8 @@
             "The princess was received with great fanfare at Bassein ( Pathein ) on 24 September 1573 .",
             "The princess was received with great fanfare on 24 September 1573 in Bassein ( Pathein ) ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "4790": {
@@ -43204,8 +43204,8 @@
             "They were accompanied or were soon followed by several other families , including Masters , Kisner , Battin , Parker , Lundy , Lemon , Oliver , and Rich .",
             "They were accompanied by some other families or were soon followed by them , including Masters , Kisner , Battin , Parker , Lundy , Lemon , Oliver and Rich ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "4801": {
@@ -43636,8 +43636,8 @@
             "Automatic transmission was standard , manually , with or without overdrive , became an option in 1967 .",
             "Automatic transmission was standard ; manual , with or without overdrive , became an option in 1967 ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "4849": {
@@ -43699,8 +43699,8 @@
             "At the time , Meacham was president , and his administration knew that Andrew Johnson did not support him .",
             "At the time , Meacham was president , and his administration learned that Andrew Johnson did not support him ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "4856": {
@@ -43735,8 +43735,8 @@
             "The scenes in the marshes were also shot in Gillingham , at Riverside Country Park in Kent .",
             "The scenes in the marshes were also shot in Gillingham at the Riverside Country Park in Kent ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "4860": {
@@ -44932,8 +44932,8 @@
             "The team , founded in 1906 , took the first American `` double '' when in 1912 the National Association Football League and the American Cup won .",
             "The team , founded in 1906 , won the first American `` double '' when it brought the National Association Football League and American Cup titles in 1912 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "4993": {
@@ -45121,8 +45121,8 @@
             "Tampa became less important when several digger projects made the port of Tampa accessible to all shipping .",
             "Port Tampa became less important when several dredging projects made the Port of Tampa accessible to all shipping ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "5014": {
@@ -45733,8 +45733,8 @@
             "The Hebrew Union College -Jewish Institute of Religion also manages the cultural center Skirball in Los Angeles and the Skirball Museum in Jerusalem .",
             "The Hebrew Union College-Jewish Institute of Religion also manages the Skirball Cultural Center in Los Angeles and Skirball Museum in Jerusalem ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5082": {
@@ -47047,8 +47047,8 @@
             "Immanuel Dornfeld was a spiritual father and main initiator of this wine school .",
             "The main father and spiritual initiator of the wine school was Immanuel Dornfeld ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "5228": {
@@ -47884,8 +47884,8 @@
             "He was also trained at the Academy of Art in Zurich , where he and others musically learned to use the computer for composing music .",
             "He was musically trained at the Art Academy in Zurich , where he and others also learned to use the computer for composing music ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "5321": {
@@ -47893,8 +47893,8 @@
             "Portrayed by Soichiro Akizuki , Kantaro Suga is .",
             "Kantaro Suga is portrayed by Soichiro Akizuki ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "5322": {
@@ -47938,8 +47938,8 @@
             "The village of Bellport is located on the shore of Bellport Bay , an arm of the Great South Bay , one mile south of North Bellport .",
             "The village of Bellport is located on the shores of Bellport Bay , an arm of the Great South Bay , a mile south of North Bellport ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5327": {
@@ -48307,8 +48307,8 @@
             "The first baseball team of the Syracuse Chiefs was founded in 1934 when the Jersey City Skeeters moved to Syracuse and were renamed to Chiefs .",
             "The first baseball team of the Syracuse Chiefs was founded in 1934 , when the Jersey City Skeeters were moved to Syracuse and renamed to Chiefs ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5368": {
@@ -48460,8 +48460,8 @@
             "The plate is sometimes known as '' Turkish pizza `` or '' Armenian pizza `` .",
             "The dish is sometimes known as `` Armenian pizza '' or `` Turkish pizza '' ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5385": {
@@ -48622,8 +48622,8 @@
             "Irregular menstruation is a vaginal disorder whose manifestations include menstrual cycle lengths as well as metrorrage ( irregular bleeding between expected periods ) .",
             "Irregular menstruation is a menstrual disorder whose manifestations include irregular cycle lengths as well as metrorrhagia ( vaginal bleeding between expected periods ) ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "5403": {
@@ -48739,8 +48739,8 @@
             "In conservative potential coordinates , the Hamilton operator can be written of a free particle moving in a spherical `` U `` .",
             "In spherical coordinates the Hamiltonian of a free particle moving in a conservative potential `` U '' can be written"
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "5416": {
@@ -48793,8 +48793,8 @@
             "Cyril Sieni ( Cyril of Barcelona ) ( died after 1799 ) was a missionary Capuchin and a Spanish bishop .",
             "Cyril Sieni ( Cyril of Barcelona ) ( died after 1799 ) was a Spanish Capuchin and missionary bishop ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "5422": {
@@ -48811,8 +48811,8 @@
             "Nigeria was originally announced as one of the sixteen teams , but shortly afterwards the team was withdrawn from the rugby competition and replaced by Barbados .",
             "Nigeria were originally announced as one of the sixteen teams , but shortly after the team was withdrawn from the rugby competition and replaced by Barbados ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "5424": {
@@ -49108,8 +49108,8 @@
             "His parents were Sergeant Major Astrid Ingeborg Tuominen and the librarian Rudolf Mikael Friberg .",
             "His parents were sergeant major Astrid Ingeborg Tuominen and librarian Rudolf Mikael Friberg ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5457": {
@@ -49333,8 +49333,8 @@
             "Dora Lee McClain was born in Montgomery , Alabama , as the daughter of a single mother Boyd .",
             "Dora Lee McClain was born in Montgomery , Alabama , the daughter of single mother Boyd ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "5482": {
@@ -49342,8 +49342,8 @@
             "`` Sidewalk '' magazine helped to create the careers of characters such as Olly Todd , John Rattray , Stuart Graham , Benny Fairfax , Brian Sumner and more .",
             "`` Sidewalk '' Magazine has helped spawn the careers of characters such as Brian Sumner , Benny Fairfax , Olly Todd , John Rattray , Stuart Graham and more ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5483": {
@@ -49639,8 +49639,8 @@
             "In December 1992 the department formed the technical rescue team to dive to respond to rescue and emergencies throughout the city .",
             "In December 1992 , the department formed the Technical Rescue Team to dive to respond rescue , and high-angle emergencies throughout the city ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5516": {
@@ -49810,8 +49810,8 @@
             "Injured with Sabin , America 's Most Wanted Dutt hit the death sentence to keep the titles .",
             "With Sabin injured , America 's Most Wanted hit Dutt with the Death Sentence to retain the titles ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "5535": {
@@ -49918,8 +49918,8 @@
             "The parallel analysis may be applied to the same LC circuit . The total impedance is then given by :",
             "The parallel analysis can be applied to the same LC circuit , then the total impedance is given by :"
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5547": {
@@ -50674,8 +50674,8 @@
             "Caracase is a city in the southwestern Somalia region of Gedo .",
             "Caracase is a town in the southwestern Somalia region of Gedo ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5631": {
@@ -50926,8 +50926,8 @@
             "Lamellaria is a genus of small slug-like sea snails , marine gastropod molluscs in the family Velutinidae .",
             "Lamellaria is a genus of sea snails , like the gastropod molluscs in the Velutinidae family ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "5659": {
@@ -51115,8 +51115,8 @@
             "The corresponding tetracubins from two complete sets of free tetrominos can also fit in 2 \u00d7 4 \u00d7 5 and 2 \u00d7 2 \u00d7 10 boxes :",
             "The corresponding tetracubes from two complete sets of free tetrominoes can also fit in 2 \u00d7 4 \u00d7 5 and 2 \u00d7 2 \u00d7 10 boxes :"
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5680": {
@@ -51178,8 +51178,8 @@
             "Marcel Danis , ( born October 22 , 1943 ) is a former university administrator , lawyer and Canadian politician .",
             "Marcel Danis ( born October 22 , 1943 ) is a Canadian university administrator , lawyer and politician ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "5687": {
@@ -51439,8 +51439,8 @@
             "Buchanan accepted the reports of the judges without any further investigation , and the new non-sectarian governor was accompanied by troops sent to garrison forts in the new territory .",
             "Buchanan accepted the reports of the judges without further investigation , and the new governor was accompanied by troops sent to garrison fortresses in the new non-sectarian area ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "5716": {
@@ -51871,8 +51871,8 @@
             "From her previous marriage , Ann had a daughter , Katy Spencer ( a 1962 graduate of Texas Tech ) .",
             "From her former marriage , Ann had a daughter , Katy Spencer ( a graduate of Texas Tech in 1962 ) ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5764": {
@@ -52015,8 +52015,8 @@
             "After the war , the squadron in the Marine Corps reserve was reactivated and based out",
             "Following the war the squadron was based in the Marine Corps Reserve and reactivated out of"
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "5780": {
@@ -52132,8 +52132,8 @@
             "New publications edited by Marysia Lewandowska and Laurel Ptak , published by Tensta konsthall together with Sternberg Press , Berlin .",
             "( edited by Marysia Lewandowska and Laurel Ptak ) are recent publications , published by Tensta konsthall together with Sternberg Press , Berlin ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5793": {
@@ -52168,8 +52168,8 @@
             "This makes Pyh\u00e4-Luosto Finland 's newest but at the same time oldest national park .",
             "This makes Pyh\u00e4-Luosto Finland 's newest and oldest national park at the same time ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5797": {
@@ -52231,8 +52231,8 @@
             "Landowski was born in Paris of a Polish refugee father of the January Uprising , and a French mother .",
             "Landowski was born in Paris as the son of a Polish refugee father of the January uprising and a French mother ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5804": {
@@ -52807,8 +52807,8 @@
             "In 1986 he joined forces with Edgeworth David to work together on the ANARE expedition that established the Sir Erich A. Colhoun summer field base in the Bunger Hills .",
             "In 1986 , he joined Edgeworth David to work together on the ANARE expedition that founded the summer field base of Sir Erich A. Colhoun in the Bunger Hills ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5868": {
@@ -52861,8 +52861,8 @@
             "Where `` k '' , `` k '' , and `` k '' are the constants , one can obtain the three together to multiply .",
             "Where `` k '' , `` k '' and `` k '' are the constants , you can multiply the three to obtain ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "5874": {
@@ -52870,8 +52870,8 @@
             "Pedestrians and bicycles are not permitted , but can be allowed on a footpath .",
             "Pedestrians and bicycles are not allowed , but may be permitted on a footpath ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "5875": {
@@ -52888,8 +52888,8 @@
             "The total number of electrons , and electron density is much greater than in the corresponding positive corona .",
             "The total number of electrons and electron density is much greater than in the positive corona in question ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5877": {
@@ -53059,8 +53059,8 @@
             "The final product was marketed in North America as '' UFO : Enemy Unknown `` and in Europe and Australia as '' X-COM : UFO Defense '' .",
             "The finished product was marketed as `` UFO : Enemy Unknown '' in North America and as `` X-COM : UFO Defense '' in Europe and Australia ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "5896": {
@@ -53734,8 +53734,8 @@
             "In 1925 , her series of syndicated crossword puzzles for children was shown in several newspapers .",
             "In 1925 her series of illustrated crossword puzzles for children was syndicated in several newspapers ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "5971": {
@@ -53842,8 +53842,8 @@
             "The album is released in two versions : The Standard Edition and the Digipack Limited Edition .",
             "The album is being released in two versions . The standard edition and the digipack limited edition ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "5983": {
@@ -53860,8 +53860,8 @@
             "Alan has even tried to be friends with Judith ; however , it was extremely difficult for him to be happy for the woman who ruined his life .",
             "Alan even tried to be friends with Judith , but it was extremely difficult for him to rejoice for the woman who has ruined his life ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "5985": {
@@ -54490,8 +54490,8 @@
             "In the 1970s , Suzuki was one of the first buyers of Woolrich Mode in Japan , and in 2006 he became a designer at Woolrich Woolen Mills in America .",
             "In the 1970s Suzuki was one of the first buyers of Woolrich fashion in Japan . In 2006 he became a designer for Woolrich Woolen Mills in America ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "6055": {
@@ -55300,8 +55300,8 @@
             "In most cells , Ca channels regulate a wide variety of intracellular processes due to their role in controlling biochemical Ca concentrations .",
             "In most cells , Ca channels regulate a multitude of biochemical processes due to their role in controlling intracellular ca concentrations ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "6145": {
@@ -56704,8 +56704,8 @@
             "She worked on processes of chemical extraction of metal complexes and described the chemical and physical properties of solvent types in an organic solvent .",
             "She worked on solvent extraction processes in metal complexes and described the chemical and physical properties of chemical species in an organic solvent ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "6301": {
@@ -56758,8 +56758,8 @@
             "His grandson , Edward , was elected to the 11th Parliament of Upper Canada for Grenville .",
             "His grandson , Edward , was elected for Grenville in the 11th Parliament of Upper Canada ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "6307": {
@@ -57964,8 +57964,8 @@
             "San Pedro Springs Park is located in the city of Bexar County San Antonio in the US state of Texas .",
             "San Pedro Springs Park is located in the Bexar County city of San Antonio in the U.S. state of Texas ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "6441": {
@@ -58207,8 +58207,8 @@
             "In the Hong Kong Chief Executive election , 2007 , Alan Leong of the Civic Party successfully entered the race against the incumbent Donald Tsang .",
             "In the 2007 Hong Kong Chief Executive elections , Alan Leong successfully entered the race against the incumbent Donald Tsang from the Civic Party ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "6468": {
@@ -58576,8 +58576,8 @@
             "The band appears in the video alongside the British comic actors Jo Guest and Sara Stockbridge and the model Matt Lucas .",
             "The band appears in the video alongside British comic actors Jo Guest and Sara Stockbridge and model Matt Lucas ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "6509": {
@@ -58657,8 +58657,8 @@
             "The average low temperature in summer ( December -- January ) is , and the average high temperature in winter ( June -- July ) is .",
             "The average low temperature in summer ( December - January ) and the average high temperature in winter ( June -- July ) ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "6518": {
@@ -58765,8 +58765,8 @@
             "Karthik is the brother of the actress Maheswari and the nephew of actress Sridevi .",
             "Karthik is the brother of actress Maheswari and the nephew of actress Sridevi ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "6530": {
@@ -59044,8 +59044,8 @@
             "The father could rape or keep the rapist 's wife or make the rapist marry his daughter .",
             "The father could rape or keep the rapist 's wife or get the rapist to marry his daughter ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "6561": {
@@ -59143,8 +59143,8 @@
             "S\u00e9bastien Fournier ( born June 27 , 1971 ) is a Swiss football manager , most recently for FC Sion , and a former football player .",
             "S\u00e9bastien Fournier ( born 27 June 1971 ) is a Swiss football manager , most recently for FC Sion , and former football player ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "6572": {
@@ -59179,8 +59179,8 @@
             "A total lunar eclipse took place on 13 April 1968 , the first of two total darknesses in 1968 , and the second on 6 October .",
             "A total lunar eclipse took place on April 13 , 1968 , the first of two total eclipses in 1968 , the second being on October 6 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "6576": {
@@ -59476,8 +59476,8 @@
             "The district , as originally proposed , was larger to include the commercial areas to the west of Shrewsbury Avenue , including ancient buildings , the Galleria and Maple Avenue .",
             "The district as originally proposed was larger , to include the commercial areas west of Shrewsbury Avenue , including the antique buildings , The Galleria and Maple Avenue ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "6609": {
@@ -60565,8 +60565,8 @@
             "Azzopardi received his first cap for Malta on 14 December 2003 in a match against Poland .",
             "Azzopardi received his first country match for Malta in a game against Poland on 14 December 2003 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "6730": {
@@ -60853,8 +60853,8 @@
             "MacFarlane has commented that he can not understand why the word is not allowed on Fox , given that it is permitted on other networks .",
             "MacFarlane has commented that he can 't understand why the word is not allowed on Fox , provided that it is permitted on other networks ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "6762": {
@@ -60943,8 +60943,8 @@
             "Kuala Lumpur was chosen as the Singapore terminus of the Jurong East -- Singapore High Speed Rail on 5 May 2015 .",
             "On May 5 , 2015 , Kuala Lumpur was elected as the terminus of the Jurong East -- Singapore High Speed Rail track in Singapore ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "6772": {
@@ -60979,8 +60979,8 @@
             "The survival of such binaries through high envelope phases of massive rotation in common ancestral stars may be necessary for their survival .",
             "The survival of such binaries , through common envelope phases of high rotation in massive progenitor stars , may be necessary for their survival ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "6776": {
@@ -61312,8 +61312,8 @@
             "The fans were impressed by his spectacular diversity , technical aesthetics , tactics and strength .",
             "The fans were impressed by his spectacular diversity , technical aesthetics , tactics and strength ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "6813": {
@@ -61537,8 +61537,8 @@
             "Some Hebrew and Aramaic abbreviations may not be included here , and others may be found in the list of Aramaic abbreviations or the list of Hebrew abbreviations .",
             "Some Hebrew and Aramaic abbreviations may not be included here ; more may be found in the List of Aramaic abbreviations and the List of Hebrew abbreviations , respectively ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "6838": {
@@ -61780,8 +61780,8 @@
             "With support from the Carnegie Foundation and the Rockefeller Foundation , Carter conterred .",
             "Carter countered with support from the Carnegie Foundation and the Rockefeller Foundation ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "6865": {
@@ -62887,8 +62887,8 @@
             "Codice 1 can not be copied because its copy constructor and assignment operator are explicitly deleted .",
             "A codice _ 1 can not be copied because its copy constructor and assignment operators are explicitly deleted ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "6988": {
@@ -63193,8 +63193,8 @@
             "This association was further enhanced after the female Christian missionary , Nino , converted Mirian , his wife Nana and household into Christianity in or around 337 .",
             "This association was further reinforced after the Christian female missionary Nino , Nana , his wife Mirian and household had converted into Christianity in or around the year 337 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "7022": {
@@ -63517,8 +63517,8 @@
             "After Munga 's death , Kublai became the Khan .",
             "After Munga 's death Khan Kublai became ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "7058": {
@@ -63625,8 +63625,8 @@
             "`` A. frondiculus '' is the only member of the genus which is not found in the western Red Sea or in the Indian Ocean .",
             "`` A. frondiculus '' is the only member of the genus that is not present in the western Indian Ocean or the Red Sea ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "7070": {
@@ -63706,8 +63706,8 @@
             "The ship was sold on 1 March 1973 from the naval register and scrapped for scrapping in 1974 .",
             "The ship was sold from the Naval Vessel Register on March 1 , 1973 and struck for scrapping in 1974 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "7079": {
@@ -63922,8 +63922,8 @@
             "Another kuji formula is found in the writings of Jodo Shinshu , founded by Shinran , and is yet another mantra to Amida Nyorai which reads",
             "Another Kuji formula can be found in the writings of Jodo Shinshu , founded by Shinran , and is another mantra to Amida Nyorai , which is :"
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "7103": {
@@ -64093,8 +64093,8 @@
             "A Wilson won an Emmy for his portrayal of James Woods .",
             "Wilson won an Emmy for his portrayal of James Woods ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "7122": {
@@ -64174,8 +64174,8 @@
             "In the substantia nigra , DAT is localized to axonal and pre- and post-synaptic ( i.e. , dendritic ) plasma membranes .",
             "In the substantia nigra , DAT is localized to axonal and dendritic ( i.e . pre- and post-synaptic ) plasma membranes ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "7131": {
@@ -64255,8 +64255,8 @@
             "Red and white wine , liqueur wine , brandy and a sweet and dry wine called Angelica were all produced from mission grapes .",
             "Red and white wine , fortified wine , brandy , and a sweet and dry wine called Angelica were all produced from Mission grapes ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "7140": {
@@ -64534,8 +64534,8 @@
             "Default maximum speed limits apply to all roads where no specific lower numeric speed limit is already in force .",
             "The numeric speed limits apply by default to all roads where no specific lower maximum speed limit is yet in force ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "7171": {
@@ -65335,8 +65335,8 @@
             "In November 2012 she was in Cairo , and in October she was in Tokyo , to write on the film festivals , interact with programmers and visit studios .",
             "In November 2012 she was in Cairo and in October in Tokyo to write at the film festivals , interact with programmers and visit studios ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "7260": {
@@ -65785,8 +65785,8 @@
             "Mackenzie is a writer at the 2B Theatre in Montreal and teaches at the National Theatre School of Canada in Halifax .",
             "Mackenzie is a writer-in-residence at the 2B Theatre in Montreal and teaches at the National Theatre School of Canada in Halifax ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "7310": {
@@ -65974,8 +65974,8 @@
             "Of these , 2,088 ( 18.6 % ) lived in rural areas and 9.112 ( 81.4 % ) in urban areas .",
             "Of these , 2,088 ( 18.6 % ) lived in rural areas and 9,112 ( 81.4 % ) in urban areas ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "7331": {
@@ -66064,8 +66064,8 @@
             "Jacques Dicker ( 1879 , Khotyn , Bessarabia -- November 17 , 1942 , Geneva ) was a Ukrainian-born Swiss socialist politician and lawyer .",
             "Jacques Dicker ( 1879 , Khotyn , Bessarabia -- November 17 , 1942 , Geneva ) was a Swiss - Socialist Ukrainian politician and lawyer ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "7341": {
@@ -66415,8 +66415,8 @@
             "B is the middle term between the two premises ( the common term ) but is never distributed , so this syllogism is invalid .",
             "B is the usual term between the two premises ( the center term ) , but is never distributed , so this syllogism is invalid ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "7380": {
@@ -67135,8 +67135,8 @@
             "While governor , he may have founded the colonies of `` Colonia Domitiana Lindensium '' ( Lincoln ) and `` Colonia Nervia Glevensium '' ( Gloucester ) .",
             "While Governor , he may have founded the colonies '' Colonia Domitiana Lindensium `` ( Lincoln ) and '' Colonia Nervia Glevensium `` ( Gloucester ) ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "7460": {
@@ -67180,8 +67180,8 @@
             "In 2004 , Bessonova won the silver medal at the European Championships in 2004 .",
             "In 2004 , Bessonova won the around-all silver medal at the 2004 European Championships ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "7465": {
@@ -67612,8 +67612,8 @@
             "In the great freedom movement he came to Indian congressional leaders like Rajagopalachari , Tanguturi Prakasam , and Bulusu Sambamurthi .",
             "In the Indian freedom movement he came to great congress leaders like Rajagopalachari , Tanguturi Prakasam , and Bulusu Sambamurthi ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "7513": {
@@ -67684,8 +67684,8 @@
             "The Innerpeffray Library is a current subscription library and was the first library in Scotland.The historic library building was completed in 1762 and is listed in category A .",
             "Innerpeffray Library is a current subscription library and was the first lending library in Scotland . The historic library building was completed in 1762 and is Category A listed ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "7521": {
@@ -67765,8 +67765,8 @@
             "Several roads are named after him , including the streets in Geelong West , Brighton , Melton , Buninyong and Ballarat .",
             "Several streets are named after him including streets in Ballarat , Melton , Buninyong , Geelong West , Brighton ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "7530": {
@@ -68692,8 +68692,8 @@
             "Burki started his career in Switzerland for a year , until he returned to Paris to work in rotogravure from 1971 to 1979 .",
             "He started his career in Switzerland for a year until he returned to Paris from 1971 to 1979 to work in gravure ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "7633": {
@@ -68728,8 +68728,8 @@
             "Now to solve the indifference bid price find for formula _ 31 .",
             "Now solve the indifference bid price for Formula 31 ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "7637": {
@@ -69556,8 +69556,8 @@
             "Members of the G.723.1 patent pool are AudioCodes , France Telecom , Universit\u00e9 de Sherbrooke , Nippon Telegraph and Telephone Corporation and Nokia .",
             "Members of the patent pool G.723.1 are Nokia , the Universit\u00e9 de Sherbrooke , the Nippon Telegraph and Telephone Corporation , AudioCodes and France Telecom ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "7729": {
@@ -69583,8 +69583,8 @@
             "Phaenomenella mokenorum is a species of the sea snail , a true gastropod mollusk in the Buccinidae family , the whelks marine .",
             "Phaenomenella mokenorum is a species of sea snail , a marine gastropod mollusk in the family Buccinidae , the true whelks ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "7732": {
@@ -69817,8 +69817,8 @@
             "Taobao is a Chinese online shopping website similar to eBay , Amazon and Alibaba Group , which is operated by Rakuten in Hangzhou , Zhejiang .",
             "Taobao is a Chinese online shopping website similar to eBay , Amazon and Alibaba Group , which is operated in Hangzhou , Zhejiang by Rakuten ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "7758": {
@@ -69844,8 +69844,8 @@
             "Tipsarevi\u0107 started playing tennis at the age of six , and at the age of nine he began with the Russian coach Roman Savochkin at the New Belgrade Tennis Club .",
             "Tipsarevi\u0107 started playing tennis at the age of six , and at the age of nine he began with the Russian coach Roman Savochkin at the New Belgrade Tennis Club ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "7761": {
@@ -70087,8 +70087,8 @@
             "They felt the `` fresh summer feeling of '' Tail of Hope `` and praised '' Baby You.. `` ( i.e .",
             "They felt the `` fresh '' summer feeling of `` Tail of Hope '' , and praised `` Baby You.. '' ( i.e ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "7788": {
@@ -70312,8 +70312,8 @@
             "This is integral to Borel 's similar summation method , except that the Borel transform need not converge for all `` t '' , but converges",
             "This is similar to Borel 's integral summation method , except that the Borel transformation does not need to converge for all `` t '' , but converges ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "7813": {
@@ -70375,8 +70375,8 @@
             "Some Hebrew and Aramaic abbreviations may not be included here , and others may be found in the list of Hebrew abbreviations or in the list of Aramaic abbreviations .",
             "Some Hebrew and Aramaic abbreviations may not be included here ; more may be found in the List of Aramaic abbreviations and the List of Hebrew abbreviations , respectively ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "7820": {
@@ -71113,8 +71113,8 @@
             "She sailed on 23 October for Gold Coast , from where she departed on 25 October for Takoradi , Monrovia , Liberia , which was reached on 28 October .",
             "She sailed to Gold Coast on 23 October , from where she left for Takoradi , Monrovia , Liberia on 25 October , which was reached on 28 October ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "7902": {
@@ -72049,8 +72049,8 @@
             "Marc Bergevin ( born August 11 , 1965 ) is a former ice hockey player and Canadian professional player .",
             "Marc Bergevin ( born August 11 , 1965 ) is a Canadian professional ice hockey executive and former player ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "8006": {
@@ -72211,8 +72211,8 @@
             "In physics equipotential ellipsoids appear as confocal surfaces .",
             "Equipotential ellipsoids appear in the physics as confocal surfaces ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8024": {
@@ -72355,8 +72355,8 @@
             "The incumbent was Jose Angelo Dominguez , his opponent was Vize - Mayor Resty Viloria .",
             "Jose Angelo Dominguez was the incumbent , his opponent was Vice Mayor Resty Viloria ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "8040": {
@@ -72436,8 +72436,8 @@
             "The London Reefs are located between and in the South China Sea of the Spratly Islands .",
             "The London Reefs are located between and around the Spratly Islands in the South China Sea ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "8049": {
@@ -72553,8 +72553,8 @@
             "Charles Henry Cooper was the son of Thompson Cooper , a Cambridge lawyer and antiquarian .",
             "Charles Henry Cooper was the son of Thompson Cooper , a Cambridge solicitor and antiquarian ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "8062": {
@@ -72598,8 +72598,8 @@
             "PowerShell 3.0 , released in Windows 8 , was updated to use the DLR",
             "The PowerShell 3.0 published in Windows 8 was updated to use DLR ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8067": {
@@ -72742,8 +72742,8 @@
             "The professional Guinness record was shot by official Christopher Smith at the Chicago Speedgolf Classic at Jackson Park Golf Course on October 16 , 2005 .",
             "The professional Guinness record was filmed on 16 October 2005 by the official Christopher Smith at the Chicago Speedgolf Classic at the Jackson Park Golf Course ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8083": {
@@ -72976,8 +72976,8 @@
             "XY - Chimerism can be identified by prenatal testing and direct observation during pregnancy , genetic screening or early childhood .",
             "46 , XX/46 , XY chimerism can be identified during pregnancy by prenatal screening or in early childhood through genetic testing and direct observation ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "8109": {
@@ -73147,8 +73147,8 @@
             "Algestone Acetophenide is used in combination with Estradiol Enanthate as a monthly injectable contraceptive for women in Latin America and Spain .",
             "Algestone acetophenide is used in combination with estradiol enanthate as a once-monthly combined injectable contraceptive for women in Latin America and Spain ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8128": {
@@ -73849,8 +73849,8 @@
             "As Professor of Sociology at the ETH Zurich , he worked on social game theory and agent-based computer simulations of evolutionary processes and phenomena .",
             "As a professor of sociology at the ETH Zurich , he worked on evolutionary game theory and agent-based computer simulations of social processes and phenomena ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "8206": {
@@ -74137,8 +74137,8 @@
             "In 1988 , Emmis Broadcasting acquired the license of WNBC and moved WFAN from 1050 to 660 AM .",
             "In 1988 , Emmis Broadcasting acquired the license of WNBC and moved WFAN from 1050 to 660 ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "8238": {
@@ -74875,8 +74875,8 @@
             "The Wenlock Modern School was opened in 1953 on the site of the famous Olympic Games and later renamed William Brookes School .",
             "Wenlock Modern School opened in 1953 on the original site of the famous Olympic Games . It later was renamed William Brookes School ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "8320": {
@@ -75190,8 +75190,8 @@
             "Descendant of many other people , his father fought in the war and once it ended , decided to stay in Paraguay , like Brazilian soldiers at the time .",
             "His descendant of many other people , his father fought at war and decided to stay in Paraguay when it ended , like the Brazilian soldiers at the time ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8355": {
@@ -75226,8 +75226,8 @@
             "It was completed in 1933 in Modernist style for the United States Postal Service , and is now used as office accommodation by the United States Federal Government .",
             "It was completed in modernist style in 1933 for the United States Postal Service and is now used as an office by the US Federal Government ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8359": {
@@ -75874,8 +75874,8 @@
             "Mathematically , ligand efficiency ( LE ) can be defined as the ratio of Gibbs free energy ( \u0394G ) to the number of non-hydrogen atoms of the compound :",
             "Mathematically , ligand efficiency ( LE ) can be defined as the ratio of gibbs of free energy ( \u0391 G ) to the number of non-hydrogen atoms in the compound :"
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8431": {
@@ -75964,8 +75964,8 @@
             "Another Marston Company product line began in 1931 , with Marine - outboard engines initially known as Marston Seagull , later marketed as British Seagull .",
             "Another Marston company product line started in 1931 , with marine outboard engines first marketed as Marston Seagull , later known as British Seagull ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "8441": {
@@ -76216,8 +76216,8 @@
             "The downloadable version of the album includes a digital PDF image file .",
             "The downloadable version of the album includes a PDF digital artwork file ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8469": {
@@ -76612,8 +76612,8 @@
             "At the local level , the celebrations are decided by a diocesan team that is usually appointed by ordinary members .",
             "At the local level , celebrations are decided by a diocesan team usually appointed by the ordinary ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8513": {
@@ -76657,8 +76657,8 @@
             "And dark brown eyes , so black they almost look big , round `` .",
             "And dark brown eyes , so black that they look almost big and round ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8518": {
@@ -76702,8 +76702,8 @@
             "Smith died in South Africa , in Grahamstown , Cape Province at the age of 76 .",
             "died at the age of 76 in South Africa , Grahamstown , Cape Province ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8523": {
@@ -76864,8 +76864,8 @@
             "`` The Idolmaster '' is a series of videogames - simulation and rhythm - video games by Namco ( formerly Bandai Namco Games ) .",
             "`` The Idolmaster '' is a series of raising simulation and rhythm video games created by Namco ( formerly Bandai Namco Games ) ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8541": {
@@ -76873,8 +76873,8 @@
             "It is the largest private club in Houston and one of the biggest in the world , with more than 3,300 members .",
             "It is the biggest private club in Houston and one of the largest in the world , with more than 3,300 members ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8542": {
@@ -77368,8 +77368,8 @@
             "It is the largest private club in Houston and one of the biggest in the world , with more than 3,300 members .",
             "It is the biggest private club in Houston and one of the largest in the world , with over 3,300 members ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8597": {
@@ -77620,8 +77620,8 @@
             "Theodosius died 395 in Constantinople and was buried in Milan .",
             "Theodosius died in Constantinople in 395 , and was buried in Milan ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "8625": {
@@ -77656,8 +77656,8 @@
             "The active members of former MDU and ABL were arrested by the police , such as John Eber and Dr Joseph K.M .",
             "The active members of the former MDU and ABL were arrested by the police , as John Eber and Dr. Joseph K.M ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8629": {
@@ -77710,8 +77710,8 @@
             "The first name was given after the fall of Saigon in 1975 , and H `` unk '' Ch\u00ed Minh , the current leader of North Vietnam , honors .",
             "The first name was given after the Fall of Saigon in 1975 , and honors H\u1ed3 Ch\u00ed Minh , the current leader of North Vietnam ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "8635": {
@@ -77782,8 +77782,8 @@
             "Bellingsgate Island , also sometimes known as Billingsgate Island , was an island off Cape Cod in Massachusetts in the United States .",
             "Billingsgate Island , also known as Bellingsgate Island , was an island off Cape Cod in Massachusetts in the United States ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "8643": {
@@ -78376,8 +78376,8 @@
             "He founded the Aquila Press in the 1930s to publish obscure but literary works , and he wrote or translated over 50 books .",
             "He established the Aquila Press in the 1930s to publish obscure but literary works . He personally wrote or translated over 50 books ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8709": {
@@ -78520,8 +78520,8 @@
             "His best World Cup finish was fifth twice with one in 2008 in Sweden and the other in 2009 in Canada .",
             "His best World Cup final was twice fifth with one in Sweden in 2008 and the other in Canada in 2009 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8725": {
@@ -78601,8 +78601,8 @@
             "She reached Melbourne on 4 January 1891 , was sold later that month to the New South Wales Government , then towed to Sydney .",
             "She reached Melbourne on 4 January 1891 , was later this month sold to the government of New South Wales and then towed to Sydney ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8734": {
@@ -78826,8 +78826,8 @@
             "The Ciunget River is a tributary of the Argint\u0103rie River in Romania .",
             "The Ciunget - River is a tributary of the River Argint\u0103rie in Romania ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8759": {
@@ -78898,8 +78898,8 @@
             "It is distributed from China to Siberia and found growing in rocky slopes or dry places .",
             "It is distributed from China to Siberia and found in dry slopes or rocky places ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "8767": {
@@ -78952,8 +78952,8 @@
             "The specific number of spaces in the indentation is unimportant as long as parallel elements have the same left orientation and the hierarchically nested elements are further indented .",
             "The specific number of spaces in the indentation is unimportant as long as parallel elements have the same left alignment and the hierarchically indented elements are further nested ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "8773": {
@@ -78961,8 +78961,8 @@
             "The government of Punjab , a federal government in the provincial structure of Pakistan , is located in Lahore , the capital of the province of Punjab .",
             "The Government of Punjab , a federal government in the provincial structure of Pakistan , is based in Lahore , the capital of the Punjab Province ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "8774": {
@@ -79078,8 +79078,8 @@
             "The closest airport is Kirishima , located in Kagoshima Airport .",
             "The closest airport is Kirishima which is located in Kagoshima Airport ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "8787": {
@@ -79276,8 +79276,8 @@
             "`` r '' is the periodic rate , `` i '' the annual rate and `` n '' the number of compounding periods per year .",
             "Where `` r '' is the periodic rate , `` i '' the annual rate , and `` n '' the number of compounding periods per year ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8809": {
@@ -79501,8 +79501,8 @@
             "It can be used in structural tests , optical health monitoring and biomedical applications , where optically generated and non-contact measurements of ultrasound provide a nondestructive method of imaging .",
             "It can be used in nondestructive testing , structural health monitoring and biomedical applications , where optically generated and optical measurements of ultrasound gives a non-contact method of imaging ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "8834": {
@@ -80428,8 +80428,8 @@
             "The localized versions of subsequent games use the current naming convention instead .",
             "The localized versions of subsequent games use instead the current designation convention ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "8937": {
@@ -81436,8 +81436,8 @@
             "In 1913 , Lepel had lost its strategic and economic importance and was a quiet regional center .",
             "By 1913 Lepel had lost its strategic and economic importance and was a quiet regional town center ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "9049": {
@@ -83146,8 +83146,8 @@
             "The Lucknow -- Sitapur -- Seramow Provincial State Railway merged with the Bareilly -- Pilibheet Provincial State Railway to form the Lucknow -- Bareilly Railway on 1 January 1891 .",
             "The Lucknow -- Sitapur -- Seramow Provincial State Railway merged with the Bareilly -- Pilibheet Provincial State Railway to the Lucknow -- Bareilly railway on January 1 , 1891 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "9239": {
@@ -83353,8 +83353,8 @@
             "Mitzy learns Dexter Walker ( Charles Cottier ) has feelings for Marilyn and she tries to get him to see that Marilyn does not have one for him .",
             "Mitzy learns Dexter Walker ( Charles Cottier ) has feelings for Marilyn and she tries to make him see that Marilyn does not have any for him ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "9262": {
@@ -83542,8 +83542,8 @@
             "Sporting Club Suceava was a professional football club from Suceava , based in Romania and founded in 2008 .",
             "Sporting Club Suceava was a professional football club from Romania , based in Suceava and was founded in 2008 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "9283": {
@@ -83578,8 +83578,8 @@
             "Together , these three features completely determine the direct structure of the algebraic product .",
             "Together , these three properties completely determine the algebraic structure of the direct product ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "9287": {
@@ -83749,8 +83749,8 @@
             "His son George was a prominent architect active in Winnipeg and his son John James was also an architect active in Montreal .",
             "His son , George , was a prominent architect in Winnipeg , and his son , John James , was also active in Montreal ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "9306": {
@@ -84127,8 +84127,8 @@
             "The population was 1,697 in the 2011 census . It is a village in Kgalagadi District of South Africa It is located near the border with Botswana .",
             "Makopong is a village in Kgalagadi District of South Africa . It is located close to the border with Botswana . The population was 1,697 in the 2011 census ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "9348": {
@@ -84172,8 +84172,8 @@
             "Jesus then attacks Luther before he hides in the bathroom .",
             "Then Jesus attacks Luther before he hides himself in the bathroom ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "9353": {
@@ -84325,8 +84325,8 @@
             "Negative growth is often accompanied by a negative output gap in an economy ( where potential output exceeds actual demand ) .",
             "Often , negative growth is also accompanied by a negative output gap in an economy ( where potential production exceeds actual demand ) ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "9370": {
@@ -84802,8 +84802,8 @@
             "If we know the Formula 35 probability distribution functions , we can calculate the functional formula 36 and find the optimal reservation price from it .",
             "Thus , if we know the probability distribution - Function Formula 35 , we can find the Formula 36 function and calculate the optimal reservation price from it ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "9423": {
@@ -86116,8 +86116,8 @@
             "The later release of Disney 's international edition - DVD meant the first purchase of lending rights for an Indian film by a global company .",
             "Disney 's international release of the later edition DVD marked the first purchase of distribution rights for an Indian film by a global company ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "9569": {
@@ -86503,8 +86503,8 @@
             "The construction of achieves a seed length of Formula 32 , which is constant to optimum factors .",
             "The construction of achieves a seed length of formula _ 32 , which is optimal up to constant factors ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "9612": {
@@ -86539,8 +86539,8 @@
             "It was her tenth studio recording since `` I Wan na Love Somebody '' and the first released studio album before stroke on January 10 , 2006 .",
             "It was her tenth studio recording since `` I Wan na Love Somebody '' and the first released studio album before her stroke on January 10 , 2006 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "9616": {
@@ -86548,8 +86548,8 @@
             "Tarde was born in Sarlat in the province of Dordogne , and he studied law at Toulouse and Paris .",
             "Born in Sarlat in the province of Dordogne , Tarde studied law at Toulouse and Paris ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "9617": {
@@ -88015,8 +88015,8 @@
             "The Patriarchal is a member of the metropolitan Synod .",
             "The Patriarchal is a member of Metropolitan Synod ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "9780": {
@@ -88384,8 +88384,8 @@
             "A market was perceived for future tours and destinations , Scandinavia was in April 1975 and in September followed another tour in Switzerland .",
             "A market was perceived for future tours and destinations , Scandinavia followed in April 1975 and in September another tour was taken in Switzerland ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "9821": {
@@ -88834,8 +88834,8 @@
             "Holmes , who is originally from Canberra , attended the Australian Institute of Sport in Sydney .",
             "Originally from Canberra , Holmes attended the Australian Institute of Sport in Sydney ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "9871": {
@@ -89527,8 +89527,8 @@
             "The racial Rubber Bowl was used by the National Guard of the United States as a base during the historical Wooster Avenue Riots of 1968 .",
             "The historic Rubber Bowl was used by the National Guard of the United States as the base during the racist Wooster Avenue Riots of 1968 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "9948": {
@@ -89590,8 +89590,8 @@
             "From the west end of the bridge , Pennsylvania Route 268 leads south to Parker and north to Emlenton .",
             "The Pennsylvania Route 268 leads from the west end of the bridge south to Parker and to the north to Emlenton ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "9955": {
@@ -89923,8 +89923,8 @@
             "He also wrote a large number of vocal arrangements and orchestral accompaniments to varieties .",
             "He also wrote a large number of vocal arrangements and orchestral accompaniments for varieties ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "9992": {
@@ -90112,8 +90112,8 @@
             "Slough High School was a selective school for girls in Slough , Buckinghamshire , now Berkshire .",
             "Slough High School was a girls selective grammar school in Slough , Buckinghamshire , now Berkshire ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "10013": {
@@ -90184,8 +90184,8 @@
             "Adamsville is bordered to the west of Coleman , to the east by Sumterville , to the north of Wildwood and to the south by Lake County .",
             "Adamsville is bordered by Coleman to the west , Sumterville to the east , Wildwood to the north , and Lake County to the south ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "10021": {
@@ -90517,8 +90517,8 @@
             "For other systems that involve either difficult flow , complex geometries or turbulent boundary conditions another equation would be easier to use :",
             "For other systems that contain either turbulent currents , complex geometries , or difficult boundary conditions , another equation would be easier to use :"
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "10058": {
@@ -91273,8 +91273,8 @@
             "He learned binding in Caen , and in Paris he learned typography .",
             "He learned binding in Caen and typography in Paris ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "10142": {
@@ -91849,8 +91849,8 @@
             "Zervodexios is a form of a Greek folk dance from Macedonia and Thrace .",
             "Zervodexios is a form of a Greek folk dance from Macedonia and Thrace , Greece ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "10206": {
@@ -92191,8 +92191,8 @@
             "Pauline says yes , but Frannie is still suspicious .",
             "Yes , Pauline says , but Frannie is still suspicious ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "10244": {
@@ -93298,8 +93298,8 @@
             "The reservoir was the first of two reservoirs in the Goyt Valley , the other was Errwood reservoir .",
             "The reservoir was the first of two reservoirs built in the Goyt Valley , the other being Errwood Reservoir ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "10367": {
@@ -93478,8 +93478,8 @@
             "Buccinum pulchellum is a species of the sea snail , a true gastropod mollusk in the Buccinidae family , the whelks marine .",
             "Buccinum pulchellum is a species of sea snail , a marine gastropod mollusk in the family Buccinidae , the true whelks ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "10387": {
@@ -93559,8 +93559,8 @@
             "His father , Alfie Byrne , was a deputy , TD , senator , and lord mayor of Dublin , and another brother , Patrick Byrne , was also TD .",
             "His father Alfie Byrne was an MP , TD , Senator and Lord Mayor of Dublin . Another brother Patrick Byrne was also a TD ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "10396": {
@@ -93658,8 +93658,8 @@
             "The MacCormack method is a widely used discretization scheme for the numerical solution of partial hyperbolic differential equations .",
             "In computer fluid dynamics , the MacCormack method is a commonly used discretization scheme for the hyperbolic partial differential solution of numerical equations ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "10407": {
@@ -93874,8 +93874,8 @@
             "The lighting in the Louvre - painting is softer and seems warmer , but this can be the result of the tone of the varnish on the surface .",
             "The lighting in the Louvre painting is warmer and appears softer , but this may be the result of the tone of the varnish on the surface ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "10431": {
@@ -94243,8 +94243,8 @@
             "When Edward II , on July 7 , 1307 , succeeded his father , Edward I , the attitude of his subjects was generally one of goodwill towards her new king .",
             "When Edward II succeeded his father Edward I on 7 July 1307 , the attitude of his subjects was generally one of goodwill toward their new king ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "10472": {
@@ -94522,8 +94522,8 @@
             "J\u00e1n Sokol ( born 9 October , 1933 ) is a former bishop and Slovak Archbishop of Trnava .",
             "J\u00e1n Sokol ( born October 9 , 1933 ) is a former bishop and archbishop of Trnava ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "10503": {
@@ -94729,8 +94729,8 @@
             "Many of the demons in Solomon 's encounters are Greek , Christian , Jewish , Egyptian , Arab , and other traditions .",
             "Many of the demons in Solomon 's encounters are Greek , Egyptian , Jewish , Christian , Arabic , and other traditions ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "10526": {
@@ -95548,8 +95548,8 @@
             "The flowers are brown with yellow spots .",
             "Flowers are brown with yellow spots ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "10617": {
@@ -96178,8 +96178,8 @@
             "Wenceslaus did not enjoy his victory for long . He died on 23 September 1253 and Ottokar II succeeded him .",
             "Wenceslaus did not long enjoy his victory , he died on 23 September 1253 and Ottokar II ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "10687": {
@@ -96421,8 +96421,8 @@
             "Sikhism is a religion that began in India in the first century with the fifteenth guru , known as Guru Nanak Dev Ji ( 1469-1539 CE ) .",
             "Sikhism is a religion that began in India in the mid-fifteenth century with the first Guru , known as Guru Nanak Dev Ji ( 1469-1539 C.E . ) ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "10714": {
@@ -96763,8 +96763,8 @@
             "Alston was born on December 21 , 1965 in New Haven , Connecticut . He attended Oxon Hill High School in Oxon Hill , Maryland .",
             "He was born on 21 December 1965 in New Haven , Connecticut , and attended the Oxon Hill High School in Oxon Hill , Maryland ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "10752": {
@@ -96988,8 +96988,8 @@
             "On 29 November 1171 , Gonzalo signed for the first time a certificate as the Gonzalo Ruiz de Bureba `` .",
             "On November 29 , 1171 , Gonzalo Ruiz de Bureba signed a certificate for the first time as '' Gonzalo ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "10777": {
@@ -97114,8 +97114,8 @@
             "Second editor is Herbert Wessels ( since 2009 ) , Chief Editor is Markus Ermert ( since 2002 ) .",
             "The second editor is Herbert Wessels ( since 2009 ) , chief editor is Markus Ermert ( since 2002 ) ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "10791": {
@@ -97735,8 +97735,8 @@
             "Mark Knowles and Max Mirnyi won in the final 6 -- 3 , 6 -- 4 , against O'Brien and Palmer .",
             "Mark Knowles and Max Mirnyi won against O ' , Brien and Palmer in the final 6 -- 3 , 6 -- 4 ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "10860": {
@@ -97852,8 +97852,8 @@
             "It was controlled by the state studio DEFA in communist East Germany .",
             "It was made by the state-controlled DEFA studio in communist East Germany ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "10873": {
@@ -97996,8 +97996,8 @@
             "He has collaborated with contemporary architects such as Francesco Grimaldi , Bartolomeo Picchiatti and Giovan Giacomo Di Conforto .",
             "He has collaborated with contemporary architects such as Giovan Giacomo Di Conforto , Bartolomeo Picchiatti and Francesco Grimaldi ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "10889": {
@@ -98338,8 +98338,8 @@
             "Sher Mohammed Akhundzada ( also known as Sher Ahmed Akhundzada ) is a tribal leader who from 2001 to 2005 was Governor of Helmand in Afghanistan .",
             "Sher Ahmed Akhundzada ( also known as Sher Mohammed Akhundzada ) is a tribal leader who from 2001 to 2005 was Governor of Helmand in Afghanistan ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "10927": {
@@ -98374,8 +98374,8 @@
             "According to the United States Census Bureau , Southport is a total surface area of which has land and , or 0.91 % , is water .",
             "According to the United States Census Bureau , Southport is a total area of , which has land and , or 0.91 % , is water ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "10931": {
@@ -98410,8 +98410,8 @@
             "For infinitesimal projections the geometry of the normal cylindrical elements gives",
             "The geometry of the normal cylindrical elements results for infinitesimal projections"
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "10935": {
@@ -98797,8 +98797,8 @@
             "His parents were John the `` Iron '' and his wife Helen of Lithuania , a niece of King Jogaila of Poland .",
             "His parents were John II `` the Iron '' and his wife Helen of Lithuania , a niece of King Jogaila of Poland ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "10978": {
@@ -99049,8 +99049,8 @@
             "When Lee became the military adviser to President Jefferson Davis in early 1862 , he appointed Long as his military secretary with the rank of colonel .",
             "When Lee became a military adviser to President Jefferson Davis in early 1862 , he appointed Long as his military secretary in the rank of Colonel ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "11006": {
@@ -99148,8 +99148,8 @@
             "Hunter College was originally Lehman College 's uptown campus .",
             "Hunter College originally was Lehman College Uptown Campus ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "11017": {
@@ -99229,8 +99229,8 @@
             "Melodie Crittenden left the group in 2004 to pursue a solo career , and for most of 2005 Nicol sang with the group .",
             "Melodie Crittenden left the group in 2004 to follow a solo career , and for most of the year 2005 Nicol sang with ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "11026": {
@@ -99634,8 +99634,8 @@
             "The island is rocky with steep sides and has very little soil .",
             "The island is steep with rocky sides and has very little ground ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 0
     },
     "11071": {
@@ -99688,8 +99688,8 @@
             "Heydarov speaks Azerbaijani , English , Russian and Turkish .",
             "Heydarov speaks Russian , English , Azerbaijani , Turkish ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "11077": {
@@ -99733,8 +99733,8 @@
             "Tarapac\u00e1 department was a department of the Tarapac\u00e1 province from 1883 to 1928 . It was part of Chile .",
             "Tarapac\u00e1 Department was a department of Chile from 1883 to 1928 . It was part of Tarapac\u00e1 Province ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 0
     },
     "11082": {
@@ -100399,8 +100399,8 @@
             "Kjeld Deichmann died suddenly in 1963 and Erica closed the studio and gave up pottery .",
             "In 1963 , Kjeld Deichmann suddenly died and Erica closed the studio and gave up the pottery art ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "11156": {
@@ -102982,8 +102982,8 @@
             "Field greens and root plants were generally not cultivated and grew gathered seasonally when they were in the wild .",
             "Field greens and root plants were generally not cultivated and , when they were in the wilderness , grew seasonally ."
         ],
-        "generated_string": "No",
-        "predicted_label": 0,
+        "generated_string": "Yes",
+        "predicted_label": 1,
         "label": 1
     },
     "11443": {
@@ -103000,8 +103000,8 @@
             "Siebenberg described the song as his favourite on the album `` because it is so pure and so personal .",
             "Siebenberg described the song as his favourite on the album `` because it is so personal and so pure ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "11445": {
@@ -103009,8 +103009,8 @@
             "At that time , it comprised ships from Italy , France , Germany , Pakistan , Canada , the United Kingdom and the United States .",
             "At the time , it comprised ships of Canada , France , Germany , Pakistan , Italy , the United Kingdom and United States ."
         ],
-        "generated_string": "Yes",
-        "predicted_label": 1,
+        "generated_string": "No",
+        "predicted_label": 0,
         "label": 1
     },
     "11446": {

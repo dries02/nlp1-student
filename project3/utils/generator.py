@@ -2,6 +2,7 @@ import torch
 from peft import PeftModel
 from transformers import AutoModelForCausalLM, AutoTokenizer, set_seed
 from utils.constants import MODEL_CHECKPOINTS
+from utils.prompting import build_prompt
 
 
 class Generator:
@@ -10,13 +11,14 @@ class Generator:
         
         self.device = device
         self.max_new_tokens = max_new_tokens
+        self.demonstrations: list[tuple[str, str, int]] | None = None
         self.adapter_path = adapter_path
         self.tokenizer, self.model = self._load_tokenizer_and_model(
             model_name, use_bf16=use_bf16 and self.device == "cuda", adapter_path=adapter_path
         )
         self.model.eval()
 
-    def _load_tokenizer_and_model(self, model_name: str, use_bf16: bool, adapter_path: str) -> tuple:
+    def _load_tokenizer_and_model(self, model_name: str, use_bf16: bool, adapter_path: str | None) -> tuple:
         kwargs = {}
         if use_bf16 and torch.cuda.is_available():
             kwargs["dtype"] = torch.bfloat16
@@ -46,15 +48,12 @@ class Generator:
         self, question: tuple[str, str], instruction: str
     ) -> list[int]:
         sentence1, sentence2 = question
-
-        messages = [
-            {"role": "system", "content": instruction},
-            {
-                "role": "user",
-                "content": f"Sentence 1: {sentence1}\nSentence 2: {sentence2}\nAnswer:",
-            },
-        ]
-
+        messages = build_prompt(
+            sentence1,
+            sentence2,
+            system_prompt=instruction,
+            demonstrations=self.demonstrations,
+        )
         return self.tokenizer.apply_chat_template(
             messages,
             add_generation_prompt=True,
@@ -98,15 +97,53 @@ class Generator:
         return generated_tokens, generated_strings[0]
 
     def generate_greedy_batch(self, questions: list, instruction: str):
-        input_ids, attention_mask = self._batch_inputs(questions, instruction)
+        input_ids, attention_mask = self._batch_inputs(
+            questions, instruction
+        )
+
         with torch.inference_mode():
             outputs = self.model.generate(
                 input_ids,
                 attention_mask=attention_mask,
                 do_sample=False,
+                return_dict_in_generate=True,
+                output_logits=True,
                 **self._gen_kw(),
             )
-        return self._decode_new_tokens(outputs, input_ids.shape[-1])
+
+        generated_tokens, generated_strings = self._decode_new_tokens(
+            outputs.sequences, input_ids.shape[-1]
+        )
+
+        # Raw logits for the first generated token
+        logits = outputs.logits[0].float()
+
+        # Token IDs corresponding to the two labels
+        no_ids = self.tokenizer.encode("No", add_special_tokens=False)
+        yes_ids = self.tokenizer.encode("Yes", add_special_tokens=False)
+
+        assert len(no_ids) == len(yes_ids) == 1
+
+        no_id = no_ids[0]
+        yes_id = yes_ids[0]
+
+        # Shape: (batch_size, 2)
+        label_logits = logits[:, [no_id, yes_id]]
+
+        # Probabilities over the entire vocabulary
+        token_probs = torch.softmax(logits, dim=-1)
+        label_probs = token_probs[:, [no_id, yes_id]]
+
+        # Probabilities normalized over No and Yes only
+        binary_probs = torch.softmax(label_logits, dim=-1)
+
+        return (
+            generated_tokens,
+            generated_strings,
+            label_logits.cpu().tolist(),
+            label_probs.cpu().tolist(),
+            binary_probs.cpu().tolist(),
+        )
 
     def generate_samples(self, question: str, instruction: str, num_return_sequences: int = 1, seed: int = 42, 
                          temperature: float = 1.0, top_p: float = 1.0) -> tuple:
@@ -200,9 +237,9 @@ class Generator:
 def parse_generated_string(generated_string: str) -> int:
     answer = generated_string.strip().upper()
 
-    if answer in {"A", "A.", "A,", "A:", "NO"}:
+    if answer in {"A", "A.", "A,", "A:", "(A)", "NO"}:
         return 0
-    if answer in {"B", "B.", "B,", "B:", "YES"}:
+    if answer in {"B", "B.", "B,", "B:", "(B)", "YES"}:
         return 1
     raise ValueError(repr(generated_string))
     return -1
