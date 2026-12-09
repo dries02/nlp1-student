@@ -13,7 +13,7 @@ def parse_args() -> argparse.Namespace:
 
     args.add_argument("--fold", type=int, default=None)
     args.add_argument("--device", type=str, default="cuda" if torch.cuda.is_available() else "cpu")
-    args.add_argument("--model_name", type=str, required=True, choices=MODEL_CHECKPOINTS.keys(), default="qwen-3b-instruct")
+    args.add_argument("--model_name", type=str, choices=MODEL_CHECKPOINTS.keys(), default="qwen-3b-instruct")
     args.add_argument("--input_path", type=str, default="data/cross_validation_sets.pkl")
     args.add_argument("--use_bf16", action=argparse.BooleanOptionalAction, default=True)
     args.add_argument("--qlora", action="store_true")

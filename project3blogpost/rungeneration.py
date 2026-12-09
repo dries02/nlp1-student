@@ -24,6 +24,7 @@ def parse_args() -> argparse.Namespace:
     args.add_argument("--experiment_name", type=str, default="baseline")
     args.add_argument("--cv_path", default="data/cross_validation_sets.pkl")
     args.add_argument("--run_swapped", action="store_true")
+
     return args.parse_args()
 
 
@@ -66,7 +67,7 @@ def generate_predictions(
         json.dump(records, f, indent=4)
 
 
-def resolve_adapter_path(fold, args) -> str | None:
+def resolve_adapter_path(fold: str | int, args: argparse.Namespace) -> str | None:
     if args.adapter_path is None:
         return None
     return f"{args.adapter_path}/{args.model_name}-{args.method}-fold-{fold}/lora-adapter"
